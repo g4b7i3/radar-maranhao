@@ -1496,12 +1496,13 @@
       "sourceUrl": "https://topchip.com.br/terry-fox-run-2026",
       "sourceName": "Topchip",
       "publishedAt": null,
-      "confidence": "Página de inscrição oficial",
-      "notes": "Organização da escola Maple Bear Imperatriz. Largada às 6h30. Inscrições em breve.",
+      "confidence": "Página de inscrição saiu do ar · confirmar no organizador",
+      "notes": "Organização da escola Maple Bear Imperatriz. Largada às 6h30. Na coleta de 29/11/2026 a página da Topchip dá \"Not Found\" e a prova não aparece mais no calendário da Topchip (o Road Runners ainda lista em 06/12). Confirmar com o organizador se a prova continua.",
       "prize": null,
+      "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-10-14T15:08:52.450Z",
+      "verifiedAt": "2026-11-29T10:51:24.416Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -2026,13 +2027,13 @@
       "sourceUrl": "https://roadrunners.run/evento/2026-ii-corrida-sitio-novo-ma/",
       "sourceName": "Road Runners",
       "publishedAt": null,
-      "confidence": "Calendário de corridas · confirmar no organizador",
-      "notes": "Sítio Novo do Maranhão (não confundir com Sítio Novo do Tocantins). Data ainda prevista no calendário da Topchip; distâncias não divulgadas.",
+      "confidence": "Calendário de corridas · página da Topchip saiu do ar · confirmar no organizador",
+      "notes": "Sítio Novo do Maranhão (não confundir com Sítio Novo do Tocantins). Na coleta de 29/11/2026 a página da Topchip dá \"Not Found\" e a prova não aparece mais no calendário da Topchip; o Road Runners ainda lista em 06/12. Distâncias não divulgadas. Confirmar com o organizador se a prova continua.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": null,
-      "verifiedAt": "2026-10-19T12:57:04.561Z",
+      "verifiedAt": "2026-11-29T10:51:24.416Z",
       "firstSeenAt": "2026-10-14T15:18:30.039Z"
     },
     {
@@ -3225,15 +3226,15 @@
       "sourceName": "Marakarun Eventos (inscrição)",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "Largada às 6h (a descrição diz 6h; o resumo da plataforma mostra outro horário). Kit no 2º lote por R$ 110 + R$ 3,30 de taxa (38 vagas restantes em 24/11): camisa, medalha, número de peito e pulseira. A página fala em \"premiação por categoria\", sem dizer se é troféu ou dinheiro. Toda a renda vai para a construção da Igreja Batista no bairro Monteiro Lobato. Restavam 82 vagas na coleta de 21/10/2026. Local de largada ainda não divulgado. Organização: Marakarun Eventos (Maracaçumé), (98) 98502-4870.",
+      "notes": "Largada às 6h segundo a descrição (o resumo da plataforma mostra 17h). Em 29/11/2026 a inscrição custa R$ 90 + R$ 2,70 de taxa, com 15 vagas restantes (a descrição ainda cita 2º lote de R$ 110). Kit: camisa, medalha, número de peito e pulseira. A página fala em \"premiação por categoria\", sem dizer se é troféu ou dinheiro. Toda a renda vai para a construção da Igreja Batista no bairro Monteiro Lobato. Local de largada ainda não divulgado. Organização: Marakarun Eventos (Maracaçumé), (98) 98502-4870.",
       "prize": null,
       "elevation": null,
       "price": {
-        "min": 110,
-        "text": "R$ 110 + taxa (2º lote)"
+        "min": 90,
+        "text": "R$ 90 + R$ 2,70 de taxa"
       },
       "start": "06:00",
-      "verifiedAt": "2026-11-24T10:51:43.179Z",
+      "verifiedAt": "2026-11-29T10:51:24.416Z",
       "firstSeenAt": "2026-10-21T17:05:54.960Z"
     },
     {
@@ -3657,13 +3658,13 @@
       "location": "Igreja Matriz Maria Imaculada",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Encerradas",
       "officialUrl": "https://uticket.com.br/event/ii-corrida-da-padroeira/01MGZV68WB0DSY",
       "sourceUrl": "https://uticket.com.br/event/ii-corrida-da-padroeira/01MGZV68WB0DSY",
       "sourceName": "Uticket",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição oficial",
-      "notes": "Página da Uticket: terça, 08/12/2026, às 5h, na Igreja Matriz Maria Imaculada, Igarapé Grande; 1º lote R$ 50 + taxa, à venda. Produtora: Diva Nascimento. O running.life cita 3 km; a página não detalha distâncias. Prazo de inscrição não informado.",
+      "notes": "Página da Uticket: terça, 08/12/2026, às 5h, na Igreja Matriz Maria Imaculada, Igarapé Grande. Na coleta de 29/11/2026 a página mostra \"Ingressos Indisponíveis – não há ingressos disponíveis para esse evento\" (antes o 1º lote de R$ 50 + taxa estava à venda). Produtora: Diva Nascimento. O running.life cita 3 km; a página não detalha distâncias.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -3671,7 +3672,7 @@
         "text": "R$ 50 + taxa (1º lote)"
       },
       "start": "05:00",
-      "verifiedAt": "2026-11-17T10:56:50.214Z",
+      "verifiedAt": "2026-11-29T10:51:24.416Z",
       "firstSeenAt": "2026-11-04T11:14:45.182Z"
     },
     {
@@ -3808,21 +3809,21 @@
       "location": "UEMA, Campus Colinas",
       "registrationOpen": null,
       "registrationClose": "2026-11-27",
-      "status": "Abertas",
+      "status": "Encerradas",
       "officialUrl": "https://doity.com.br/corridauema2026",
       "sourceUrl": "https://doity.com.br/corridauema2026",
       "sourceName": "Doity",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição oficial",
-      "notes": "Organização do curso de Enfermagem da UEMA, Campus Colinas (Av. Dr. Osano Brandão, Centro). Página da Doity: domingo, 06/12/2026, \"das 6h às 12h\". O 2º lote (R$ 85) foi prorrogado e aparece disponível até 27/11/2026 às 23h59 (visto na coleta de 26/11 à noite); o lote promocional (R$ 75) terminou em 17/11. Road Runners informa 5 km; horário de largada ainda não divulgado.",
+      "notes": "Organização do curso de Enfermagem da UEMA, Campus Colinas (Av. Dr. Osano Brandão, Centro). Página da Doity: domingo, 06/12/2026, \"das 6h às 12h\". Inscrições encerradas: na coleta de 29/11/2026 o lote promocional (R$ 75, até 17/11) e o 2º lote (R$ 85, até 27/11) aparecem como \"Encerrado\" e não há outro lote à venda. Road Runners informa 5 km; horário de largada ainda não divulgado.",
       "prize": null,
       "elevation": null,
       "price": {
-        "min": 85,
-        "text": "2º lote R$ 85 (até 27/11); promocional R$ 75 encerrado"
+        "min": 75,
+        "text": "R$ 75 a R$ 85 (lotes encerrados)"
       },
       "start": null,
-      "verifiedAt": "2026-11-27T10:49:57.283Z",
+      "verifiedAt": "2026-11-29T10:51:24.416Z",
       "firstSeenAt": "2026-11-10T10:57:12.181Z"
     },
     {
@@ -4110,6 +4111,22 @@
     }
   ],
   "changes": [
+    {
+      "id": "5d1f101a-cf3d-4d5e-9f73-a7023872b8c1",
+      "eventId": "padroeira-2026-igarape-grande",
+      "version": "[\"2026-12-08\",[3],\"Igreja Matriz Maria Imaculada\",null,null,\"Encerradas\",\"https://uticket.com.br/event/ii-corrida-da-padroeira/01MGZV68WB0DSY\"]",
+      "kind": "Alteração importante",
+      "at": "2026-11-29T10:51:24.416Z",
+      "notifiedAt": "2026-11-29T10:51:52.825Z"
+    },
+    {
+      "id": "e38b9271-8edd-4c7e-88fb-b81b3d331d51",
+      "eventId": "uema-2026-colinas",
+      "version": "[\"2026-12-06\",[],\"UEMA, Campus Colinas\",null,\"2026-11-27\",\"Encerradas\",\"https://doity.com.br/corridauema2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-11-29T10:51:24.416Z",
+      "notifiedAt": "2026-11-29T10:51:52.825Z"
+    },
     {
       "id": "1adb8b55-610d-499b-977f-e1b2359f9b48",
       "eventId": "corrida-bora-correr-porto-franco-2027-porto-franco",
@@ -6655,7 +6672,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-11-28T10:54:55.473Z",
+  "lastChecked": "2026-11-29T10:51:24.416Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
