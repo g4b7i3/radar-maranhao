@@ -1761,7 +1761,7 @@
       "location": "Local a confirmar",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Em breve",
+      "status": "Abertas",
       "officialUrl": "https://topchip.com.br/corrida-da-virada-2026",
       "sourceUrl": "https://topchip.com.br/corrida-da-virada-2026",
       "sourceName": "Topchip",
@@ -1769,9 +1769,10 @@
       "confidence": "Página de inscrição oficial",
       "notes": "Último dia do ano, largada às 6h30. Inscrições em breve.",
       "prize": null,
+      "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-10-14T15:08:52.450Z",
+      "verifiedAt": "2026-11-30T23:55:48.928Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -4217,9 +4218,51 @@
       "start": null,
       "verifiedAt": "2026-11-30T10:52:24.115Z",
       "firstSeenAt": "2026-11-30T10:52:24.115Z"
+    },
+    {
+      "id": "digital-run-2027-imperatriz",
+      "name": "Digital Run",
+      "edition": "2027",
+      "city": "Imperatriz",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-01-24",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://topchip.com.br/calendario",
+      "sourceUrl": "https://topchip.com.br/calendario",
+      "sourceName": "Topchip",
+      "publishedAt": null,
+      "confidence": "Calendário oficial da cronometragem (Topchip)",
+      "notes": "Largada às 06h30. Encontrada automaticamente na Topchip; detalhes na página da plataforma.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-11-30T23:55:48.928Z",
+      "firstSeenAt": "2026-11-30T23:55:48.928Z"
     }
   ],
   "changes": [
+    {
+      "id": "84fd5a1c-64f9-40fd-915b-086c123a20c3",
+      "eventId": "virada-2026-porto-franco",
+      "version": "[\"2026-12-31\",[],\"Local a confirmar\",null,null,\"Abertas\",\"https://topchip.com.br/corrida-da-virada-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-11-30T23:55:48.928Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "2806a0af-3818-4ee9-9246-9a318193214d",
+      "eventId": "digital-run-2027-imperatriz",
+      "version": "[\"2027-01-24\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://topchip.com.br/calendario\"]",
+      "kind": "Nova prova",
+      "at": "2026-11-30T23:55:48.928Z",
+      "notifiedAt": null
+    },
     {
       "id": "f1e70baa-a88d-4d6b-ade7-f37f81f44515",
       "eventId": "mirante-2027-sao-luis",
@@ -6821,7 +6864,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-11-30T10:52:24.115Z",
+  "lastChecked": "2026-11-30T23:55:48.928Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
