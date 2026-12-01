@@ -1365,13 +1365,13 @@
       "location": "Beira Rio (Av. Beira Rio, s/n)",
       "registrationOpen": null,
       "registrationClose": "2026-12-04",
-      "status": "Abertas",
+      "status": "Esgotadas",
       "officialUrl": "https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026",
       "sourceUrl": "https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026",
       "sourceName": "Meta Sport",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial (Meta Sport)",
-      "notes": "Corrida CREA-MA 2026 – Etapa Imperatriz, organização da Meta Sport. Largadas: PCD 5 km às 6h, 10 km às 6h15, 5 km às 6h25 e 3 km às 6h30. Inscrições abertas na Meta Sport (em 25/11/2026 os 5 km e o 5 km PCD aparecem esgotados; 3 e 10 km ainda abertos) até 04/12/2026 (pagamento até 14h) ou até esgotar: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada; PCD R$ 34,95. Kit (camiseta, sacochila, meia, número, brindes e medalha) em 04/12 (16h–20h) e 05/12 (9h–14h) na Julin Acessórios, Av. Getúlio Vargas, 1128, Centro. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
+      "notes": "Corrida CREA-MA 2026 – Etapa Imperatriz, organização da Meta Sport. Largadas: PCD 5 km às 6h, 10 km às 6h15, 5 km às 6h25 e 3 km às 6h30. Inscrições esgotadas: em 30/11/2026 a Meta Sport mostra os quatro percursos (3, 5, 10 km e 5 km PCD) esgotados. Prazo era até 04/12/2026 (pagamento até 14h) ou até esgotar: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada; PCD R$ 34,95. Kit (camiseta, sacochila, meia, número, brindes e medalha) em 04/12 (16h–20h) e 05/12 (9h–14h) na Julin Acessórios, Av. Getúlio Vargas, 1128, Centro. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -1379,7 +1379,7 @@
         "text": "R$ 49,90 (CREA-MA) a R$ 69,90 + 1 kg de alimento"
       },
       "start": "06:00",
-      "verifiedAt": "2026-11-26T10:50:24.311Z",
+      "verifiedAt": "2026-12-01T10:50:02.715Z",
       "firstSeenAt": "2026-10-14T14:56:38.965Z"
     },
     {
@@ -1751,28 +1751,38 @@
     },
     {
       "id": "virada-2026-porto-franco",
-      "name": "Corrida da Virada 2026",
+      "name": "4ª Corrida da Virada 2026",
       "edition": "2026",
       "city": "Porto Franco",
       "state": "MA",
       "modality": "Rua",
       "date": "2026-12-31",
-      "distances": [],
-      "location": "Local a confirmar",
-      "registrationOpen": null,
+      "distances": [
+        3,
+        5
+      ],
+      "location": "Praça da Família",
+      "registrationOpen": "2026-11-26",
       "registrationClose": null,
       "status": "Abertas",
       "officialUrl": "https://topchip.com.br/corrida-da-virada-2026",
       "sourceUrl": "https://topchip.com.br/corrida-da-virada-2026",
       "sourceName": "Topchip",
       "publishedAt": null,
-      "confidence": "Página de inscrição oficial",
-      "notes": "Último dia do ano, largada às 6h30. Inscrições em breve.",
-      "prize": null,
+      "confidence": "Página de inscrição oficial (Topchip) e regulamento",
+      "notes": "4ª edição, pela Prefeitura de Porto Franco (107 anos do município). Concentração às 6h e largada às 6h30 na Praça da Família. Corrida de 5 km por faixa etária e 3 km comemorativa (corrida/caminhada, sem premiação). Inscrições desde 26/11/2026 por R$ 80 no site da Topchip (Inscrição Fácil), na loja Top Sport ou na Secretaria de Esporte de Porto Franco, até acabarem as 500 vagas. Kit (camiseta e medalha) em 28 e 29/12, 8h30–17h, no Museu Virgínia Macedo, perto da prefeitura. Percurso ainda não divulgado.",
+      "prize": {
+        "kind": "dinheiro",
+        "top": 500,
+        "summary": "5 km: R$ 500, R$ 400 e R$ 300 (visitantes) e R$ 500, R$ 300 e R$ 200 (local, Porto Franco), masculino e feminino; troféus por faixa etária. 3 km sem premiação."
+      },
       "elevation": null,
-      "price": null,
+      "price": {
+        "min": 80,
+        "text": "R$ 80 (500 vagas)"
+      },
       "start": "06:30",
-      "verifiedAt": "2026-11-30T23:55:48.928Z",
+      "verifiedAt": "2026-12-01T10:50:02.715Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -3872,17 +3882,17 @@
       "registrationOpen": null,
       "registrationClose": null,
       "status": "Consultar",
-      "officialUrl": "https://topchip.com.br/calendario",
+      "officialUrl": "https://inscricaofacil.com/imaculadaportofranco",
       "sourceUrl": "https://topchip.com.br/calendario",
       "sourceName": "Topchip",
       "publishedAt": null,
       "confidence": "Calendário oficial da cronometragem (Topchip)",
-      "notes": "Largada às 06h30. Encontrada automaticamente na Topchip; detalhes na página da plataforma.",
+      "notes": "Organização da Igreja Nossa Senhora da Imaculada Conceição, largada às 6h30 (calendário Topchip). Inscrição pela Inscrição Fácil (Topchip); regulamento em PDF na plataforma ainda não lido: distâncias, local, preço e premiação a confirmar.",
       "prize": null,
       "elevation": null,
       "price": null,
-      "start": null,
-      "verifiedAt": "2026-11-13T18:29:37.717Z",
+      "start": "06:30",
+      "verifiedAt": "2026-12-01T10:50:02.715Z",
       "firstSeenAt": "2026-11-13T18:29:37.717Z"
     },
     {
@@ -4248,12 +4258,36 @@
   ],
   "changes": [
     {
+      "id": "0d42c6ed-4a84-4414-83b5-7beeac6e1dc5",
+      "eventId": "2-corrida-da-imaculada-conceicao-2026-porto-franco",
+      "version": "[\"2026-12-06\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://inscricaofacil.com/imaculadaportofranco\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-01T10:50:02.715Z",
+      "notifiedAt": "2026-12-01T10:50:37.976Z"
+    },
+    {
+      "id": "a1cbaf1f-f0b7-4b99-838c-efa37bdeea2c",
+      "eventId": "crea-2026-imperatriz",
+      "version": "[\"2026-12-06\",[3,5,10],\"Beira Rio (Av. Beira Rio, s/n)\",null,\"2026-12-04\",\"Esgotadas\",\"https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-01T10:50:02.715Z",
+      "notifiedAt": "2026-12-01T10:50:37.976Z"
+    },
+    {
+      "id": "152496b5-da4d-46ff-93ff-838b890f4f15",
+      "eventId": "virada-2026-porto-franco",
+      "version": "[\"2026-12-31\",[3,5],\"Praça da Família\",\"2026-11-26\",null,\"Abertas\",\"https://topchip.com.br/corrida-da-virada-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-01T10:50:02.715Z",
+      "notifiedAt": "2026-12-01T10:50:37.976Z"
+    },
+    {
       "id": "84fd5a1c-64f9-40fd-915b-086c123a20c3",
       "eventId": "virada-2026-porto-franco",
       "version": "[\"2026-12-31\",[],\"Local a confirmar\",null,null,\"Abertas\",\"https://topchip.com.br/corrida-da-virada-2026\"]",
       "kind": "Alteração importante",
       "at": "2026-11-30T23:55:48.928Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-01T10:50:37.976Z"
     },
     {
       "id": "2806a0af-3818-4ee9-9246-9a318193214d",
@@ -4261,7 +4295,7 @@
       "version": "[\"2027-01-24\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://topchip.com.br/calendario\"]",
       "kind": "Nova prova",
       "at": "2026-11-30T23:55:48.928Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-01T10:50:37.976Z"
     },
     {
       "id": "f1e70baa-a88d-4d6b-ade7-f37f81f44515",
@@ -6864,7 +6898,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-11-30T23:55:48.928Z",
+  "lastChecked": "2026-12-01T10:50:02.715Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
