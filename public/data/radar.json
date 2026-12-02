@@ -2413,16 +2413,17 @@
       "registrationOpen": null,
       "registrationClose": null,
       "status": "Abertas",
-      "officialUrl": "https://centraldacorrida.com.br/",
+      "officialUrl": "https://centraldacorrida.com.br/evento/2-corrida-com-proposito",
       "sourceUrl": "https://centraldacorrida.com.br/",
       "sourceName": "Central da Corrida",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição (Central da Corrida)",
       "notes": "Largada às 6h. Inscrições abertas na Central da Corrida.",
       "prize": null,
+      "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-10-14T16:33:38.073Z",
+      "verifiedAt": "2026-12-02T10:05:53.115Z",
       "firstSeenAt": "2026-10-14T15:58:57.274Z"
     },
     {
@@ -4257,6 +4258,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "9e003249-4b4f-4a08-b843-b0384f615e39",
+      "eventId": "com-proposito-2027-sao-luis",
+      "version": "[\"2027-01-31\",[],\"Local a confirmar\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/2-corrida-com-proposito\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-02T10:05:53.115Z",
+      "notifiedAt": null
+    },
     {
       "id": "0d42c6ed-4a84-4414-83b5-7beeac6e1dc5",
       "eventId": "2-corrida-da-imaculada-conceicao-2026-porto-franco",
@@ -6898,7 +6907,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-01T10:50:02.715Z",
+  "lastChecked": "2026-12-02T10:05:53.115Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
