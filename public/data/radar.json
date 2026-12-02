@@ -340,11 +340,15 @@
       "sourceName": "Minhas Inscrições",
       "publishedAt": null,
       "confidence": "Página oficial · confirmar inconsistência na descrição",
-      "notes": "Formulário de inscrição disponível. Abertura e encerramento não encontrados. A página identifica a etapa Maranhão e a Avenida Litorânea, mas contém referência genérica a São Paulo na descrição: confirme com a organização o regulamento local. Corrida de rua, não trail.",
+      "notes": "Formulário de inscrição disponível. Abertura e encerramento não encontrados. A página identifica a etapa Maranhão e a Avenida Litorânea, mas contém referência genérica a São Paulo na descrição: confirme com a organização o regulamento local. Corrida de rua, não trail. Regulamento: premiação só nos 15 km, do 1º ao 100º lugar no estado, sem dizer se é dinheiro ou troféu.",
       "prize": null,
-      "price": null,
+      "elevation": null,
+      "price": {
+        "min": 169,
+        "text": "Kits de R$ 169 a R$ 1.798,90 (PCD meia)"
+      },
       "start": null,
-      "verifiedAt": "2026-10-14T11:06:50.977Z",
+      "verifiedAt": "2026-12-02T10:55:20.599Z",
       "firstSeenAt": "2026-10-14T11:06:50.977Z"
     },
     {
@@ -1365,13 +1369,13 @@
       "location": "Beira Rio (Av. Beira Rio, s/n)",
       "registrationOpen": null,
       "registrationClose": "2026-12-04",
-      "status": "Esgotadas",
+      "status": "Abertas",
       "officialUrl": "https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026",
       "sourceUrl": "https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026",
       "sourceName": "Meta Sport",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial (Meta Sport)",
-      "notes": "Corrida CREA-MA 2026 – Etapa Imperatriz, organização da Meta Sport. Largadas: PCD 5 km às 6h, 10 km às 6h15, 5 km às 6h25 e 3 km às 6h30. Inscrições esgotadas: em 30/11/2026 a Meta Sport mostra os quatro percursos (3, 5, 10 km e 5 km PCD) esgotados. Prazo era até 04/12/2026 (pagamento até 14h) ou até esgotar: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada; PCD R$ 34,95. Kit (camiseta, sacochila, meia, número, brindes e medalha) em 04/12 (16h–20h) e 05/12 (9h–14h) na Julin Acessórios, Av. Getúlio Vargas, 1128, Centro. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
+      "notes": "Corrida CREA-MA 2026 – Etapa Imperatriz, organização da Meta Sport. Largadas: PCD 5 km às 6h, 10 km às 6h15, 5 km às 6h25 e 3 km às 6h30. Em 02/12/2026 a Meta Sport mostra 3 km, 5 km e 5 km PCD esgotados, mas o 10 km de novo disponível (a partir de R$ 49,90); em 30/11 os quatro percursos apareciam esgotados. Inscrições até 04/12/2026 (pagamento até 14h) ou até esgotar: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada; PCD R$ 34,95. Kit (camiseta, sacochila, número, brindes e medalha) em 04/12 (16h–20h) e 05/12 (9h–13h) na Julin Acessórios, Av. Getúlio Vargas, 1128, Centro. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -1379,7 +1383,7 @@
         "text": "R$ 49,90 (CREA-MA) a R$ 69,90 + 1 kg de alimento"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-01T10:50:02.715Z",
+      "verifiedAt": "2026-12-02T10:55:20.599Z",
       "firstSeenAt": "2026-10-14T14:56:38.965Z"
     },
     {
@@ -4255,16 +4259,50 @@
       "start": null,
       "verifiedAt": "2026-11-30T23:55:48.928Z",
       "firstSeenAt": "2026-11-30T23:55:48.928Z"
+    },
+    {
+      "id": "mirante-2027-imperatriz",
+      "name": "Circuito de Corrida Mirante",
+      "edition": "2027",
+      "city": "Imperatriz",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-05-23",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": null,
+      "sourceUrl": "https://roadrunners.run/evento/2027-circuito-de-corrida-mirante-ma-imperatriz/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Etapa de Imperatriz do Circuito de Corrida Mirante, listada no Road Runners como corrida de rua em 23/05/2027, organização da Meta Sport, com página em metasportoficial.com.br/eventos/corrida-mirante-imperatriz (não foi possível abrir nesta conferência). Distâncias, horário, local de largada e inscrições ainda não informados.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-02T10:55:20.599Z",
+      "firstSeenAt": "2026-12-02T10:55:20.599Z"
     }
   ],
   "changes": [
+    {
+      "id": "5825138c-2b44-47f9-a08d-e7ee5f1600f1",
+      "eventId": "mirante-2027-imperatriz",
+      "version": "[\"2027-05-23\",[],\"Local a confirmar\",null,null,\"Consultar\",null]",
+      "kind": "Nova prova",
+      "at": "2026-12-02T10:55:20.599Z",
+      "notifiedAt": "2026-12-02T10:55:59.987Z"
+    },
     {
       "id": "9e003249-4b4f-4a08-b843-b0384f615e39",
       "eventId": "com-proposito-2027-sao-luis",
       "version": "[\"2027-01-31\",[],\"Local a confirmar\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/2-corrida-com-proposito\"]",
       "kind": "Alteração importante",
       "at": "2026-12-02T10:05:53.115Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-02T10:55:59.987Z"
     },
     {
       "id": "0d42c6ed-4a84-4414-83b5-7beeac6e1dc5",
@@ -6907,7 +6945,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-02T10:05:53.115Z",
+  "lastChecked": "2026-12-02T10:55:20.599Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
