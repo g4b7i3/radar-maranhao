@@ -4285,9 +4285,43 @@
       "start": null,
       "verifiedAt": "2026-12-02T10:55:20.599Z",
       "firstSeenAt": "2026-12-02T10:55:20.599Z"
+    },
+    {
+      "id": "corrida-70-anos-colegio-batista-2027-sao-luis",
+      "name": "Corrida 70 Anos Colégio Batista",
+      "edition": "2027",
+      "city": "São Luís",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-02-20",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Em breve",
+      "officialUrl": "https://centraldacorrida.com.br/",
+      "sourceUrl": "https://centraldacorrida.com.br/",
+      "sourceName": "Central da Corrida",
+      "publishedAt": null,
+      "confidence": "Plataforma de inscrição (Central da Corrida)",
+      "notes": "Largada às 06h. Encontrada automaticamente na Central da Corrida; detalhes na página da plataforma.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": "06:00",
+      "verifiedAt": "2026-12-03T14:33:49.764Z",
+      "firstSeenAt": "2026-12-03T14:33:49.764Z"
     }
   ],
   "changes": [
+    {
+      "id": "1cadab4d-92d0-41b2-bd64-6b50f9639e36",
+      "eventId": "corrida-70-anos-colegio-batista-2027-sao-luis",
+      "version": "[\"2027-02-20\",[],\"Local a confirmar\",null,null,\"Em breve\",\"https://centraldacorrida.com.br/\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-03T14:33:49.764Z",
+      "notifiedAt": null
+    },
     {
       "id": "5825138c-2b44-47f9-a08d-e7ee5f1600f1",
       "eventId": "mirante-2027-imperatriz",
@@ -6945,7 +6979,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-03T10:54:44.266Z",
+  "lastChecked": "2026-12-03T14:33:49.764Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
