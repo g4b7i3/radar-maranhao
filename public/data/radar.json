@@ -1369,13 +1369,13 @@
       "location": "Beira Rio (Av. Beira Rio, s/n)",
       "registrationOpen": null,
       "registrationClose": "2026-12-04",
-      "status": "Abertas",
+      "status": "Esgotadas",
       "officialUrl": "https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026",
       "sourceUrl": "https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026",
       "sourceName": "Meta Sport",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial (Meta Sport)",
-      "notes": "Corrida CREA-MA 2026 – Etapa Imperatriz, organização da Meta Sport. Largadas: PCD 5 km às 6h, 10 km às 6h15, 5 km às 6h25 e 3 km às 6h30. Em 02/12/2026 a Meta Sport mostra 3 km, 5 km e 5 km PCD esgotados, mas o 10 km de novo disponível (a partir de R$ 49,90); em 30/11 os quatro percursos apareciam esgotados. Inscrições até 04/12/2026 (pagamento até 14h) ou até esgotar: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada; PCD R$ 34,95. Kit (camiseta, sacochila, número, brindes e medalha) em 04/12 (16h–20h) e 05/12 (9h–13h) na Julin Acessórios, Av. Getúlio Vargas, 1128, Centro. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
+      "notes": "Corrida CREA-MA 2026 – Etapa Imperatriz, organização da Meta Sport. Largadas: PCD 5 km às 6h, 10 km às 6h15, 5 km às 6h25 e 3 km às 6h30. Em 04/12/2026 a Meta Sport mostra os quatro percursos esgotados (\"Inscrições esgotadas\"). Em 02/12/2026 a Meta Sport mostra 3 km, 5 km e 5 km PCD esgotados, mas o 10 km de novo disponível (a partir de R$ 49,90); em 30/11 os quatro percursos apareciam esgotados. Inscrições até 04/12/2026 (pagamento até 14h) ou até esgotar: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada; PCD R$ 34,95. Kit (camiseta, sacochila, número, brindes e medalha) em 04/12 (16h–20h) e 05/12 (9h–13h) na Julin Acessórios, Av. Getúlio Vargas, 1128, Centro. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -1383,7 +1383,7 @@
         "text": "R$ 49,90 (CREA-MA) a R$ 69,90 + 1 kg de alimento"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-02T10:55:20.599Z",
+      "verifiedAt": "2026-12-04T10:50:34.503Z",
       "firstSeenAt": "2026-10-14T14:56:38.965Z"
     },
     {
@@ -1398,16 +1398,16 @@
         5,
         10
       ],
-      "location": "Local a confirmar",
+      "location": "São Luís Shopping (Av. Prof. Carlos Cunha, 1000, Jaracaty)",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Encerradas",
       "officialUrl": "https://www.circuitodasestacoes.com.br/sao-luis/verao",
       "sourceUrl": "https://soucorredor.com.br/evento/7011/circuito_das_estacoes_-_etapa_verao_2026_%7C_sao_luis",
       "sourceName": "Sou Corredor",
       "publishedAt": null,
       "confidence": "Página oficial e plataforma de inscrição (Running Land)",
-      "notes": "Etapa de São Luís; há outra etapa em Imperatriz em 13/12. Kits à venda na Running Land (Kit Estações R$ 149,90 em 5 e 10 km; idosos e PCD R$ 89,95), com camiseta, mochila, garrafa e medalha. Largada às 7h segundo a lista da Crono Esportes. Local ainda \"a definir\" na página de inscrição; percurso \"em breve\".",
+      "notes": "Etapa de São Luís; há outra etapa em Imperatriz em 13/12. Em 04/12/2026 a Running Land mostra \"INSCRIÇÕES ENCERRADAS\". Largada no São Luís Shopping: 5h25 PCD e 5h30 para 5 e 10 km (a lista da Crono Esportes dizia 7h). Kit Estações R$ 149,90 em 5 e 10 km; idosos e PCD R$ 89,95. Percurso ainda \"em breve\" na página oficial.",
       "prize": {
         "kind": "trofeu",
         "top": null,
@@ -1418,8 +1418,8 @@
         "min": 89.95,
         "text": "R$ 149,90 (idosos e PCD R$ 89,95)"
       },
-      "start": "07:00",
-      "verifiedAt": "2026-10-21T10:58:57.704Z",
+      "start": "05:25",
+      "verifiedAt": "2026-12-04T10:50:34.503Z",
       "firstSeenAt": "2026-10-14T14:56:38.965Z"
     },
     {
@@ -1563,7 +1563,7 @@
       "sourceName": "Topchip",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "Largada às 6h30. Também tem caminhada de 3 km. Distâncias segundo o running.life.",
+      "notes": "Largada às 6h30. Também tem caminhada de 3 km. Distâncias segundo o running.life. Em 04/12/2026 a página da Topchip dá \"Not Found\" e a prova não aparece no calendário da Topchip (o Road Runners ainda lista em 20/12): confirmar com o organizador se a prova continua.",
       "prize": {
         "kind": "trofeu",
         "top": null,
@@ -1572,7 +1572,7 @@
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-10-24T18:57:04.540Z",
+      "verifiedAt": "2026-12-04T10:50:34.503Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -1619,12 +1619,12 @@
       "sourceName": "Topchip",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "Largada às 6h30. Em 11/11/2026 a página da Topchip passou a mostrar 31/01/2027 (antes 17/01/2027). Inscrições em breve; distâncias a divulgar.",
+      "notes": "Largada às 6h30. Em 11/11/2026 a página da Topchip passou a mostrar 31/01/2027 (antes 17/01/2027). Inscrições em breve; distâncias a divulgar. Em 04/12/2026 a página da Topchip dá \"Not Found\" e a prova sumiu do calendário da Topchip (o Road Runners ainda lista em 31/01/2027): confirmar com o organizador.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-11-11T10:50:29.099Z",
+      "verifiedAt": "2026-12-04T10:50:34.503Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -1645,11 +1645,12 @@
       "sourceName": "Topchip",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "Prova num sábado, às 17h30. Inscrições em breve.",
+      "notes": "Prova num sábado, largada às 17h30 (página da Topchip). Inscrições em breve; distâncias a divulgar.",
       "prize": null,
+      "elevation": null,
       "price": null,
-      "start": null,
-      "verifiedAt": "2026-10-14T15:08:52.450Z",
+      "start": "17:30",
+      "verifiedAt": "2026-12-04T10:50:34.503Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -2381,7 +2382,7 @@
       "city": "São Luís",
       "state": "MA",
       "modality": "Rua",
-      "date": "2026-12-06",
+      "date": "2027-03-28",
       "distances": [
         3,
         5,
@@ -2396,12 +2397,12 @@
       "sourceName": "Central da Corrida",
       "publishedAt": null,
       "confidence": "Comunicado oficial na plataforma de inscrição (Central da Corrida)",
-      "notes": "A Paróquia São João Calábria adiou a I Corrida Calabriana, que seria em 12/10 na Avenida Metropolitana, porque a avenida não foi liberada e por questões administrativas. A página da Central da Corrida já mostra 06/12/2026 às 5h30, mas o comunicado diz que a nova data ainda será divulgada: confirmar data e local. Inscrições feitas continuam valendo; quem não quiser mais correr pode pedir reembolso no Painel do Atleta da Central da Corrida. Distâncias: 5 e 10 km, mais caminhada livre de 3 km.",
+      "notes": "Adiada: a Paróquia São João Calábria suspendeu a data de 12/10 (Avenida Metropolitana não liberada e questões administrativas). Em 04/12/2026 a página da Central da Corrida passou a mostrar domingo, 28/03/2027, às 5h30, com inscrições \"Em breve\"; o comunicado de adiamento continua na página. Local da nova data a confirmar. Inscrições feitas continuam valendo; quem não quiser mais correr pode pedir reembolso no Painel do Atleta da Central da Corrida. Distâncias: 5 e 10 km, mais caminhada livre de 3 km.",
       "prize": null,
       "elevation": null,
       "price": null,
-      "start": null,
-      "verifiedAt": "2026-10-16T14:16:43.019Z",
+      "start": "05:30",
+      "verifiedAt": "2026-12-04T10:50:34.503Z",
       "firstSeenAt": "2026-10-14T15:58:57.274Z"
     },
     {
@@ -4311,16 +4312,70 @@
       "start": "06:00",
       "verifiedAt": "2026-12-03T16:06:28.054Z",
       "firstSeenAt": "2026-12-03T14:33:49.764Z"
+    },
+    {
+      "id": "trackfield-shopping-da-ilha-2027-sao-luis",
+      "name": "Track&Field Run Series – Shopping da Ilha",
+      "edition": "2027",
+      "city": "São Luís",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-06-20",
+      "distances": [
+        5,
+        10,
+        21
+      ],
+      "location": "Shopping da Ilha",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": null,
+      "sourceUrl": "https://running.life/en/event/trackfield-run-series-shopping-da-ilha",
+      "sourceName": "running.life",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Vista só no calendário do running.life (São Luís), com 5 km, 10 km e meia maratona em 20/06/2027. A Track&Field divulgou em 16/11/2026 o calendário de 80 etapas de 2027 (inscrições pelo app/site TFSports), mas a matéria lida não cita São Luís. Confirmar data, distâncias e horário no site da TFSports.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-04T10:50:34.503Z",
+      "firstSeenAt": "2026-12-04T10:50:34.503Z"
     }
   ],
   "changes": [
+    {
+      "id": "bcfefb9e-f9df-4220-9985-6f077a247716",
+      "eventId": "trackfield-shopping-da-ilha-2027-sao-luis",
+      "version": "[\"2027-06-20\",[5,10,21],\"Shopping da Ilha\",null,null,\"Consultar\",null]",
+      "kind": "Nova prova",
+      "at": "2026-12-04T10:50:34.503Z",
+      "notifiedAt": "2026-12-04T10:51:12.674Z"
+    },
+    {
+      "id": "b5a84699-c3da-4c05-80ad-8a125f4e3f28",
+      "eventId": "estacoes-verao-2026-sao-luis",
+      "version": "[\"2026-12-06\",[5,10],\"São Luís Shopping (Av. Prof. Carlos Cunha, 1000, Jaracaty)\",null,null,\"Encerradas\",\"https://www.circuitodasestacoes.com.br/sao-luis/verao\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-04T10:50:34.503Z",
+      "notifiedAt": "2026-12-04T10:51:12.674Z"
+    },
+    {
+      "id": "b4928b57-3da6-4805-a5a0-0d5b673908a3",
+      "eventId": "calabriana-2026-sao-luis",
+      "version": "[\"2027-03-28\",[3,5,10],\"Local a confirmar\",null,null,\"Em breve\",\"https://centraldacorrida.com.br/evento/i-corrida-calabriana-\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-04T10:50:34.503Z",
+      "notifiedAt": "2026-12-04T10:51:12.674Z"
+    },
     {
       "id": "87e4c7eb-5f8c-4b73-b273-dacf9a18eb25",
       "eventId": "vg-run-2026-vargem-grande",
       "version": "[\"2026-12-12\",[5],\"Parque dos Buritis (percurso na Av. Castelo Branco)\",null,null,\"Encerradas\",\"https://guardalugar.com/evento/3fE0hu-6dzmimmjZC_1O-Q\"]",
       "kind": "Alteração importante",
       "at": "2026-12-04T10:13:02.182Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-04T10:51:12.674Z"
     },
     {
       "id": "21d76cf3-c5eb-4fec-9b90-1da365da7387",
@@ -4328,7 +4383,7 @@
       "version": "[\"2027-02-20\",[],\"Local a confirmar\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/\"]",
       "kind": "Alteração importante",
       "at": "2026-12-03T16:06:28.054Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-04T10:51:12.674Z"
     },
     {
       "id": "1cadab4d-92d0-41b2-bd64-6b50f9639e36",
@@ -4336,7 +4391,7 @@
       "version": "[\"2027-02-20\",[],\"Local a confirmar\",null,null,\"Em breve\",\"https://centraldacorrida.com.br/\"]",
       "kind": "Nova prova",
       "at": "2026-12-03T14:33:49.764Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-04T10:51:12.674Z"
     },
     {
       "id": "5825138c-2b44-47f9-a08d-e7ee5f1600f1",
@@ -6995,7 +7050,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-04T10:13:02.182Z",
+  "lastChecked": "2026-12-04T10:50:34.503Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
