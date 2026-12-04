@@ -2817,7 +2817,7 @@
       "location": "Parque dos Buritis (percurso na Av. Castelo Branco)",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Encerradas",
+      "status": "Esgotadas",
       "officialUrl": "https://guardalugar.com/evento/3fE0hu-6dzmimmjZC_1O-Q",
       "sourceUrl": "https://guardalugar.com/evento/3fE0hu-6dzmimmjZC_1O-Q",
       "sourceName": "GuardaLugar (página de inscrição)",
@@ -2831,7 +2831,7 @@
         "text": "A partir de R$ 79,90"
       },
       "start": "18:30",
-      "verifiedAt": "2026-12-04T10:13:02.182Z",
+      "verifiedAt": "2026-12-04T19:15:56.765Z",
       "firstSeenAt": "2026-10-16T00:09:14.290Z"
     },
     {
@@ -4345,6 +4345,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "e46b875d-0453-48c3-9f66-de1590d8f021",
+      "eventId": "vg-run-2026-vargem-grande",
+      "version": "[\"2026-12-12\",[5],\"Parque dos Buritis (percurso na Av. Castelo Branco)\",null,null,\"Esgotadas\",\"https://guardalugar.com/evento/3fE0hu-6dzmimmjZC_1O-Q\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-04T19:15:56.765Z",
+      "notifiedAt": null
+    },
     {
       "id": "bcfefb9e-f9df-4220-9985-6f077a247716",
       "eventId": "trackfield-shopping-da-ilha-2027-sao-luis",
@@ -7050,7 +7058,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-04T10:50:34.503Z",
+  "lastChecked": "2026-12-04T19:15:56.765Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
