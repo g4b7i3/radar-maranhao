@@ -23,14 +23,14 @@
    "url": "https://centraldacorrida.com.br/evento/corridadoempreendedoracm2026",
    "titulo": "Central da Corrida - CORRIDA DO EMPREENDEDOR 2026",
    "maranhao": true,
-   "texto": "ORGANIZADOR\nACESSAR\nCORRIDA DO EMPREENDEDOR 2026\nDomingo, 13 de Dez de 2026 - 05:30\nSão Luís/ MA\nInscreva-se\nINFORMAÇÕES GERAIS\nRegulamento oficial\nPERCURSOS/ DISTÂNCIAS\n5 km\nVer mapa\n10 km\nVer mapa\npcd \nVer mapa\nENTREGA DE KIT\nVI – ENTREGA DE KITS\nArt 9º- A data e local de entrega será divulgado posteriormente, assim que tivermos a confirmação junto ao Contratante.\n1 – Caso o(a) atleta esteja impossibilitado de ir pessoalmente retirar o kit, pode autorizar terceiros a retirar o kit por ele(a). O mesmo pode informar na sua Área do Atleta no site da Central da Corrida o nome do terceiro que retirará o kit ou entregar cópia do RG e CPF para que o mesmo vá receber no dia da entrega.\n2 – O atleta que não retirar seu kit no dia informado, perderá o direito de recebê-lo, pois NÃO HAVERÁ ENTREGA DE KIT NO DIA DO EVENTO e nem após o mesmo.\nCompartilhe\nPREPARE-SE! FALTAM:\n9\nDias\n16\nhoras\n25\nMinutos\n10\nSegundos\nCENTRAL DE SUPORTE\nOrganizador do Evento\nEUCORRO EVENTOS ESPORTIVOS\nA Central da Corrida foi criada pensando nas necessidades e na comodidade de organizadores de eventos esportivos e atletas. Estamos aqui para auxiliar no gerenciamento do seu evento e oferecer aos atletas informações sobre provas em todo o Brasil e serviços de inscrição, de forma prática e segura. \nATLETAS\nAcessar\nCrie sua conta\nTermos de Uso\nORGANIZADORES\nServiços Oferecidos\nCrie sua conta\nTermos de Uso\nINSTITUCIONAL\nSobre Nós\nOportunidades\nPoítica de Privacidade\n© 2013 - 2026  - Central da Corrida - CNPJ: 11.458.400/0001-61 - Todos os direitos reservados."
+   "texto": "ORGANIZADOR\nACESSAR\nCORRIDA DO EMPREENDEDOR 2026\nDomingo, 13 de Dez de 2026 - 05:30\nSão Luís/ MA\nInscreva-se\nINFORMAÇÕES GERAIS\nRegulamento oficial\nPERCURSOS/ DISTÂNCIAS\n5 km\nVer mapa\n10 km\nVer mapa\npcd \nVer mapa\nENTREGA DE KIT\nVI – ENTREGA DE KITS\nArt 9º- A data e local de entrega será divulgado posteriormente, assim que tivermos a confirmação junto ao Contratante.\n1 – Caso o(a) atleta esteja impossibilitado de ir pessoalmente retirar o kit, pode autorizar terceiros a retirar o kit por ele(a). O mesmo pode informar na sua Área do Atleta no site da Central da Corrida o nome do terceiro que retirará o kit ou entregar cópia do RG e CPF para que o mesmo vá receber no dia da entrega.\n2 – O atleta que não retirar seu kit no dia informado, perderá o direito de recebê-lo, pois NÃO HAVERÁ ENTREGA DE KIT NO DIA DO EVENTO e nem após o mesmo.\nCompartilhe\nPREPARE-SE! FALTAM:\n8\nDias\n23\nhoras\n11\nMinutos\n28\nSegundos\nCENTRAL DE SUPORTE\nOrganizador do Evento\nEUCORRO EVENTOS ESPORTIVOS\nA Central da Corrida foi criada pensando nas necessidades e na comodidade de organizadores de eventos esportivos e atletas. Estamos aqui para auxiliar no gerenciamento do seu evento e oferecer aos atletas informações sobre provas em todo o Brasil e serviços de inscrição, de forma prática e segura. \nATLETAS\nAcessar\nCrie sua conta\nTermos de Uso\nORGANIZADORES\nServiços Oferecidos\nCrie sua conta\nTermos de Uso\nINSTITUCIONAL\nSobre Nós\nOportunidades\nPoítica de Privacidade\n© 2013 - 2026  - Central da Corrida - CNPJ: 11.458.400/0001-61 - Todos os direitos reservados."
   }
  ],
  "api": [
   {
    "url": "https://centraldacorrida.com.br/user/hi",
    "status": 200,
-   "body": "{\"bubble_session_uid\":\"1796313807790x462733018756249400\"}"
+   "body": "{\"bubble_session_uid\":\"1796375832895x720444785441475300\"}"
   },
   {
    "url": "https://centraldacorrida.com.br/user/apm",
@@ -40,7 +40,7 @@
   {
    "url": "https://centraldacorrida.com.br/user/hi",
    "status": 200,
-   "body": "{\"bubble_session_uid\":\"1796313807790x462733018756249400\"}"
+   "body": "{\"bubble_session_uid\":\"1796375832895x720444785441475300\"}"
   },
   {
    "url": "https://centraldacorrida.com.br/user/apm",
@@ -50,12 +50,12 @@
   {
    "url": "https://centraldacorrida.com.br/user/hi",
    "status": 200,
-   "body": "{\"bubble_session_uid\":\"1796313807790x462733018756249400\"}"
+   "body": "{\"bubble_session_uid\":\"1796375832895x720444785441475300\"}"
   },
   {
    "url": "https://centraldacorrida.com.br/elasticsearch/msearch",
    "status": 200,
-   "body": "{\"responses\":[{\"hits\":{\"hits\":[],\"total\":0},\"extras\":[],\"at_end\":true,\"search_version\":1796313869537}],\"bulk_watch_results\":[{\"search_ids\":[\"3665a3b815492141ac1ae3bd109028d0\"],\"expires\":1796326272268}]}"
+   "body": "{\"responses\":[{\"hits\":{\"hits\":[],\"total\":0},\"extras\":[],\"at_end\":true,\"search_version\":1796375892295}],\"bulk_watch_results\":[{\"search_ids\":[\"3665a3b815492141ac1ae3bd109028d0\"],\"expires\":1796397192283}]}"
   },
   {
    "url": "https://centraldacorrida.com.br/user/apm",
@@ -64,5 +64,5 @@
   }
  ],
  "totalLinks": 2,
- "coletadoEm": "2026-12-03T16:04:50.070Z"
+ "coletadoEm": "2026-12-04T09:18:31.632Z"
 }

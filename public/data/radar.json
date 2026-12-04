@@ -2816,7 +2816,7 @@
       "location": "Parque dos Buritis (percurso na Av. Castelo Branco)",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Encerradas",
       "officialUrl": "https://guardalugar.com/evento/3fE0hu-6dzmimmjZC_1O-Q",
       "sourceUrl": "https://guardalugar.com/evento/3fE0hu-6dzmimmjZC_1O-Q",
       "sourceName": "GuardaLugar (página de inscrição)",
@@ -2830,7 +2830,7 @@
         "text": "A partir de R$ 79,90"
       },
       "start": "18:30",
-      "verifiedAt": "2026-10-16T00:09:14.290Z",
+      "verifiedAt": "2026-12-04T10:13:02.182Z",
       "firstSeenAt": "2026-10-16T00:09:14.290Z"
     },
     {
@@ -4314,6 +4314,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "87e4c7eb-5f8c-4b73-b273-dacf9a18eb25",
+      "eventId": "vg-run-2026-vargem-grande",
+      "version": "[\"2026-12-12\",[5],\"Parque dos Buritis (percurso na Av. Castelo Branco)\",null,null,\"Encerradas\",\"https://guardalugar.com/evento/3fE0hu-6dzmimmjZC_1O-Q\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-04T10:13:02.182Z",
+      "notifiedAt": null
+    },
     {
       "id": "21d76cf3-c5eb-4fec-9b90-1da365da7387",
       "eventId": "corrida-70-anos-colegio-batista-2027-sao-luis",
@@ -6987,7 +6995,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-03T16:06:28.054Z",
+  "lastChecked": "2026-12-04T10:13:02.182Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
