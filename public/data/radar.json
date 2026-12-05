@@ -4351,7 +4351,7 @@
       "version": "[\"2026-12-12\",[5],\"Parque dos Buritis (percurso na Av. Castelo Branco)\",null,null,\"Esgotadas\",\"https://guardalugar.com/evento/3fE0hu-6dzmimmjZC_1O-Q\"]",
       "kind": "Alteração importante",
       "at": "2026-12-04T19:15:56.765Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-05T10:50:25.381Z"
     },
     {
       "id": "bcfefb9e-f9df-4220-9985-6f077a247716",
@@ -7058,7 +7058,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-04T19:15:56.765Z",
+  "lastChecked": "2026-12-05T10:49:58.675Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
