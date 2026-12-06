@@ -4306,7 +4306,7 @@
       "registrationOpen": null,
       "registrationClose": null,
       "status": "Abertas",
-      "officialUrl": "https://centraldacorrida.com.br/",
+      "officialUrl": "https://centraldacorrida.com.br/evento/corrida70anoscolegiobatista",
       "sourceUrl": "https://centraldacorrida.com.br/",
       "sourceName": "Central da Corrida",
       "publishedAt": null,
@@ -4316,7 +4316,7 @@
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-03T16:06:28.054Z",
+      "verifiedAt": "2026-12-06T19:07:55.410Z",
       "firstSeenAt": "2026-12-03T14:33:49.764Z"
     },
     {
@@ -4351,6 +4351,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "20c61010-c770-4908-808d-ae0f45043af7",
+      "eventId": "corrida-70-anos-colegio-batista-2027-sao-luis",
+      "version": "[\"2027-02-20\",[],\"Local a confirmar\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/corrida70anoscolegiobatista\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-06T19:07:55.410Z",
+      "notifiedAt": null
+    },
     {
       "id": "e34c4f47-fafb-41e7-b4d2-747b848f0289",
       "eventId": "com-proposito-2027-sao-luis",
@@ -7072,7 +7080,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-06T10:50:01.377Z",
+  "lastChecked": "2026-12-06T19:07:55.410Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
