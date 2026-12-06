@@ -2413,8 +2413,10 @@
       "state": "MA",
       "modality": "Rua",
       "date": "2027-01-31",
-      "distances": [],
-      "location": "Local a confirmar",
+      "distances": [
+        5
+      ],
+      "location": "Praça do Pescador, Avenida Litorânea",
       "registrationOpen": null,
       "registrationClose": null,
       "status": "Abertas",
@@ -2423,12 +2425,16 @@
       "sourceName": "Central da Corrida",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição (Central da Corrida)",
-      "notes": "Largada às 6h. Inscrições abertas na Central da Corrida.",
-      "prize": null,
+      "notes": "Largada às 6h. Regulamento na Central da Corrida: 5 km (a partir de 14 anos) e kids de 300 m a 800 m (3 a 13 anos), largada na Praça do Pescador, Av. Litorânea. Falta confirmar prazo de inscrição e preço.",
+      "prize": {
+        "kind": "trofeu",
+        "top": null,
+        "summary": "Troféu + premiação especial (não especificada) do 1º ao 5º geral nos 5 km e PCD; troféus aos 3 primeiros por faixa etária."
+      },
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-02T10:05:53.115Z",
+      "verifiedAt": "2026-12-06T10:50:01.377Z",
       "firstSeenAt": "2026-10-14T15:58:57.274Z"
     },
     {
@@ -4345,6 +4351,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "e34c4f47-fafb-41e7-b4d2-747b848f0289",
+      "eventId": "com-proposito-2027-sao-luis",
+      "version": "[\"2027-01-31\",[5],\"Praça do Pescador, Avenida Litorânea\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/2-corrida-com-proposito\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-06T10:50:01.377Z",
+      "notifiedAt": "2026-12-06T10:50:26.544Z"
+    },
     {
       "id": "e46b875d-0453-48c3-9f66-de1590d8f021",
       "eventId": "vg-run-2026-vargem-grande",
@@ -7058,7 +7072,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-05T10:49:58.675Z",
+  "lastChecked": "2026-12-06T10:50:01.377Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
