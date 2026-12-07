@@ -2074,11 +2074,15 @@
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
       "notes": "1ª edição. Concentração às 5h, largada às 6h30. Também tem caminhada de 3 km. Um calendário cita 42 km, mas a página oficial mostra só 3 e 5 km.",
-      "prize": null,
+      "prize": {
+        "kind": "trofeu",
+        "top": null,
+        "summary": "Sympla: pódio masculino e feminino só na prova de 5 km; nenhum valor em dinheiro divulgado."
+      },
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-10-19T12:57:04.561Z",
+      "verifiedAt": "2026-12-07T10:55:27.127Z",
       "firstSeenAt": "2026-10-14T15:18:30.039Z"
     },
     {
@@ -3803,13 +3807,13 @@
       "location": "Estacionamento do Centro de Ensino Estado de Goiás",
       "registrationOpen": null,
       "registrationClose": "2026-12-17",
-      "status": "Abertas",
+      "status": "Esgotadas",
       "officialUrl": "https://www.metasportoficial.com.br/eventos/paiva-run-2026",
       "sourceUrl": "https://www.metasportoficial.com.br/eventos/paiva-run-2026",
       "sourceName": "Meta Sport",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição oficial",
-      "notes": "2ª edição, organização Israel Paiva Assessoria. Página da Meta Sport: 20/12/2026 (domingo), largada às 6h para 5 e 10 km, no estacionamento do Centro de Ensino Estado de Goiás, Imperatriz. Inscrições abertas até 17/12/2026 ou até esgotar, R$ 79,90. Kit, regulamento e premiação ainda não publicados.",
+      "notes": "2ª edição, organização Israel Paiva Assessoria. Página da Meta Sport: 20/12/2026 (domingo), largada às 6h para 5 e 10 km, no estacionamento do Centro de Ensino Estado de Goiás, Imperatriz. Em 07/12/2026 a página mostra INSCRIÇÕES ESGOTADAS nos 5 e 10 km (prazo de pagamento encerrou em 05/12). Kit em 18/12 (14h–19h) e 19/12 (9h–14h) na MK2 Sportwear, Av. Dorgival Pinheiro de Sousa, 889, Centro. Regulamento em PDF na página (não lido): premiação a confirmar.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -3817,7 +3821,7 @@
         "text": "R$ 79,90 (5 e 10 km)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-11-17T10:56:50.214Z",
+      "verifiedAt": "2026-12-07T10:55:27.127Z",
       "firstSeenAt": "2026-11-10T10:57:12.181Z"
     },
     {
@@ -4016,7 +4020,7 @@
       "sourceName": "Meta Sport",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial (Meta Sport)",
-      "notes": "Sábado. Corrida CREA-MA 2026 – Etapa São Luís (a de Imperatriz é em 06/12), organização da Meta Sport. Largadas: PCD 5 km às 6h, 10 km às 6h15, 5 km às 6h25 e 3 km às 6h30, na Praça dos Pescadores. Inscrições abertas na Meta Sport até 10/12/2026 ou até esgotar: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada; PCD R$ 34,95. Kit em 10/12 (16h–20h) e 11/12 (9h–14h) no Golden Shopping, Av. dos Holandeses, Calhau. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
+      "notes": "Sábado. Corrida CREA-MA 2026 – Etapa São Luís (a de Imperatriz é em 06/12), organização da Meta Sport. Largadas: PCD 5 km às 6h, 10 km às 6h15, 5 km às 6h25 e 3 km às 6h30, na Praça dos Pescadores. Inscrições abertas na Meta Sport até 10/12/2026 ou até esgotar: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada; PCD R$ 34,95. Kit em 10/12 (10h–21h) e 11/12 (10h–19h) no Golden Shopping, Av. dos Holandeses, Calhau. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -4024,7 +4028,7 @@
         "text": "R$ 49,90 (CREA-MA) a R$ 69,90 + 1 kg de alimento"
       },
       "start": "06:00",
-      "verifiedAt": "2026-11-22T10:51:21.704Z",
+      "verifiedAt": "2026-12-07T10:55:31.139Z",
       "firstSeenAt": "2026-11-18T10:56:33.191Z"
     },
     {
@@ -4301,7 +4305,10 @@
       "state": "MA",
       "modality": "Rua",
       "date": "2027-02-20",
-      "distances": [],
+      "distances": [
+        5,
+        10
+      ],
       "location": "Local a confirmar",
       "registrationOpen": null,
       "registrationClose": null,
@@ -4310,13 +4317,13 @@
       "sourceUrl": "https://centraldacorrida.com.br/",
       "sourceName": "Central da Corrida",
       "publishedAt": null,
-      "confidence": "Plataforma de inscrição (Central da Corrida)",
-      "notes": "Largada às 06h. Encontrada automaticamente na Central da Corrida; detalhes na página da plataforma.",
+      "confidence": "Plataforma de inscrição oficial (Central da Corrida)",
+      "notes": "Sábado, largada às 6h. Página da Central da Corrida: 5 e 10 km (também PCD 5 km e categorias 60+), além de caminhada de 3 km não competitiva. Organização Colégio Batista / EuCorro. Kit em 19/02/2027, das 8h às 18h, no Colégio Batista Daniel de La Touche, Av. João Pessoa, 214-B, João Paulo. Local de largada, preço e premiação ainda não confirmados.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-06T19:07:55.410Z",
+      "verifiedAt": "2026-12-07T10:55:27.127Z",
       "firstSeenAt": "2026-12-03T14:33:49.764Z"
     },
     {
@@ -4352,12 +4359,28 @@
   ],
   "changes": [
     {
+      "id": "a778af8c-ac50-45db-88fa-be271309d0eb",
+      "eventId": "corrida-70-anos-colegio-batista-2027-sao-luis",
+      "version": "[\"2027-02-20\",[5,10],\"Local a confirmar\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/corrida70anoscolegiobatista\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-07T10:55:27.127Z",
+      "notifiedAt": "2026-12-07T10:55:59.849Z"
+    },
+    {
+      "id": "32023c80-8289-4a57-ae82-4b1df6cab33e",
+      "eventId": "paiva-run-2026-imperatriz",
+      "version": "[\"2026-12-20\",[5,10],\"Estacionamento do Centro de Ensino Estado de Goiás\",null,\"2026-12-17\",\"Esgotadas\",\"https://www.metasportoficial.com.br/eventos/paiva-run-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-07T10:55:27.127Z",
+      "notifiedAt": "2026-12-07T10:55:59.849Z"
+    },
+    {
       "id": "20c61010-c770-4908-808d-ae0f45043af7",
       "eventId": "corrida-70-anos-colegio-batista-2027-sao-luis",
       "version": "[\"2027-02-20\",[],\"Local a confirmar\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/corrida70anoscolegiobatista\"]",
       "kind": "Alteração importante",
       "at": "2026-12-06T19:07:55.410Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-07T10:55:59.849Z"
     },
     {
       "id": "e34c4f47-fafb-41e7-b4d2-747b848f0289",
@@ -7080,7 +7103,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-06T19:07:55.410Z",
+  "lastChecked": "2026-12-07T10:55:31.139Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
