@@ -3807,21 +3807,21 @@
       "location": "Estacionamento do Centro de Ensino Estado de Goiás",
       "registrationOpen": null,
       "registrationClose": "2026-12-17",
-      "status": "Esgotadas",
+      "status": "Abertas",
       "officialUrl": "https://www.metasportoficial.com.br/eventos/paiva-run-2026",
       "sourceUrl": "https://www.metasportoficial.com.br/eventos/paiva-run-2026",
       "sourceName": "Meta Sport",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição oficial",
-      "notes": "2ª edição, organização Israel Paiva Assessoria. Página da Meta Sport: 20/12/2026 (domingo), largada às 6h para 5 e 10 km, no estacionamento do Centro de Ensino Estado de Goiás, Imperatriz. Em 07/12/2026 a página mostra INSCRIÇÕES ESGOTADAS nos 5 e 10 km (prazo de pagamento encerrou em 05/12). Kit em 18/12 (14h–19h) e 19/12 (9h–14h) na MK2 Sportwear, Av. Dorgival Pinheiro de Sousa, 889, Centro. Regulamento em PDF na página (não lido): premiação a confirmar.",
+      "notes": "2ª edição, organização Israel Paiva Assessoria. Página da Meta Sport: 20/12/2026 (domingo), largada às 6h para 5 e 10 km, no estacionamento do Centro de Ensino Estado de Goiás, Imperatriz. Em 08/12/2026 a página voltou a mostrar INSCRIÇÕES ABERTAS com lote extra sem medalha (kit econômico: camiseta, pulseira, sorteio) a R$ 49,90 nos 5 e 10 km; inscrições até 17/12 ou até esgotar, pagamentos até 15/12 às 23h59. Kit em 18/12 (14h–19h) e 19/12 (9h–14h) na MK2 Sportwear, Av. Dorgival Pinheiro de Sousa, 889, Centro. Regulamento em PDF na página (não lido): premiação a confirmar.",
       "prize": null,
       "elevation": null,
       "price": {
-        "min": 79.9,
-        "text": "R$ 79,90 (5 e 10 km)"
+        "min": 49.9,
+        "text": "R$ 49,90 lote extra (sem medalha)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-07T10:55:27.127Z",
+      "verifiedAt": "2026-12-08T10:54:38.365Z",
       "firstSeenAt": "2026-11-10T10:57:12.181Z"
     },
     {
@@ -4020,7 +4020,7 @@
       "sourceName": "Meta Sport",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial (Meta Sport)",
-      "notes": "Sábado. Corrida CREA-MA 2026 – Etapa São Luís (a de Imperatriz é em 06/12), organização da Meta Sport. Largadas: PCD 5 km às 6h, 10 km às 6h15, 5 km às 6h25 e 3 km às 6h30, na Praça dos Pescadores. Inscrições abertas na Meta Sport até 10/12/2026 ou até esgotar: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada; PCD R$ 34,95. Kit em 10/12 (10h–21h) e 11/12 (10h–19h) no Golden Shopping, Av. dos Holandeses, Calhau. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
+      "notes": "Sábado. Corrida CREA-MA 2026 – Etapa São Luís (a de Imperatriz é em 06/12), organização da Meta Sport. Largadas: PCD 5 km às 6h, 10 km às 6h15, 5 km às 6h25 e 3 km às 6h30, na Praça dos Pescadores. Inscrições abertas na Meta Sport (em 08/12/2026 o percurso de 5 km aparece como esgotado; 3 km, 10 km e PCD 5 km seguem abertos) até 10/12/2026 ou até esgotar: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada; PCD R$ 34,95. Kit em 10/12 (10h–21h) e 11/12 (10h–19h) no Golden Shopping, Av. dos Holandeses, Calhau. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -4028,7 +4028,7 @@
         "text": "R$ 49,90 (CREA-MA) a R$ 69,90 + 1 kg de alimento"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-07T10:55:31.139Z",
+      "verifiedAt": "2026-12-08T10:54:38.365Z",
       "firstSeenAt": "2026-11-18T10:56:33.191Z"
     },
     {
@@ -4355,9 +4355,43 @@
       "start": null,
       "verifiedAt": "2026-12-04T10:50:34.503Z",
       "firstSeenAt": "2026-12-04T10:50:34.503Z"
+    },
+    {
+      "id": "mirante-2027-caxias",
+      "name": "Circuito de Corrida Mirante",
+      "edition": "2027",
+      "city": "Caxias",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-08-22",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": null,
+      "sourceUrl": "https://roadrunners.run/evento/2027-circuito-de-corrida-mirante-caxias/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Listada no Road Runners para Caxias em 22/08/2027, organização informada: Meta Sport (link indicado: metasportoficial.com.br/eventos/corrida-mirante-caxias, não aberto nesta conferência). Distâncias, local, horário e inscrições ainda não informados.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-08T10:54:38.365Z",
+      "firstSeenAt": "2026-12-08T10:54:38.365Z"
     }
   ],
   "changes": [
+    {
+      "id": "b65fdc47-6bbc-455c-9628-e88c59c272a5",
+      "eventId": "mirante-2027-caxias",
+      "version": "[\"2027-08-22\",[],\"Local a confirmar\",null,null,\"Consultar\",null]",
+      "kind": "Nova prova",
+      "at": "2026-12-08T10:54:38.365Z",
+      "notifiedAt": "2026-12-08T10:55:12.444Z"
+    },
     {
       "id": "a778af8c-ac50-45db-88fa-be271309d0eb",
       "eventId": "corrida-70-anos-colegio-batista-2027-sao-luis",
@@ -7103,7 +7137,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-07T10:55:31.139Z",
+  "lastChecked": "2026-12-08T10:54:38.365Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
