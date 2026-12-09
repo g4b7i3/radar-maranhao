@@ -1870,13 +1870,13 @@
       "location": "Praça do Pescador, Avenida Litorânea",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Consultar",
       "officialUrl": "https://uticket.com.br/slz-run-inscricao-social-limitada/01M1M6A8YF46EI",
       "sourceUrl": "https://running.life/en/event/slz-run",
       "sourceName": "running.life",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial (Uticket)",
-      "notes": "Domingo, largada às 5h30. Inscrição social com vagas limitadas pela Uticket: lote promocional (2º lote) a R$ 69 + taxa. Distâncias segundo o running.life; a página não informa.",
+      "notes": "Domingo, largada às 5h30, na Praça do Pescador (Av. Litorânea, 4498). Inscrição social com vagas limitadas pela Uticket; em outubro o lote promocional (2º lote) custava R$ 69 + taxa. Desde 26/11/2026 a página da Uticket mostra \"Ingressos Indisponíveis – Não há ingressos disponíveis para esse evento\", sem dizer se esgotou ou se vem novo lote: confirmar com a organização (produtora Savia Castro). Distâncias segundo o running.life; a página não informa.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -1884,7 +1884,7 @@
         "text": "R$ 69 + taxa"
       },
       "start": "05:30",
-      "verifiedAt": "2026-10-19T12:57:04.561Z",
+      "verifiedAt": "2026-12-09T10:54:28.508Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -2924,12 +2924,12 @@
       "sourceName": "Central da Corrida",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição (Central da Corrida)",
-      "notes": "Quinta-feira, 31/12, largada às 5h30. Inscrições abertas na Central da Corrida (vistas abertas a partir de 28/10; organização EuCorro Eventos Esportivos). Percursos de 5, 10 e 15 km, mais categorias 60+ e PCD 5 km. Cupom VIRADA15 dá desconto no kit básico até 59 anos; 60+ e PCD têm desconto automático. Kits: local e data divulgados até uma semana antes. Local de largada, preço e prazo a confirmar.",
+      "notes": "Quinta-feira, 31/12, largada às 5h30. Inscrições abertas na Central da Corrida (vistas abertas a partir de 28/10; organização EuCorro Eventos Esportivos). Percursos de 5, 10 e 15 km, mais categorias 60+ e PCD 5 km. Cupom VIRADA15 dá desconto no kit básico até 59 anos; 60+ e PCD têm desconto automático. Kit em 29/12 (terça), das 9h30 às 20h, na loja FitStore (Av. dos Holandeses, loja 03, nº 10, Calhau), segundo o regulamento. Local de largada, preço e prazo a confirmar.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-10-29T10:54:38.671Z",
+      "verifiedAt": "2026-12-09T10:54:28.508Z",
       "firstSeenAt": "2026-10-17T23:41:12.413Z"
     },
     {
@@ -3807,13 +3807,13 @@
       "location": "Estacionamento do Centro de Ensino Estado de Goiás",
       "registrationOpen": null,
       "registrationClose": "2026-12-17",
-      "status": "Abertas",
+      "status": "Esgotadas",
       "officialUrl": "https://www.metasportoficial.com.br/eventos/paiva-run-2026",
       "sourceUrl": "https://www.metasportoficial.com.br/eventos/paiva-run-2026",
       "sourceName": "Meta Sport",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição oficial",
-      "notes": "2ª edição, organização Israel Paiva Assessoria. Página da Meta Sport: 20/12/2026 (domingo), largada às 6h para 5 e 10 km, no estacionamento do Centro de Ensino Estado de Goiás, Imperatriz. Em 08/12/2026 a página voltou a mostrar INSCRIÇÕES ABERTAS com lote extra sem medalha (kit econômico: camiseta, pulseira, sorteio) a R$ 49,90 nos 5 e 10 km; inscrições até 17/12 ou até esgotar, pagamentos até 15/12 às 23h59. Kit em 18/12 (14h–19h) e 19/12 (9h–14h) na MK2 Sportwear, Av. Dorgival Pinheiro de Sousa, 889, Centro. Regulamento em PDF na página (não lido): premiação a confirmar.",
+      "notes": "2ª edição, organização Israel Paiva Assessoria. Página da Meta Sport: 20/12/2026 (domingo), largada às 6h para 5 e 10 km, no estacionamento do Centro de Ensino Estado de Goiás, Imperatriz. Em 09/12/2026 a página mostra INSCRIÇÕES ESGOTADAS, com os percursos de 5 e 10 km esgotados (no dia 08/12 o lote extra sem medalha, a R$ 49,90, ainda estava aberto). Kit em 18/12 (14h–19h) e 19/12 (9h–14h) na MK2 Sportwear, Av. Dorgival Pinheiro de Sousa, 889, Centro. Regulamento em PDF na página (não lido): premiação a confirmar.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -3821,7 +3821,7 @@
         "text": "R$ 49,90 lote extra (sem medalha)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-08T10:54:38.365Z",
+      "verifiedAt": "2026-12-09T10:54:28.508Z",
       "firstSeenAt": "2026-11-10T10:57:12.181Z"
     },
     {
@@ -3990,12 +3990,12 @@
       "sourceName": "Road Runners (texto do organizador) e Vamu Correr",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição (Central da Corrida); distância pelo texto do organizador reproduzido no Road Runners",
-      "notes": "Organização da Equipe Silvert Atletismo com a Prefeitura de Presidente Juscelino. Percurso de 6 km, masculino e feminino, tempo máximo de 1h30. Largada às 6h. Inscrições abertas na Central da Corrida. Contato: (98) 98562-3424 (Silvestre). Local de largada a confirmar.",
+      "notes": "Organização da Equipe Silvert Atletismo com a Prefeitura de Presidente Juscelino. Percurso de 6 km, masculino e feminino, tempo máximo de 1h30. Largada às 6h. Inscrições abertas na Central da Corrida. Contato: (98) 98562-3424 (Silvestre). Kit (número de peito e camisa) em 24 e 25/12, das 8h às 12h e das 15h às 17h30, na Secretaria Municipal de Cultura, Praça Água Vermelha. Local de largada a confirmar.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-11-30T10:52:24.115Z",
+      "verifiedAt": "2026-12-09T10:54:28.508Z",
       "firstSeenAt": "2026-11-17T19:48:26.523Z"
     },
     {
@@ -4384,6 +4384,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "b87909ab-b8df-4faa-b6c2-3a6540c2b5e3",
+      "eventId": "slz-run-2027-sao-luis",
+      "version": "[\"2027-01-24\",[5,10],\"Praça do Pescador, Avenida Litorânea\",null,null,\"Consultar\",\"https://uticket.com.br/slz-run-inscricao-social-limitada/01M1M6A8YF46EI\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-09T10:54:28.508Z",
+      "notifiedAt": "2026-12-09T10:54:57.901Z"
+    },
     {
       "id": "b65fdc47-6bbc-455c-9628-e88c59c272a5",
       "eventId": "mirante-2027-caxias",
@@ -7137,7 +7145,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-08T10:54:38.365Z",
+  "lastChecked": "2026-12-09T10:54:28.508Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
