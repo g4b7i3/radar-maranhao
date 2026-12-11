@@ -3451,12 +3451,12 @@
       "sourceName": "Central da Corrida",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição (Central da Corrida)",
-      "notes": "Domingo, 13/12/2026, largada às 5h30, em São Luís. Organização: EuCorro Eventos Esportivos. Página da Central da Corrida: 5 km, 10 km e categoria PCD, inscrições abertas. Local, preço, prazo e data da entrega do kit ainda não divulgados.",
+      "notes": "Domingo, 13/12/2026, largada às 5h30, em São Luís. Organização: EuCorro Eventos Esportivos. 5 km, 10 km e categoria PCD. Inscrições encerradas na Central da Corrida (conferido em 11/12). Kit entregue em 11/12, das 9h às 17h, na concessionária Volvo da Av. dos Holandeses (perto do Golden Shopping). Local de largada e preço não aparecem na página.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-12-11T03:58:36.726Z",
+      "verifiedAt": "2026-12-11T10:54:11.852Z",
       "firstSeenAt": "2026-10-27T20:28:42.930Z"
     },
     {
@@ -4390,7 +4390,7 @@
       "version": "[\"2026-12-13\",[5,10],\"Local a confirmar\",null,null,\"Encerradas\",\"https://centraldacorrida.com.br/evento/corridadoempreendedoracm2026\"]",
       "kind": "Alteração importante",
       "at": "2026-12-11T03:58:36.726Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-11T10:54:35.885Z"
     },
     {
       "id": "b87909ab-b8df-4faa-b6c2-3a6540c2b5e3",
@@ -7153,7 +7153,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-11T03:58:36.726Z",
+  "lastChecked": "2026-12-11T10:54:11.852Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
