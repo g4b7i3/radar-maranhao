@@ -2827,7 +2827,7 @@
       "location": "Parque dos Buritis (percurso na Av. Castelo Branco)",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Esgotadas",
+      "status": "Abertas",
       "officialUrl": "https://guardalugar.com/evento/3fE0hu-6dzmimmjZC_1O-Q",
       "sourceUrl": "https://guardalugar.com/evento/3fE0hu-6dzmimmjZC_1O-Q",
       "sourceName": "GuardaLugar (página de inscrição)",
@@ -2841,7 +2841,7 @@
         "text": "A partir de R$ 79,90"
       },
       "start": "18:30",
-      "verifiedAt": "2026-12-04T19:15:56.765Z",
+      "verifiedAt": "2026-12-11T03:58:36.726Z",
       "firstSeenAt": "2026-10-16T00:09:14.290Z"
     },
     {
@@ -3445,7 +3445,7 @@
       "location": "Local a confirmar",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Encerradas",
       "officialUrl": "https://centraldacorrida.com.br/evento/corridadoempreendedoracm2026",
       "sourceUrl": "https://centraldacorrida.com.br/",
       "sourceName": "Central da Corrida",
@@ -3456,7 +3456,7 @@
       "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-11-02T10:51:40.113Z",
+      "verifiedAt": "2026-12-11T03:58:36.726Z",
       "firstSeenAt": "2026-10-27T20:28:42.930Z"
     },
     {
@@ -4384,6 +4384,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "69d178dc-5d16-4073-ab33-5f4cdc150ecf",
+      "eventId": "corrida-do-empreendedor-2026-sao-luis",
+      "version": "[\"2026-12-13\",[5,10],\"Local a confirmar\",null,null,\"Encerradas\",\"https://centraldacorrida.com.br/evento/corridadoempreendedoracm2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-11T03:58:36.726Z",
+      "notifiedAt": null
+    },
     {
       "id": "b87909ab-b8df-4faa-b6c2-3a6540c2b5e3",
       "eventId": "slz-run-2027-sao-luis",
@@ -7145,7 +7153,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-10T10:54:41.759Z",
+  "lastChecked": "2026-12-11T03:58:36.726Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
