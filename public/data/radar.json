@@ -1908,15 +1908,19 @@
       "sourceName": "Agenda Off Road",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "5ª etapa do Maraui Race: 7 km com obstáculos e 9 km de trail livre. Concentração às 6h, largadas às 7h30 e 7h40. Inscrição R$ 161.",
-      "prize": null,
+      "notes": "5ª etapa do Maraui Race: 7 km com obstáculos e 9 km de trail livre, no Marauí Bike Park. Concentração às 6h, largadas às 7h30 e 7h40; tempo máximo de 7h30. Inscrição individual, em dupla ou trio. Lotes do regulamento: R$ 150 (até 01/11), R$ 160 (até 02/12), R$ 170 (03/12 a 03/01/2027) e R$ 180 (04/01 a 04/04/2027), mais taxa; a página mostra \"a partir de R$ 171,60\" e 300 vagas.",
+      "prize": {
+        "kind": "trofeu",
+        "top": null,
+        "summary": "Regulamento: troféus do 1º ao 5º por faixa etária (masc. e fem.) no individual e do 1º ao 3º em duplas, trios e PCD."
+      },
       "elevation": null,
       "price": {
-        "min": 161,
-        "text": "R$ 161"
+        "min": 170,
+        "text": "R$ 170 + taxa (3º lote, até 03/01/2027)"
       },
       "start": "07:30",
-      "verifiedAt": "2026-10-19T12:57:04.561Z",
+      "verifiedAt": "2026-12-12T10:55:02.398Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -4014,13 +4018,13 @@
       "location": "Praça dos Pescadores, Av. Litorânea, 4498, São Marcos",
       "registrationOpen": null,
       "registrationClose": "2026-12-10",
-      "status": "Abertas",
+      "status": "Esgotadas",
       "officialUrl": "https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026-sao-luis",
       "sourceUrl": "https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026-sao-luis",
       "sourceName": "Meta Sport",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial (Meta Sport)",
-      "notes": "Sábado. Corrida CREA-MA 2026 – Etapa São Luís (a de Imperatriz foi em 06/12), organização da Meta Sport. Largadas segundo a página da Meta Sport em 10/12/2026: PCD 5 km às 5h25, 10 km às 5h30, 5 km e 3 km às 5h45, na Praça dos Pescadores. Inscrições na Meta Sport até 10/12/2026 ou até esgotar; em 10/12 os percursos de 3 km, 5 km e PCD 5 km aparecem esgotados e só os 10 km seguem abertos: profissionais CREA-MA R$ 49,90 e público geral R$ 69,90, mais 1 kg de alimento na retirada. Kit em 10/12 (10h–21h) e 11/12 (10h–19h) no Golden Shopping, Av. dos Holandeses, Calhau. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
+      "notes": "Sábado. Corrida CREA-MA 2026 – Etapa São Luís (a de Imperatriz foi em 06/12), organização da Meta Sport. Largadas segundo a página da Meta Sport: PCD 5 km às 5h25, 10 km às 5h30, 5 km e 3 km às 5h45, na Praça dos Pescadores. Na coleta de 12/12/2026 a página da Meta Sport mostra os quatro percursos (3, 5, 10 km e PCD 5 km) esgotados e \"Inscrições esgotadas\"; os preços eram R$ 49,90 (profissionais CREA-MA) e R$ 69,90 (público geral), mais 1 kg de alimento. Kit em 10/12 (10h–21h) e 11/12 (10h–19h) no Golden Shopping, Av. dos Holandeses, Calhau. Regulamento em PDF na página (não lido): premiação e percurso a confirmar.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -4028,7 +4032,7 @@
         "text": "R$ 49,90 (CREA-MA) a R$ 69,90 + 1 kg de alimento"
       },
       "start": "05:25",
-      "verifiedAt": "2026-12-10T10:54:41.759Z",
+      "verifiedAt": "2026-12-12T10:55:02.398Z",
       "firstSeenAt": "2026-11-18T10:56:33.191Z"
     },
     {
@@ -4384,6 +4388,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "eae575bb-0566-4df0-8eab-a34c1794458d",
+      "eventId": "engenharias-2026-sao-luis",
+      "version": "[\"2026-12-12\",[3,5,10],\"Praça dos Pescadores, Av. Litorânea, 4498, São Marcos\",null,\"2026-12-10\",\"Esgotadas\",\"https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026-sao-luis\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-12T10:55:02.398Z",
+      "notifiedAt": "2026-12-12T10:55:30.729Z"
+    },
     {
       "id": "69d178dc-5d16-4073-ab33-5f4cdc150ecf",
       "eventId": "corrida-do-empreendedor-2026-sao-luis",
@@ -7153,7 +7165,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-11T10:54:11.852Z",
+  "lastChecked": "2026-12-12T10:55:02.398Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
