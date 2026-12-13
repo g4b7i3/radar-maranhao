@@ -1524,7 +1524,7 @@
       "location": "3º Batalhão de Bombeiros Militar, Rua Leôncio Pires Dourado, 1286, Bacuri",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Encerradas",
       "officialUrl": "https://topchip.com.br/corrida-do-fogo-2026",
       "sourceUrl": "https://topchip.com.br/corrida-do-fogo-2026",
       "sourceName": "Topchip",
@@ -1539,7 +1539,7 @@
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-10-19T12:57:04.561Z",
+      "verifiedAt": "2026-12-13T02:34:59.189Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -4389,6 +4389,14 @@
   ],
   "changes": [
     {
+      "id": "7a9b8e5f-4b87-4a15-a92c-d641e14584ee",
+      "eventId": "fogo-2026-imperatriz",
+      "version": "[\"2026-12-13\",[6,10],\"3º Batalhão de Bombeiros Militar, Rua Leôncio Pires Dourado, 1286, Bacuri\",null,null,\"Encerradas\",\"https://topchip.com.br/corrida-do-fogo-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-13T02:34:59.189Z",
+      "notifiedAt": null
+    },
+    {
       "id": "eae575bb-0566-4df0-8eab-a34c1794458d",
       "eventId": "engenharias-2026-sao-luis",
       "version": "[\"2026-12-12\",[3,5,10],\"Praça dos Pescadores, Av. Litorânea, 4498, São Marcos\",null,\"2026-12-10\",\"Esgotadas\",\"https://www.metasportoficial.com.br/eventos/corrida-das-engenharias-2026-sao-luis\"]",
@@ -7165,7 +7173,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-12T10:55:02.398Z",
+  "lastChecked": "2026-12-13T02:34:59.189Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
