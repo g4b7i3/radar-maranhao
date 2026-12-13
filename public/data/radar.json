@@ -3017,13 +3017,13 @@
       "location": "Pindaré-Mirim (local de largada a confirmar)",
       "registrationOpen": null,
       "registrationClose": "2026-12-10",
-      "status": "Abertas",
+      "status": "Encerradas",
       "officialUrl": "https://correma.com.br/corridas/corrida-natalina",
       "sourceUrl": "https://correma.com.br/corridas/corrida-natalina",
       "sourceName": "Correma",
       "publishedAt": null,
       "confidence": "Fonte única: página oficial da prova na Correma (conferida por print)",
-      "notes": "Largada às 5h. Inscrições até 10/12/2026: 1º lote R$ 80 + R$ 8 de taxa (R$ 88). Organização: Liga Desportiva Pindareense. Medalha para todos que concluírem. Local de largada a confirmar.",
+      "notes": "Largada às 5h. Inscrições encerradas (página da Correma em 13/12/2026; prazo era 10/12/2026, 1º lote R$ 80 + R$ 8 de taxa). Organização: Liga Desportiva Pindareense. Medalha para todos que concluírem. Local de largada a confirmar.",
       "prize": {
         "kind": "dinheiro",
         "top": 500,
@@ -3035,7 +3035,7 @@
         "text": "R$ 80 + taxa (1º lote)"
       },
       "start": "05:00",
-      "verifiedAt": "2026-10-19T12:57:04.561Z",
+      "verifiedAt": "2026-12-13T10:54:59.468Z",
       "firstSeenAt": "2026-10-18T16:06:42.729Z"
     },
     {
@@ -4388,6 +4388,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "65c2f702-b476-4fb4-b590-de14cb780bb3",
+      "eventId": "corrida-natalina-2026-pindare-mirim",
+      "version": "[\"2026-12-20\",[5],\"Pindaré-Mirim (local de largada a confirmar)\",null,\"2026-12-10\",\"Encerradas\",\"https://correma.com.br/corridas/corrida-natalina\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-13T10:54:59.468Z",
+      "notifiedAt": null
+    },
     {
       "id": "7a9b8e5f-4b87-4a15-a92c-d641e14584ee",
       "eventId": "fogo-2026-imperatriz",
@@ -7173,7 +7181,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-13T02:34:59.189Z",
+  "lastChecked": "2026-12-13T10:54:59.468Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
