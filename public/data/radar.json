@@ -4385,9 +4385,43 @@
       "start": null,
       "verifiedAt": "2026-12-08T10:54:38.365Z",
       "firstSeenAt": "2026-12-08T10:54:38.365Z"
+    },
+    {
+      "id": "mirante-2027-pinheiro",
+      "name": "Circuito de Corrida Mirante",
+      "edition": "2027",
+      "city": "Pinheiro",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-09-05",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": null,
+      "sourceUrl": "https://roadrunners.run/evento/2027-circuito-de-corrida-mirante-pinheiro/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Etapa de Pinheiro do Circuito de Corrida Mirante, listada no Road Runners como corrida de rua em 05/09/2027, organização informada: Meta Sport (link indicado: metasportoficial.com.br/eventos/corrida-mirante-pinheiro, não aberto nesta conferência). Distâncias, local, horário e inscrições ainda não informados.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-14T10:54:27.833Z",
+      "firstSeenAt": "2026-12-14T10:54:27.833Z"
     }
   ],
   "changes": [
+    {
+      "id": "3ebf53e4-05a5-420d-859f-934bd8d3e487",
+      "eventId": "mirante-2027-pinheiro",
+      "version": "[\"2027-09-05\",[],\"Local a confirmar\",null,null,\"Consultar\",null]",
+      "kind": "Nova prova",
+      "at": "2026-12-14T10:54:27.833Z",
+      "notifiedAt": "2026-12-14T10:54:51.186Z"
+    },
     {
       "id": "65c2f702-b476-4fb4-b590-de14cb780bb3",
       "eventId": "corrida-natalina-2026-pindare-mirim",
@@ -7181,7 +7215,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-13T10:54:59.468Z",
+  "lastChecked": "2026-12-14T10:54:27.833Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
