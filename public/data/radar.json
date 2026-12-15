@@ -4540,7 +4540,7 @@
       "version": "[\"2027-08-01\",[],\"Local a confirmar\",null,null,\"Consultar\",null]",
       "kind": "Nova prova",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "f9e91568-dcb8-461f-812e-c58563194112",
@@ -4548,7 +4548,7 @@
       "version": "[\"2027-09-25\",[],\"Local a confirmar\",null,null,\"Consultar\",null]",
       "kind": "Nova prova",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "49c881c1-e8e6-4280-a62c-8a60e572cd56",
@@ -4556,7 +4556,7 @@
       "version": "[\"2027-10-24\",[],\"Local a confirmar\",null,null,\"Consultar\",null]",
       "kind": "Nova prova",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "c2553642-32a4-4560-a9ec-49aec1f7a59d",
@@ -4564,7 +4564,7 @@
       "version": "[\"2026-12-20\",[5],\"Em frente à Academia Portal Fitness, Morros\",null,\"2026-10-30\",\"Consultar\",\"https://lscrono.com.br/e/1a-corrida-portal-fitness\"]",
       "kind": "Alteração importante",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "f3f6a0c6-0d4c-4a3c-bed6-d0cd3f587947",
@@ -4572,7 +4572,7 @@
       "version": "[\"2027-01-24\",[5],\"Avenida Palmeirinha, ao lado do estádio municipal\",null,null,\"Abertas\",\"https://www.topchip.com.br/6-aniversario-cdm-running\"]",
       "kind": "Alteração importante",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "842c1866-d9f0-4d28-954e-c10abe4cc9f4",
@@ -4580,7 +4580,7 @@
       "version": "[\"2027-02-20\",[5,10],\"Praça do Pescador, Avenida Litorânea\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/corrida70anoscolegiobatista\"]",
       "kind": "Alteração importante",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "9ab40cdd-9a9b-4855-bd1d-399a6a4e0e34",
@@ -4588,7 +4588,7 @@
       "version": "[\"2027-01-23\",[3.2,6.4],\"Parque do Rangedor, Alto do Calhau\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/corridafitnessclub2026\"]",
       "kind": "Alteração importante",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "ec13fb5d-870f-4456-b084-5e2b0d69e1e9",
@@ -4596,7 +4596,7 @@
       "version": "[\"2026-12-27\",[6],\"Quadra do Povoado Santa Isabel\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/corrida-juscelinense-2026\"]",
       "kind": "Alteração importante",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "264994c9-13d5-434c-aaea-65935f91c496",
@@ -4604,7 +4604,7 @@
       "version": "[\"2026-12-31\",[5,10,15],\"Praça do Pescador, Avenida Litorânea\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/16acorridaviradaslz\"]",
       "kind": "Alteração importante",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "4a38d58b-86f2-4dd7-bdfa-f3a02233914c",
@@ -4612,7 +4612,7 @@
       "version": "[\"2026-12-18\",[5],\"Reserva do Itapiracó\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/1corrida-da-galera-do-poste\"]",
       "kind": "Alteração importante",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "d00118d4-26df-4556-8f57-37c38c903897",
@@ -4620,7 +4620,7 @@
       "version": "[\"2026-12-20\",[5,10],\"Estacionamento do Centro de Ensino Estado de Goiás\",null,\"2026-12-19\",\"Abertas\",\"https://www.metasportoficial.com.br/eventos/paiva-run-2026\"]",
       "kind": "Alteração importante",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "35cb8f81-515a-4f1c-b472-967e0aff569b",
@@ -4628,7 +4628,7 @@
       "version": "[\"2026-12-20\",[5,10],\"Praça de Iemanjá, Avenida Litorânea\",null,null,\"Encerradas\",\"https://corremaranhao.com.br/eventos/corrida-desafio-da-litoranea\"]",
       "kind": "Nova prova",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "68e060c5-7609-4ea9-98d9-44b8f2e2ef73",
@@ -4636,7 +4636,7 @@
       "version": "[\"2026-12-27\",[5,10],\"Praça Dos Pescadores, Avenida Litorânea\",\"2026-10-23\",\"2026-12-22\",\"Abertas\",\"https://www.cronoesportes.com.br/evento/7738/corrida-solidaria-2026\"]",
       "kind": "Alteração importante",
       "at": "2026-12-15T10:57:16.344Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-15T10:57:51.395Z"
     },
     {
       "id": "3ebf53e4-05a5-420d-859f-934bd8d3e487",
