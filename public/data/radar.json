@@ -984,7 +984,7 @@
         3.2,
         6.4
       ],
-      "location": "Local a confirmar",
+      "location": "Parque do Rangedor, Alto do Calhau",
       "registrationOpen": null,
       "registrationClose": null,
       "status": "Abertas",
@@ -993,12 +993,12 @@
       "sourceName": "running.life",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição (Central da Corrida)",
-      "notes": "Prova transferida: em 10/11/2026 a Central da Corrida passou a mostrar sábado, 23/01/2027, às 17h (antes era 14/11/2026). Voltas de 3,2 km (6,4 km = 2 voltas), com categorias 60+. Organização: EuCorro Eventos Esportivos. Local e entrega de kits a divulgar (até 1 semana antes, segundo o regulamento). Inscrições abertas.",
+      "notes": "Prova transferida: em 10/11/2026 a Central da Corrida passou a mostrar sábado, 23/01/2027, às 17h (antes era 14/11/2026). Voltas de 3,2 km (6,4 km = 2 voltas), com categorias 60+. Organização: EuCorro Eventos Esportivos. Largada no Parque do Rangedor (Av. Dep. Luís Eduardo Magalhães, Alto do Calhau), segundo o Road Runners. Entrega de kits a divulgar (até 1 semana antes, segundo o regulamento). Inscrições abertas.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "17:00",
-      "verifiedAt": "2026-11-11T10:50:29.099Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-10-14T14:56:38.965Z"
     },
     {
@@ -1440,11 +1440,12 @@
       "sourceName": "PHB Crono",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "Trail na região dos Lençóis, largada às 5h30. Percursos e prazos ainda não publicados.",
+      "notes": "Trail na região dos Lençóis, largada às 5h30. Percursos e prazos ainda não publicados. Em 15/12/2026 a página da PHB Crono dá \"Página não encontrada\": confirmar com o organizador se a prova continua.",
       "prize": null,
+      "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-10-14T14:56:38.965Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-10-14T14:56:38.965Z"
     },
     {
@@ -2077,16 +2078,19 @@
       "sourceName": "Sympla",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "1ª edição. Concentração às 5h, largada às 6h30. Também tem caminhada de 3 km. Um calendário cita 42 km, mas a página oficial mostra só 3 e 5 km.",
+      "notes": "1ª edição. Concentração às 5h, largada às 6h30. Também tem caminhada de 3 km. Um calendário cita 42 km, mas a página oficial mostra só 3 e 5 km. Em 15/12/2026 a caminhada de 3 km está esgotada na Sympla; a corrida de 5 km segue aberta.",
       "prize": {
         "kind": "trofeu",
         "top": null,
         "summary": "Sympla: pódio masculino e feminino só na prova de 5 km; nenhum valor em dinheiro divulgado."
       },
       "elevation": null,
-      "price": null,
+      "price": {
+        "min": 80,
+        "text": "R$ 80 + R$ 8 de taxa"
+      },
       "start": "06:30",
-      "verifiedAt": "2026-12-07T10:55:27.127Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-10-14T15:18:30.039Z"
     },
     {
@@ -2100,7 +2104,7 @@
       "distances": [
         5
       ],
-      "location": "Local a confirmar",
+      "location": "Avenida Palmeirinha, ao lado do estádio municipal",
       "registrationOpen": null,
       "registrationClose": null,
       "status": "Abertas",
@@ -2109,7 +2113,7 @@
       "sourceName": "Road Runners",
       "publishedAt": null,
       "confidence": "Página oficial da cronometragem (Topchip)",
-      "notes": "Comemoração dos 7 anos do grupo CDM Running, domingo 24/01/2027 às 6h30, em Campestre do Maranhão. 5 km, categorias visitante e cidade. Inscrições pela Inscrição Fácil (link na Topchip). Local de largada, preço e kit ainda não divulgados.",
+      "notes": "Comemoração dos 7 anos do grupo CDM Running, domingo 24/01/2027 às 6h30, em Campestre do Maranhão. 5 km, categorias visitante e cidade. Inscrições pela Inscrição Fácil (link na Topchip). Regulamento: largada e chegada na Avenida Palmeirinha, ao lado do estádio municipal, com concentração às 5h40. Preço a confirmar.",
       "prize": {
         "kind": "dinheiro",
         "top": 500,
@@ -2118,7 +2122,7 @@
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-11-10T10:57:12.181Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-10-14T15:18:30.039Z"
     },
     {
@@ -2919,7 +2923,7 @@
         10,
         15
       ],
-      "location": "Local a confirmar",
+      "location": "Praça do Pescador, Avenida Litorânea",
       "registrationOpen": null,
       "registrationClose": null,
       "status": "Abertas",
@@ -2928,12 +2932,12 @@
       "sourceName": "Central da Corrida",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição (Central da Corrida)",
-      "notes": "Quinta-feira, 31/12, largada às 5h30. Inscrições abertas na Central da Corrida (vistas abertas a partir de 28/10; organização EuCorro Eventos Esportivos). Percursos de 5, 10 e 15 km, mais categorias 60+ e PCD 5 km. Cupom VIRADA15 dá desconto no kit básico até 59 anos; 60+ e PCD têm desconto automático. Kit em 29/12 (terça), das 9h30 às 20h, na loja FitStore (Av. dos Holandeses, loja 03, nº 10, Calhau), segundo o regulamento. Local de largada, preço e prazo a confirmar.",
+      "notes": "Quinta-feira, 31/12, largada às 5h30. Inscrições abertas na Central da Corrida (vistas abertas a partir de 28/10; organização EuCorro Eventos Esportivos). Percursos de 5, 10 e 15 km, mais categorias 60+ e PCD 5 km. Cupom VIRADA15 dá desconto no kit básico até 59 anos; 60+ e PCD têm desconto automático. Kit em 29/12 (terça), das 9h30 às 20h, na loja FitStore (Av. dos Holandeses, loja 03, nº 10, Calhau), segundo o regulamento. Largada na Praça do Pescador segundo o Road Runners e o Todas Corridas. O Todas Corridas cita prazo até 13/12 ou 500 vagas, mas em 15/12 a Central da Corrida ainda mostra \"Inscreva-se\". Preço e prazo a confirmar.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-12-09T10:54:28.508Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-10-17T23:41:12.413Z"
     },
     {
@@ -3104,13 +3108,13 @@
       "location": "Em frente à Academia Portal Fitness, Morros",
       "registrationOpen": null,
       "registrationClose": "2026-10-30",
-      "status": "Abertas",
+      "status": "Consultar",
       "officialUrl": "https://lscrono.com.br/e/1a-corrida-portal-fitness",
       "sourceUrl": "https://lscrono.com.br/e/1a-corrida-portal-fitness",
       "sourceName": "LS Crono",
       "publishedAt": null,
       "confidence": "Fonte única: página oficial da prova na LS Crono",
-      "notes": "Largada às 6h (concentração às 5h). Inscrições até 30/10/2026: 1º lote R$ 70. Kit: número de peito, chip e camisa. Organização: Academia Portal Fitness. Entrega do kit a ser divulgada no Instagram da academia.",
+      "notes": "Largada às 6h (concentração às 5h). Inscrições até 30/10/2026: 1º lote R$ 70. Kit: número de peito, chip e camisa. Organização: Academia Portal Fitness. Entrega do kit a ser divulgada no Instagram da academia. O prazo divulgado (30/10) já passou e a página da LS Crono não abriu na coleta de 15/12/2026: confirmar com a organização se ainda há inscrição.",
       "prize": {
         "kind": "dinheiro",
         "top": 800,
@@ -3122,7 +3126,7 @@
         "text": "R$ 70 (1º lote)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-10-20T13:15:02.306Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-10-20T13:15:02.306Z"
     },
     {
@@ -3342,21 +3346,21 @@
       "city": "São Luís",
       "state": "MA",
       "modality": "Rua",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "distances": [
         5,
         10
       ],
       "location": "Praça Dos Pescadores, Avenida Litorânea",
       "registrationOpen": "2026-10-23",
-      "registrationClose": "2026-12-15",
+      "registrationClose": "2026-12-22",
       "status": "Abertas",
       "officialUrl": "https://www.cronoesportes.com.br/evento/7738/corrida-solidaria-2026",
       "sourceUrl": "https://www.cronoesportes.com.br/evento/7738/corrida-solidaria-2026",
       "sourceName": "Crono Esportes",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "7ª edição, da Ação Solidária da IASD Cohab com Educação Adventista, ADRA e Crono Esportes; a renda vira alimentos para famílias carentes no Natal. Regulamento: largada às 6h na Praça dos Pescadores (Av. Litorânea), concentração às 5h; Kids às 7h30 (200, 400 e 700 m). Corrida de 5 e 10 km, caminhada de 5 km e 5 km PCD. Inscrições de 23/10 até 15/12/2026 (podem encerrar antes se as vagas acabarem). Kit: sacola, camisa, medalha, chip e número de peito. Valores da inscrição e local da entrega de kits não aparecem no texto coletado.",
+      "notes": "7ª edição, da Ação Solidária da IASD Cohab com Educação Adventista, ADRA e Crono Esportes; a renda vira alimentos para famílias carentes no Natal. Regulamento: largada às 6h na Praça dos Pescadores (Av. Litorânea), concentração às 5h; Kids às 7h30 (200, 400 e 700 m). Corrida de 5 e 10 km, caminhada de 5 km e 5 km PCD. Inscrições desde 23/10, até 22/12/2026 segundo a página (podem encerrar antes se as vagas acabarem). Kit: sacola, camisa, medalha, chip e número de peito. Valores da inscrição e local da entrega de kits não aparecem no texto coletado. Em 15/12/2026 a página da Crono Esportes mostra domingo, 27/12/2026, às 6h (antes era 20/12); o PDF do regulamento ainda traz a data e o prazo antigos (20/12 e 15/12).",
       "prize": {
         "kind": "trofeu",
         "top": null,
@@ -3365,7 +3369,7 @@
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-10-24T10:57:39.899Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-10-23T15:21:48.557Z"
     },
     {
@@ -3502,7 +3506,7 @@
       "distances": [
         5
       ],
-      "location": "Local a confirmar",
+      "location": "Reserva do Itapiracó",
       "registrationOpen": null,
       "registrationClose": null,
       "status": "Abertas",
@@ -3511,12 +3515,12 @@
       "sourceName": "Central da Corrida",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial (Central da Corrida)",
-      "notes": "Sexta-feira, 18/12/2026, às 19h, em São Luís. Promovida pelo professor de Educação Física Cleison Aguiar para o grupo Galera do Poste do Itapiracó. Página da Central da Corrida: corrida de 5 km, inscrições abertas; retirada do kit em 15, 16 e 17/12, das 17h às 20h, na Reserva do Itapiracó, perto do portão principal. Local exato da largada, preço e prazo a confirmar.",
+      "notes": "Sexta-feira, 18/12/2026, às 19h, em São Luís. Promovida pelo professor de Educação Física Cleison Aguiar para o grupo Galera do Poste do Itapiracó. Página da Central da Corrida: corrida de 5 km, inscrições abertas; retirada do kit em 15, 16 e 17/12, das 17h às 20h, na Reserva do Itapiracó, perto do portão principal. Largada na Reserva do Itapiracó segundo o Road Runners. Ponto exato da largada, preço e prazo a confirmar.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "19:00",
-      "verifiedAt": "2026-11-02T10:51:40.113Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-10-28T22:02:56.310Z"
     },
     {
@@ -3784,16 +3788,19 @@
       "sourceName": "SA Crono",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "Domingo, 20/12/2026: concentração às 5h30 e largada às 6h na Praça da Prefeitura (largada e chegada). Corrida de 5 km a partir de 13 anos e provas kids de 500 m (5 a 8 anos) e 2 km (9 a 12 anos). Preço, prazo e premiação não aparecem no texto da página; regulamento em PDF na SA Crono ainda não conferido.",
+      "notes": "Domingo, 20/12/2026: concentração às 5h30 e largada às 6h na Praça da Prefeitura (largada e chegada). Corrida de 5 km a partir de 13 anos e provas kids de 500 m (5 a 8 anos) e 2 km (9 a 12 anos). Regulamento: R$ 80, R$ 90 e R$ 100 + taxa (1º, 2º e 3º lotes) e kids a R$ 70; não foi possível ver o lote atual. A página dá prazo até 17/12 e o regulamento, até 15/12.",
       "prize": {
         "kind": "dinheiro",
         "top": 500,
         "summary": "Geral 5 km (masc. e fem.): R$ 500, 300, 200, 100 e 90 + troféu; R$ 50 ao campeão de cada faixa etária. Kids: troféu."
       },
       "elevation": null,
-      "price": null,
+      "price": {
+        "min": 80,
+        "text": "R$ 80 a R$ 100 + taxa (conforme o lote)"
+      },
       "start": "06:00",
-      "verifiedAt": "2026-11-24T10:51:43.179Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-11-06T04:53:00.510Z"
     },
     {
@@ -3810,22 +3817,22 @@
       ],
       "location": "Estacionamento do Centro de Ensino Estado de Goiás",
       "registrationOpen": null,
-      "registrationClose": "2026-12-17",
-      "status": "Esgotadas",
+      "registrationClose": "2026-12-19",
+      "status": "Abertas",
       "officialUrl": "https://www.metasportoficial.com.br/eventos/paiva-run-2026",
       "sourceUrl": "https://www.metasportoficial.com.br/eventos/paiva-run-2026",
       "sourceName": "Meta Sport",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição oficial",
-      "notes": "2ª edição, organização Israel Paiva Assessoria. Página da Meta Sport: 20/12/2026 (domingo), largada às 6h para 5 e 10 km, no estacionamento do Centro de Ensino Estado de Goiás, Imperatriz. Em 09/12/2026 a página mostra INSCRIÇÕES ESGOTADAS, com os percursos de 5 e 10 km esgotados (no dia 08/12 o lote extra sem medalha, a R$ 49,90, ainda estava aberto). Kit em 18/12 (14h–19h) e 19/12 (9h–14h) na MK2 Sportwear, Av. Dorgival Pinheiro de Sousa, 889, Centro. Regulamento em PDF na página (não lido): premiação a confirmar.",
+      "notes": "2ª edição, organização Israel Paiva Assessoria. Página da Meta Sport: 20/12/2026 (domingo), largada às 6h para 5 e 10 km, no estacionamento do Centro de Ensino Estado de Goiás, Imperatriz. Em 15/12/2026 os percursos de 5 e 10 km com kit seguem esgotados, mas a página voltou a \"Inscrições abertas\" só com a opção pulseira, a R$ 49,90 (sem medalha, camisa nem número de peito), até 19/12; pagamento até as 12h desse dia. Kit em 18/12 (14h–19h) e 19/12 (9h–14h) na MK2 Sportwear, Av. Dorgival Pinheiro de Sousa, 889, Centro. Regulamento em PDF na página (não lido): premiação a confirmar.",
       "prize": null,
       "elevation": null,
       "price": {
         "min": 49.9,
-        "text": "R$ 49,90 lote extra (sem medalha)"
+        "text": "R$ 49,90 só pulseira (sem medalha nem camisa)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-09T10:54:28.508Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-11-10T10:57:12.181Z"
     },
     {
@@ -3877,16 +3884,19 @@
       "sourceName": "Topchip",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição oficial",
-      "notes": "Aniversário de 71 anos de Montes Altos, organização da Prefeitura Municipal, largada às 6h30. Página da Topchip: percurso de 5 km, categorias masculino e feminino. Local de largada e preço ainda não divulgados.",
+      "notes": "Aniversário de 71 anos de Montes Altos, organização da Prefeitura Municipal, largada às 6h30. Página da Topchip: percurso de 5 km, categorias masculino e feminino. Regulamento: R$ 70 a partir de 15 anos e R$ 30 até 14 anos (sem chip), limite de 300 atletas. Local de largada ainda não divulgado.",
       "prize": {
         "kind": "dinheiro",
         "top": 500,
         "summary": "Regulamento: 5 km, R$ 500, 300, 200, 150 e 100 + troféu do 1º ao 5º em cada uma das quatro classificações gerais (R$ 5.000 no total), mais premiação por faixa etária para atletas locais."
       },
       "elevation": null,
-      "price": null,
+      "price": {
+        "min": 70,
+        "text": "R$ 70 (até 14 anos: R$ 30)"
+      },
       "start": "06:30",
-      "verifiedAt": "2026-11-25T10:51:01.407Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-11-13T00:45:12.794Z"
     },
     {
@@ -3985,7 +3995,7 @@
       "distances": [
         6
       ],
-      "location": "Local a confirmar",
+      "location": "Quadra do Povoado Santa Isabel",
       "registrationOpen": null,
       "registrationClose": null,
       "status": "Abertas",
@@ -3993,13 +4003,13 @@
       "sourceUrl": "https://roadrunners.run/evento/2026-corrida-juscelinense-2026/",
       "sourceName": "Road Runners (texto do organizador) e Vamu Correr",
       "publishedAt": null,
-      "confidence": "Plataforma de inscrição (Central da Corrida); distância pelo texto do organizador reproduzido no Road Runners",
-      "notes": "Organização da Equipe Silvert Atletismo com a Prefeitura de Presidente Juscelino. Percurso de 6 km, masculino e feminino, tempo máximo de 1h30. Largada às 6h. Inscrições abertas na Central da Corrida. Contato: (98) 98562-3424 (Silvestre). Kit (número de peito e camisa) em 24 e 25/12, das 8h às 12h e das 15h às 17h30, na Secretaria Municipal de Cultura, Praça Água Vermelha. Local de largada a confirmar.",
+      "confidence": "Plataforma de inscrição (Central da Corrida)",
+      "notes": "Organização da Equipe Silvert Atletismo com a Prefeitura de Presidente Juscelino. Percurso de 6 km, masculino e feminino, tempo máximo de 1h30. Largada às 6h. Inscrições abertas na Central da Corrida. Contato: (98) 98562-3424 (Silvestre). Kit (número de peito e camisa) em 24 e 25/12, das 8h às 12h e das 15h às 17h30, na Secretaria Municipal de Cultura, Praça Água Vermelha. Largada na Quadra do Povoado Santa Isabel, segundo o Road Runners.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-09T10:54:28.508Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-11-17T19:48:26.523Z"
     },
     {
@@ -4313,7 +4323,7 @@
         5,
         10
       ],
-      "location": "Local a confirmar",
+      "location": "Praça do Pescador, Avenida Litorânea",
       "registrationOpen": null,
       "registrationClose": null,
       "status": "Abertas",
@@ -4322,12 +4332,12 @@
       "sourceName": "Central da Corrida",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição oficial (Central da Corrida)",
-      "notes": "Sábado, largada às 6h. Página da Central da Corrida: 5 e 10 km (também PCD 5 km e categorias 60+), além de caminhada de 3 km não competitiva. Organização Colégio Batista / EuCorro. Kit em 19/02/2027, das 8h às 18h, no Colégio Batista Daniel de La Touche, Av. João Pessoa, 214-B, João Paulo. Local de largada, preço e premiação ainda não confirmados.",
+      "notes": "Sábado, largada às 6h. Página da Central da Corrida: 5 e 10 km (também PCD 5 km e categorias 60+), além de caminhada de 3 km não competitiva. Organização Colégio Batista / EuCorro. Kit em 19/02/2027, das 8h às 18h, no Colégio Batista Daniel de La Touche, Av. João Pessoa, 214-B, João Paulo. Largada na Praça do Pescador, segundo o Road Runners. Preço e premiação ainda não confirmados.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-07T10:55:27.127Z",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-12-03T14:33:49.764Z"
     },
     {
@@ -4411,9 +4421,223 @@
       "start": null,
       "verifiedAt": "2026-12-14T10:54:27.833Z",
       "firstSeenAt": "2026-12-14T10:54:27.833Z"
+    },
+    {
+      "id": "desafio-da-litoranea-2026-sao-luis",
+      "name": "Corrida Desafio da Litorânea",
+      "edition": "2026",
+      "city": "São Luís",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2026-12-20",
+      "distances": [
+        5,
+        10
+      ],
+      "location": "Praça de Iemanjá, Avenida Litorânea",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Encerradas",
+      "officialUrl": "https://corremaranhao.com.br/eventos/corrida-desafio-da-litoranea",
+      "sourceUrl": "https://www.cronoesportes.com.br/eventos",
+      "sourceName": "Crono Esportes",
+      "publishedAt": null,
+      "confidence": "Página de inscrição oficial (Corre Maranhão / Crono Esportes)",
+      "notes": "Domingo, 20/12/2026. Corrida de 5 e 10 km e 5 km PCD (andante e cadeirante), organização da Crono Esportes. A página de inscrição mostra \"Inscrições encerradas\", mas a lista da Crono Esportes ainda traz \"Inscreva-se\", com prazo até 16/12/2026. O horário também diverge: 5h na página de inscrição e 5h30 na lista da Crono. Kit em 18, 19 e 20/12, das 10h às 21h, local a definir. Confirmar status e horário pelo WhatsApp da Crono, (98) 98875-5020. Regulamento em PDF não pôde ser aberto: premiação a confirmar.",
+      "prize": null,
+      "elevation": null,
+      "price": {
+        "min": 20,
+        "text": "R$ 20 + taxa (1º lote)"
+      },
+      "start": "05:00",
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "firstSeenAt": "2026-12-15T10:57:16.344Z"
+    },
+    {
+      "id": "mirante-2027-santa-ines",
+      "name": "Circuito de Corrida Mirante",
+      "edition": "2027",
+      "city": "Santa Inês",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-10-24",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": null,
+      "sourceUrl": "https://roadrunners.run/evento/2027-circuito-de-corrida-mirante/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Listada no Road Runners em 24/10/2027, em Santa Inês. Distâncias, horário, local de largada e inscrições ainda não informados.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "firstSeenAt": "2026-12-15T10:57:16.344Z"
+    },
+    {
+      "id": "lencois-maranhenses-trail-2027-santo-amaro-do-maranhao",
+      "name": "Lençóis Maranhenses Trail",
+      "edition": "2027",
+      "city": "Santo Amaro do Maranhão",
+      "state": "MA",
+      "modality": "Trail",
+      "date": "2027-09-25",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": null,
+      "sourceUrl": "https://www.trailrunningbrasil.com.br/calendario/",
+      "sourceName": "Trail Running Brasil",
+      "publishedAt": null,
+      "confidence": "Calendários de terceiros · confirmar no organizador",
+      "notes": "Sábado, 25/09/2027, no Trail Running Brasil e no Corridas e Maratonas. O segundo cita 9, 18 e 31 km, mas repete as distâncias da edição de 2026: percursos, local, preço e inscrições de 2027 a confirmar.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "firstSeenAt": "2026-12-15T10:57:16.344Z"
+    },
+    {
+      "id": "desafio-do-cerrado-2027-riachao",
+      "name": "Desafio do Cerrado",
+      "edition": "2027",
+      "city": "Riachão",
+      "state": "MA",
+      "modality": "Trail",
+      "date": "2027-08-01",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": null,
+      "sourceUrl": "https://corridasemaratonas.com.br/corridas-no-maranhao/",
+      "sourceName": "Corridas e Maratonas",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Data de 2027 só no calendário Corridas e Maratonas, que cita 5, 7, 12 e 21 km (a confirmar). A edição de 02/08/2026 foi na região do Poço Azul, com areia fofa, pedras e travessia de lago, segundo o Voz do Bico. Distâncias, local e inscrições a confirmar no organizador.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "firstSeenAt": "2026-12-15T10:57:16.344Z"
     }
   ],
   "changes": [
+    {
+      "id": "6c93caf6-3167-43db-a7d2-3a52efdc8aa4",
+      "eventId": "desafio-do-cerrado-2027-riachao",
+      "version": "[\"2027-08-01\",[],\"Local a confirmar\",null,null,\"Consultar\",null]",
+      "kind": "Nova prova",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "f9e91568-dcb8-461f-812e-c58563194112",
+      "eventId": "lencois-maranhenses-trail-2027-santo-amaro-do-maranhao",
+      "version": "[\"2027-09-25\",[],\"Local a confirmar\",null,null,\"Consultar\",null]",
+      "kind": "Nova prova",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "49c881c1-e8e6-4280-a62c-8a60e572cd56",
+      "eventId": "mirante-2027-santa-ines",
+      "version": "[\"2027-10-24\",[],\"Local a confirmar\",null,null,\"Consultar\",null]",
+      "kind": "Nova prova",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "c2553642-32a4-4560-a9ec-49aec1f7a59d",
+      "eventId": "portal-fitness-2026-morros",
+      "version": "[\"2026-12-20\",[5],\"Em frente à Academia Portal Fitness, Morros\",null,\"2026-10-30\",\"Consultar\",\"https://lscrono.com.br/e/1a-corrida-portal-fitness\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "f3f6a0c6-0d4c-4a3c-bed6-d0cd3f587947",
+      "eventId": "cdm-running-2027-campestre",
+      "version": "[\"2027-01-24\",[5],\"Avenida Palmeirinha, ao lado do estádio municipal\",null,null,\"Abertas\",\"https://www.topchip.com.br/6-aniversario-cdm-running\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "842c1866-d9f0-4d28-954e-c10abe4cc9f4",
+      "eventId": "corrida-70-anos-colegio-batista-2027-sao-luis",
+      "version": "[\"2027-02-20\",[5,10],\"Praça do Pescador, Avenida Litorânea\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/corrida70anoscolegiobatista\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "9ab40cdd-9a9b-4855-bd1d-399a6a4e0e34",
+      "eventId": "fitness-club-2026-sao-luis",
+      "version": "[\"2027-01-23\",[3.2,6.4],\"Parque do Rangedor, Alto do Calhau\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/corridafitnessclub2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "ec13fb5d-870f-4456-b084-5e2b0d69e1e9",
+      "eventId": "corrida-juscelinense-2026-presidente-juscelino",
+      "version": "[\"2026-12-27\",[6],\"Quadra do Povoado Santa Isabel\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/corrida-juscelinense-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "264994c9-13d5-434c-aaea-65935f91c496",
+      "eventId": "16-corrida-da-virada-2026-sao-luis",
+      "version": "[\"2026-12-31\",[5,10,15],\"Praça do Pescador, Avenida Litorânea\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/16acorridaviradaslz\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "4a38d58b-86f2-4dd7-bdfa-f3a02233914c",
+      "eventId": "1-corrida-da-galera-do-poste-2026-sao-luis",
+      "version": "[\"2026-12-18\",[5],\"Reserva do Itapiracó\",null,null,\"Abertas\",\"https://centraldacorrida.com.br/evento/1corrida-da-galera-do-poste\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "d00118d4-26df-4556-8f57-37c38c903897",
+      "eventId": "paiva-run-2026-imperatriz",
+      "version": "[\"2026-12-20\",[5,10],\"Estacionamento do Centro de Ensino Estado de Goiás\",null,\"2026-12-19\",\"Abertas\",\"https://www.metasportoficial.com.br/eventos/paiva-run-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "35cb8f81-515a-4f1c-b472-967e0aff569b",
+      "eventId": "desafio-da-litoranea-2026-sao-luis",
+      "version": "[\"2026-12-20\",[5,10],\"Praça de Iemanjá, Avenida Litorânea\",null,null,\"Encerradas\",\"https://corremaranhao.com.br/eventos/corrida-desafio-da-litoranea\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "68e060c5-7609-4ea9-98d9-44b8f2e2ef73",
+      "eventId": "corrida-solidaria-2026-sao-luis",
+      "version": "[\"2026-12-27\",[5,10],\"Praça Dos Pescadores, Avenida Litorânea\",\"2026-10-23\",\"2026-12-22\",\"Abertas\",\"https://www.cronoesportes.com.br/evento/7738/corrida-solidaria-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-15T10:57:16.344Z",
+      "notifiedAt": null
+    },
     {
       "id": "3ebf53e4-05a5-420d-859f-934bd8d3e487",
       "eventId": "mirante-2027-pinheiro",
@@ -7215,7 +7439,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-14T10:54:27.833Z",
+  "lastChecked": "2026-12-15T10:57:16.344Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
