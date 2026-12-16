@@ -4531,9 +4531,77 @@
       "start": null,
       "verifiedAt": "2026-12-15T10:57:16.344Z",
       "firstSeenAt": "2026-12-15T10:57:16.344Z"
+    },
+    {
+      "id": "ii-corrida-ultrarosa-da-ultramef-2027-imperatriz",
+      "name": "II Corrida Ultrarosa da Ultramef",
+      "edition": "2027",
+      "city": "Imperatriz",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-10-03",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://topchip.com.br/calendario",
+      "sourceUrl": "https://topchip.com.br/calendario",
+      "sourceName": "Topchip",
+      "publishedAt": null,
+      "confidence": "Calendário oficial da cronometragem (Topchip)",
+      "notes": "Largada às 06h30. Encontrada automaticamente na Topchip; detalhes na página da plataforma.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-16T05:36:08.659Z",
+      "firstSeenAt": "2026-12-16T05:36:08.659Z"
+    },
+    {
+      "id": "ii-corrida-azul-marinho-2027-imperatriz",
+      "name": "II Corrida Azul Marinho 2027",
+      "edition": "2027",
+      "city": "Imperatriz",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-10-10",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://topchip.com.br/calendario",
+      "sourceUrl": "https://topchip.com.br/calendario",
+      "sourceName": "Topchip",
+      "publishedAt": null,
+      "confidence": "Calendário oficial da cronometragem (Topchip)",
+      "notes": "Largada às 06h30. Encontrada automaticamente na Topchip; detalhes na página da plataforma.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-16T05:36:08.659Z",
+      "firstSeenAt": "2026-12-16T05:36:08.659Z"
     }
   ],
   "changes": [
+    {
+      "id": "f6598fd3-94dc-48cb-ba46-c34aa0d33ace",
+      "eventId": "ii-corrida-azul-marinho-2027-imperatriz",
+      "version": "[\"2027-10-10\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://topchip.com.br/calendario\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-16T05:36:08.659Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "23830285-b5e9-4011-a5a6-e43715d30b92",
+      "eventId": "ii-corrida-ultrarosa-da-ultramef-2027-imperatriz",
+      "version": "[\"2027-10-03\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://topchip.com.br/calendario\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-16T05:36:08.659Z",
+      "notifiedAt": null
+    },
     {
       "id": "6c93caf6-3167-43db-a7d2-3a52efdc8aa4",
       "eventId": "desafio-do-cerrado-2027-riachao",
@@ -7439,7 +7507,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-15T10:57:16.344Z",
+  "lastChecked": "2026-12-16T05:36:08.659Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
