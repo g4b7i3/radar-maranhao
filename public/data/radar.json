@@ -998,7 +998,7 @@
       "elevation": null,
       "price": null,
       "start": "17:00",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-10-14T14:56:38.965Z"
     },
     {
@@ -1573,7 +1573,7 @@
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-12-04T10:50:34.503Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -1599,7 +1599,7 @@
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-11-24T10:51:43.179Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -2937,7 +2937,7 @@
       "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-10-17T23:41:12.413Z"
     },
     {
@@ -3039,7 +3039,7 @@
         "text": "R$ 80 + taxa (1º lote)"
       },
       "start": "05:00",
-      "verifiedAt": "2026-12-13T10:54:59.468Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-10-18T16:06:42.729Z"
     },
     {
@@ -3114,7 +3114,7 @@
       "sourceName": "LS Crono",
       "publishedAt": null,
       "confidence": "Fonte única: página oficial da prova na LS Crono",
-      "notes": "Largada às 6h (concentração às 5h). Inscrições até 30/10/2026: 1º lote R$ 70. Kit: número de peito, chip e camisa. Organização: Academia Portal Fitness. Entrega do kit a ser divulgada no Instagram da academia. O prazo divulgado (30/10) já passou e a página da LS Crono não abriu na coleta de 15/12/2026: confirmar com a organização se ainda há inscrição.",
+      "notes": "Largada às 6h (concentração às 5h), com largada e chegada em frente à academia. Em 16/12/2026 a página da LS Crono voltou a abrir e mostra o botão \"Inscrever-se Agora\", mas o prazo divulgado antes (30/10/2026) já passou: confirmar com a organização se ainda há inscrição. Valores divergentes: antes a página mostrava 1º lote a R$ 70; o regulamento traz R$ 80, R$ 100 e R$ 120 (três lotes de 100 vagas). Idade mínima de 14 anos. Kit: número de peito, chip e camisa; entrega a ser divulgada no Instagram da academia.",
       "prize": {
         "kind": "dinheiro",
         "top": 800,
@@ -3126,7 +3126,7 @@
         "text": "R$ 70 (1º lote)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-10-20T13:15:02.306Z"
     },
     {
@@ -3435,7 +3435,7 @@
         "text": "R$ 150 (geral, masc. e fem.)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-10-30T10:57:10.638Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-10-26T23:22:45.880Z"
     },
     {
@@ -3515,12 +3515,12 @@
       "sourceName": "Central da Corrida",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial (Central da Corrida)",
-      "notes": "Sexta-feira, 18/12/2026, às 19h, em São Luís. Promovida pelo professor de Educação Física Cleison Aguiar para o grupo Galera do Poste do Itapiracó. Página da Central da Corrida: corrida de 5 km, inscrições abertas; retirada do kit em 15, 16 e 17/12, das 17h às 20h, na Reserva do Itapiracó, perto do portão principal. Largada na Reserva do Itapiracó segundo o Road Runners. Ponto exato da largada, preço e prazo a confirmar.",
+      "notes": "Sexta-feira, 18/12/2026, às 19h, em São Luís. Promovida pelo professor de Educação Física Cleison Aguiar para o grupo Galera do Poste do Itapiracó. Página da Central da Corrida: corrida de 5 km, inscrições abertas. Em 16/12/2026 a página passou a mostrar retirada do kit só em 17/12, das 16h às 21h (antes eram 15, 16 e 17/12), na Reserva do Itapiracó, perto do portão principal, ao lado do estacionamento. Largada na Reserva do Itapiracó segundo o Road Runners. Ponto exato da largada, preço e prazo a confirmar.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "19:00",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-10-28T22:02:56.310Z"
     },
     {
@@ -3739,7 +3739,7 @@
       "elevation": null,
       "price": null,
       "start": null,
-      "verifiedAt": "2026-11-17T10:56:50.214Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-11-04T11:14:45.182Z"
     },
     {
@@ -3800,7 +3800,7 @@
         "text": "R$ 80 a R$ 100 + taxa (conforme o lote)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-11-06T04:53:00.510Z"
     },
     {
@@ -3832,7 +3832,7 @@
         "text": "R$ 49,90 só pulseira (sem medalha nem camisa)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-11-10T10:57:12.181Z"
     },
     {
@@ -3896,7 +3896,7 @@
         "text": "R$ 70 (até 14 anos: R$ 30)"
       },
       "start": "06:30",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-11-13T00:45:12.794Z"
     },
     {
@@ -3933,7 +3933,9 @@
       "state": "MA",
       "modality": "Rua",
       "date": "2027-05-27",
-      "distances": [],
+      "distances": [
+        5
+      ],
       "location": "Local a confirmar",
       "registrationOpen": null,
       "registrationClose": null,
@@ -3943,12 +3945,12 @@
       "sourceName": "Topchip",
       "publishedAt": null,
       "confidence": "Calendário oficial da cronometragem (Topchip)",
-      "notes": "Largada às 06h30. Encontrada automaticamente na Topchip; detalhes na página da plataforma.",
+      "notes": "Largada às 6h30 (calendário da Topchip). Distância de 5 km segundo os calendários Brasil Que Corre e Corridas e Maratonas; o Brasil Que Corre cita também 3 km. A Topchip não informa distâncias: confirmar com o organizador. Local de largada, preço e prazo a confirmar.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": null,
-      "verifiedAt": "2026-11-13T22:54:35.178Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-11-13T22:54:35.178Z"
     },
     {
@@ -4009,7 +4011,7 @@
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-11-17T19:48:26.523Z"
     },
     {
@@ -4267,7 +4269,9 @@
       "state": "MA",
       "modality": "Rua",
       "date": "2027-01-24",
-      "distances": [],
+      "distances": [
+        5
+      ],
       "location": "Local a confirmar",
       "registrationOpen": null,
       "registrationClose": null,
@@ -4277,12 +4281,12 @@
       "sourceName": "Topchip",
       "publishedAt": null,
       "confidence": "Calendário oficial da cronometragem (Topchip)",
-      "notes": "Largada às 06h30. Encontrada automaticamente na Topchip; detalhes na página da plataforma.",
+      "notes": "Domingo, largada às 6h30 (calendário da Topchip), organização Digital Produções. Distância de 5 km segundo os calendários Brasil Que Corre e Corridas e Maratonas; a Topchip não informa: confirmar com o organizador. Local de largada, preço e prazo a confirmar.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": null,
-      "verifiedAt": "2026-11-30T23:55:48.928Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-11-30T23:55:48.928Z"
     },
     {
@@ -4451,7 +4455,7 @@
         "text": "R$ 20 + taxa (1º lote)"
       },
       "start": "05:00",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
       "firstSeenAt": "2026-12-15T10:57:16.344Z"
     },
     {
@@ -4583,9 +4587,61 @@
       "start": null,
       "verifiedAt": "2026-12-16T05:36:08.659Z",
       "firstSeenAt": "2026-12-16T05:36:08.659Z"
+    },
+    {
+      "id": "corre-mata-roma-2026-mata-roma",
+      "name": "1º Corre Mata Roma",
+      "edition": "2026",
+      "city": "Mata Roma",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2026-12-19",
+      "distances": [
+        5
+      ],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://piauicronno.com.br/e/1o-corre-mata-roma",
+      "sourceUrl": "https://roadrunners.run/evento/2026-1-corre-mata-roma/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Calendário da plataforma de inscrição (Piauí Crono) e Road Runners",
+      "notes": "Sábado, 19/12/2026, às 6h, segundo a lista de eventos da Piauí Crono, que traz o botão \"Ver Detalhes e Inscrever-se\". Distância de 5 km e organizadora (Gleicy) segundo o Road Runners. A página da prova e o regulamento não puderam ser abertos em 16/12: confirmar local de largada, preço, prazo, premiação e se ainda há vagas.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": "06:00",
+      "verifiedAt": "2026-12-16T10:55:55.072Z",
+      "firstSeenAt": "2026-12-16T10:55:55.072Z"
     }
   ],
   "changes": [
+    {
+      "id": "9708725a-ed43-4d29-865f-992a14bc8ccd",
+      "eventId": "corre-mata-roma-2026-mata-roma",
+      "version": "[\"2026-12-19\",[5],\"Local a confirmar\",null,null,\"Consultar\",\"https://piauicronno.com.br/e/1o-corre-mata-roma\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-16T10:55:55.072Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "9b55721c-f59b-4b47-be94-55b81a06cb59",
+      "eventId": "i-corrida-das-torcidas-2027-imperatriz",
+      "version": "[\"2027-05-27\",[5],\"Local a confirmar\",null,null,\"Consultar\",\"https://topchip.com.br/calendario\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-16T10:55:55.072Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "beb4c89c-5371-4f95-bad9-5d13236786c9",
+      "eventId": "digital-run-2027-imperatriz",
+      "version": "[\"2027-01-24\",[5],\"Local a confirmar\",null,null,\"Consultar\",\"https://topchip.com.br/calendario\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-16T10:55:55.072Z",
+      "notifiedAt": null
+    },
     {
       "id": "f6598fd3-94dc-48cb-ba46-c34aa0d33ace",
       "eventId": "ii-corrida-azul-marinho-2027-imperatriz",
@@ -7507,7 +7563,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-16T05:36:08.659Z",
+  "lastChecked": "2026-12-16T10:55:55.072Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
