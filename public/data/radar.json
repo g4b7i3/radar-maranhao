@@ -3881,7 +3881,7 @@
       "location": "Local a confirmar",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Encerradas",
       "officialUrl": "https://topchip.com.br/montesaltos2026",
       "sourceUrl": "https://topchip.com.br/montesaltos2026",
       "sourceName": "Topchip",
@@ -3899,7 +3899,7 @@
         "text": "R$ 70 (até 14 anos: R$ 30)"
       },
       "start": "06:30",
-      "verifiedAt": "2026-12-17T10:55:04.949Z",
+      "verifiedAt": "2026-12-17T17:06:33.484Z",
       "firstSeenAt": "2026-11-13T00:45:12.794Z"
     },
     {
@@ -4651,6 +4651,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "3d958fb8-8658-43a5-8a08-72b771e83e0d",
+      "eventId": "corrida-71-anos-montes-altos-2026-montes-altos",
+      "version": "[\"2026-12-20\",[5],\"Local a confirmar\",null,null,\"Encerradas\",\"https://topchip.com.br/montesaltos2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-17T17:06:33.484Z",
+      "notifiedAt": null
+    },
     {
       "id": "de213a60-0497-4358-b1ec-9427549cc479",
       "eventId": "corrida-gp-brasil-2027-sao-luis",
@@ -7628,7 +7636,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-17T10:55:04.949Z",
+  "lastChecked": "2026-12-17T17:06:33.484Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
