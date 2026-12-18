@@ -3511,7 +3511,7 @@
       "location": "Reserva do Itapiracó",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Em breve",
       "officialUrl": "https://centraldacorrida.com.br/evento/1corrida-da-galera-do-poste",
       "sourceUrl": "https://centraldacorrida.com.br/",
       "sourceName": "Central da Corrida",
@@ -3522,7 +3522,7 @@
       "elevation": null,
       "price": null,
       "start": "19:00",
-      "verifiedAt": "2026-12-18T10:56:18.964Z",
+      "verifiedAt": "2026-12-18T16:46:38.350Z",
       "firstSeenAt": "2026-10-28T22:02:56.310Z"
     },
     {
@@ -4811,6 +4811,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "e9b639d5-52dd-4a5f-802a-9a86cfe759a6",
+      "eventId": "1-corrida-da-galera-do-poste-2026-sao-luis",
+      "version": "[\"2026-12-18\",[5],\"Reserva do Itapiracó\",null,null,\"Em breve\",\"https://centraldacorrida.com.br/evento/1corrida-da-galera-do-poste\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-18T16:46:38.350Z",
+      "notifiedAt": null
+    },
     {
       "id": "af9bb484-1930-481b-9a26-69be813bd24f",
       "eventId": "residencial-sebastiao-regis-2027-imperatriz",
@@ -7876,7 +7884,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-18T10:56:18.964Z",
+  "lastChecked": "2026-12-18T16:46:38.350Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
