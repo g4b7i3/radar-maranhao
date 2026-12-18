@@ -998,7 +998,7 @@
       "elevation": null,
       "price": null,
       "start": "17:00",
-      "verifiedAt": "2026-12-16T10:55:55.072Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-10-14T14:56:38.965Z"
     },
     {
@@ -1445,7 +1445,7 @@
       "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-10-14T14:56:38.965Z"
     },
     {
@@ -1558,13 +1558,13 @@
       "location": "Em frente ao 50º BIS, Avenida Bernardo Sayão",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Consultar",
       "officialUrl": "https://topchip.com.br/i-corrida-cruz-vermelha-imperatriz",
       "sourceUrl": "https://topchip.com.br/i-corrida-cruz-vermelha-imperatriz",
       "sourceName": "Topchip",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "Largada às 6h30. Também tem caminhada de 3 km. Distâncias segundo o running.life. Em 04/12/2026 a página da Topchip dá \"Not Found\" e a prova não aparece no calendário da Topchip (o Road Runners ainda lista em 20/12): confirmar com o organizador se a prova continua.",
+      "notes": "Largada às 6h30. Também tem caminhada de 3 km. Distâncias segundo o running.life. Em 04/12/2026 a página da Topchip dá \"Not Found\" e a prova não aparece no calendário da Topchip (o Road Runners ainda lista em 20/12): confirmar com o organizador se a prova continua. Em 17/12/2026 a página seguia fora do ar e nada foi encontrado na web sobre adiamento ou cancelamento.",
       "prize": {
         "kind": "trofeu",
         "top": null,
@@ -1573,7 +1573,7 @@
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-12-16T10:55:55.072Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -1599,7 +1599,7 @@
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-12-17T10:55:04.949Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-10-14T15:08:52.450Z"
     },
     {
@@ -2078,7 +2078,7 @@
       "sourceName": "Sympla",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "1ª edição. Concentração às 5h, largada às 6h30. Também tem caminhada de 3 km. Um calendário cita 42 km, mas a página oficial mostra só 3 e 5 km. Em 15/12/2026 a caminhada de 3 km está esgotada na Sympla; a corrida de 5 km segue aberta.",
+      "notes": "1ª edição. Concentração às 5h, largada às 6h30. Também tem caminhada de 3 km. Um calendário cita 42 km, mas a página oficial mostra só 3 e 5 km. Em 15/12/2026 a caminhada de 3 km está esgotada na Sympla; a corrida de 5 km segue aberta. Em 17/12/2026 a caminhada de 3 km aparecia esgotada na Sympla; a corrida de 5 km seguia à venda.",
       "prize": {
         "kind": "trofeu",
         "top": null,
@@ -2090,7 +2090,7 @@
         "text": "R$ 80 + R$ 8 de taxa"
       },
       "start": "06:30",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-10-14T15:18:30.039Z"
     },
     {
@@ -2937,7 +2937,7 @@
       "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-12-17T10:55:04.949Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-10-17T23:41:12.413Z"
     },
     {
@@ -3108,13 +3108,13 @@
       "location": "Em frente à Academia Portal Fitness, Morros",
       "registrationOpen": null,
       "registrationClose": "2026-10-30",
-      "status": "Consultar",
+      "status": "Encerradas",
       "officialUrl": "https://lscrono.com.br/e/1a-corrida-portal-fitness",
       "sourceUrl": "https://lscrono.com.br/e/1a-corrida-portal-fitness",
       "sourceName": "LS Crono",
       "publishedAt": null,
       "confidence": "Fonte única: página oficial da prova na LS Crono",
-      "notes": "Largada às 6h (concentração às 5h), com largada e chegada em frente à academia. Em 16/12/2026 a página da LS Crono voltou a abrir e mostra o botão \"Inscrever-se Agora\", mas o prazo divulgado antes (30/10/2026) já passou: confirmar com a organização se ainda há inscrição. Valores divergentes: antes a página mostrava 1º lote a R$ 70; o regulamento traz R$ 80, R$ 100 e R$ 120 (três lotes de 100 vagas). Idade mínima de 14 anos. Kit: número de peito, chip e camisa; entrega a ser divulgada no Instagram da academia.",
+      "notes": "Largada às 6h (concentração às 5h), com largada e chegada em frente à academia. Em 16/12/2026 a página da LS Crono voltou a abrir e mostrou o botão \"Inscrever-se Agora\"; em 17/12/2026 passou a mostrar \"Inscrições Indisponíveis\" (o prazo divulgado antes era 30/10/2026). Valores divergentes: antes a página mostrava 1º lote a R$ 70; o regulamento traz R$ 80, R$ 100 e R$ 120 (três lotes de 100 vagas). Idade mínima de 14 anos. Kit: número de peito, chip e camisa; entrega a ser divulgada no Instagram da academia.",
       "prize": {
         "kind": "dinheiro",
         "top": 800,
@@ -3126,7 +3126,7 @@
         "text": "R$ 70 (1º lote)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-16T10:55:55.072Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-10-20T13:15:02.306Z"
     },
     {
@@ -3417,7 +3417,9 @@
       "state": "MA",
       "modality": "Rua",
       "date": "2027-01-17",
-      "distances": [],
+      "distances": [
+        5
+      ],
       "location": "Praça dos Pescadores, Avenida Litorânea",
       "registrationOpen": null,
       "registrationClose": null,
@@ -3427,7 +3429,7 @@
       "sourceName": "running.life",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição oficial (Giro Ingressos)",
-      "notes": "Página da Giro Ingressos (lida em 30/10): domingo, 17/01/2027, às 6h, Av. Litorânea - Praça dos Pescadores; categoria Geral masculino e feminino a R$ 150, inscrições abertas; kit com camisa, medalha e garrafa. Organizador: @rogemilar.santos. Faltam confirmar distâncias, prazo de inscrição e se é corrida de rua ou prova com obstáculos.",
+      "notes": "Página da Giro Ingressos (lida em 30/10): domingo, 17/01/2027, às 6h, Av. Litorânea - Praça dos Pescadores; categoria Geral masculino e feminino a R$ 150, inscrições abertas; kit com camisa, medalha e garrafa. Organizador: @rogemilar.santos. Distância de 5 km (e kids de 300 a 800 m) segundo o calendário Brasil Que Corre; a Giro Ingressos não informa. Faltam confirmar a distância, o prazo de inscrição e se é corrida de rua ou prova com obstáculos.",
       "prize": null,
       "elevation": null,
       "price": {
@@ -3435,7 +3437,7 @@
         "text": "R$ 150 (geral, masc. e fem.)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-16T10:55:55.072Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-10-26T23:22:45.880Z"
     },
     {
@@ -3520,7 +3522,7 @@
       "elevation": null,
       "price": null,
       "start": "19:00",
-      "verifiedAt": "2026-12-16T10:55:55.072Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-10-28T22:02:56.310Z"
     },
     {
@@ -3627,13 +3629,13 @@
       "location": "Igreja Matriz de São José",
       "registrationOpen": null,
       "registrationClose": "2026-12-23",
-      "status": "Abertas",
+      "status": "Encerradas",
       "officialUrl": "https://www.sacrono.com.br/evento/iii-corrida-da-amizade-2026",
       "sourceUrl": "https://www.sacrono.com.br/evento/iii-corrida-da-amizade-2026",
       "sourceName": "SA Crono",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial e regulamento (SA Crono)",
-      "notes": "Domingo, 27/12/2026, em Duque Bacelar. Regulamento da SA Crono: 5 km, concentração às 16h e largada às 17h30 (a página da plataforma diz 17h), largada e chegada na Igreja Matriz de São José. A partir de 16 anos. Lote promocional R$ 40, inscrições só pela SA Crono até acabarem as vagas. Inscrição após 20/11 recebe camisa tamanho G. Local e data da entrega do kit a divulgar.",
+      "notes": "Domingo, 27/12/2026, em Duque Bacelar. Regulamento da SA Crono: 5 km, concentração às 16h e largada às 17h30 (a página da plataforma diz 17h), largada e chegada na Igreja Matriz de São José. A partir de 16 anos. Lote promocional R$ 40, inscrições só pela SA Crono até acabarem as vagas. Inscrição após 20/11 recebe camisa tamanho G. Local e data da entrega do kit a divulgar. Em 17/12/2026 a página da SA Crono passou a mostrar \"INSCRIÇÕES ENCERRADAS\", embora ainda cite prazo até 23/12.",
       "prize": {
         "kind": "dinheiro",
         "top": 800,
@@ -3645,7 +3647,7 @@
         "text": "R$ 40 + taxa (lote promocional)"
       },
       "start": "17:30",
-      "verifiedAt": "2026-11-24T10:51:43.179Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-11-01T17:33:41.969Z"
     },
     {
@@ -3835,7 +3837,7 @@
         "text": "R$ 49,90 só pulseira (sem medalha nem camisa)"
       },
       "start": "06:00",
-      "verifiedAt": "2026-12-16T10:55:55.072Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-11-10T10:57:12.181Z"
     },
     {
@@ -4014,7 +4016,7 @@
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-16T10:55:55.072Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-11-17T19:48:26.523Z"
     },
     {
@@ -4139,7 +4141,9 @@
       "state": "MA",
       "modality": "Rua",
       "date": "2027-11-14",
-      "distances": [],
+      "distances": [
+        5
+      ],
       "location": "Local a confirmar",
       "registrationOpen": null,
       "registrationClose": null,
@@ -4149,12 +4153,12 @@
       "sourceName": "Topchip",
       "publishedAt": null,
       "confidence": "Calendário oficial da cronometragem (Topchip)",
-      "notes": "Largada às 06h30. No calendário da Topchip (organizador: Bora Correr Porto Franco), marcada como confirmada e cronometrada. Distâncias, local, preço e abertura das inscrições ainda não divulgados.",
+      "notes": "Largada às 06h30. No calendário da Topchip (organizador: Bora Correr Porto Franco), marcada como confirmada e cronometrada. Distância de 5 km segundo os calendários Brasil Que Corre (que cita também caminhada de 3 km e a data 16/11) e Corridas e Maratonas; vale a data da Topchip, 14/11. Local, preço e abertura das inscrições ainda não divulgados.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-11-28T10:54:55.473Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-11-27T20:10:52.301Z"
     },
     {
@@ -4458,7 +4462,7 @@
         "text": "R$ 20 + taxa (1º lote)"
       },
       "start": "05:00",
-      "verifiedAt": "2026-12-17T10:55:04.949Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-12-15T10:57:16.344Z"
     },
     {
@@ -4616,7 +4620,7 @@
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-17T10:55:04.949Z",
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
       "firstSeenAt": "2026-12-16T10:55:55.072Z"
     },
     {
@@ -4648,9 +4652,245 @@
       "start": null,
       "verifiedAt": "2026-12-17T10:55:04.949Z",
       "firstSeenAt": "2026-12-17T10:55:04.949Z"
+    },
+    {
+      "id": "meta-run-2027-imperatriz",
+      "name": "Meta Run",
+      "edition": "2027",
+      "city": "Imperatriz",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-02-28",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://www.metasportoficial.com.br/eventos/meta-run",
+      "sourceUrl": "https://roadrunners.run/evento/2027-meta-run/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Data e cidade segundo o Road Runners, que aponta a Meta Sport como organizadora e dá o link da página de inscrição. A página da Meta Sport ainda não foi lida: distâncias, local, horário, preço e situação das inscrições a confirmar.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
+      "firstSeenAt": "2026-12-18T10:56:18.964Z"
+    },
+    {
+      "id": "so-elas-run-2027-imperatriz",
+      "name": "Só Elas Run",
+      "edition": "2027",
+      "city": "Imperatriz",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-03-08",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://www.metasportoficial.com.br/eventos/so-elas-run",
+      "sourceUrl": "https://roadrunners.run/evento/2027-so-elas-run/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Data e cidade segundo o Road Runners, que aponta a Meta Sport como organizadora e dá o link da página de inscrição. A página da Meta Sport ainda não foi lida: distâncias, local, horário, preço e situação das inscrições a confirmar.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
+      "firstSeenAt": "2026-12-18T10:56:18.964Z"
+    },
+    {
+      "id": "julin-run-2027-imperatriz",
+      "name": "Julin Run",
+      "edition": "2027",
+      "city": "Imperatriz",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-03-14",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://www.metasportoficial.com.br/eventos/julin-run",
+      "sourceUrl": "https://roadrunners.run/evento/2027-julin-run/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Data e cidade segundo o Road Runners, que aponta a Meta Sport como organizadora e dá o link da página de inscrição. A página da Meta Sport ainda não foi lida: distâncias, local, horário, preço e situação das inscrições a confirmar.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
+      "firstSeenAt": "2026-12-18T10:56:18.964Z"
+    },
+    {
+      "id": "corrida-nacional-sesi-2027-acailandia",
+      "name": "Corrida Nacional do SESI",
+      "edition": "2027",
+      "city": "Açailândia",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-05-01",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://www.metasportoficial.com.br/eventos/corrida-nacional-do-sesi-acailandia",
+      "sourceUrl": "https://roadrunners.run/evento/2027-corrida-nacional-do-sesi-acailandia/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Data e cidade segundo o Road Runners, que aponta a Meta Sport como organizadora e dá o link da página de inscrição. A página da Meta Sport ainda não foi lida: distâncias, local, horário, preço e situação das inscrições a confirmar.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
+      "firstSeenAt": "2026-12-18T10:56:18.964Z"
+    },
+    {
+      "id": "itz-run-2027-imperatriz",
+      "name": "Itz Run 2027",
+      "edition": "2027",
+      "city": "Imperatriz",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-05-09",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://www.metasportoficial.com.br/eventos/itz-run-2027",
+      "sourceUrl": "https://roadrunners.run/evento/2027-itz-run-2027/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Data e cidade segundo o Road Runners, que aponta a Meta Sport como organizadora e dá o link da página de inscrição. A página da Meta Sport ainda não foi lida: distâncias, local, horário, preço e situação das inscrições a confirmar.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
+      "firstSeenAt": "2026-12-18T10:56:18.964Z"
+    },
+    {
+      "id": "residencial-sebastiao-regis-2027-imperatriz",
+      "name": "Corrida de Rua Residencial Sebastião Régis",
+      "edition": "2027",
+      "city": "Imperatriz",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-08-15",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://www.metasportoficial.com.br/eventos/corrida-de-rua-residencial-sebastiao-regis-2027",
+      "sourceUrl": "https://roadrunners.run/evento/2027-corrida-de-rua-residencial-sebastiao-regis/",
+      "sourceName": "Road Runners",
+      "publishedAt": null,
+      "confidence": "Fonte única (calendário) · confirmar no organizador",
+      "notes": "Data e cidade segundo o Road Runners, que aponta a Meta Sport como organizadora e dá o link da página de inscrição. A página da Meta Sport ainda não foi lida: distâncias, local, horário, preço e situação das inscrições a confirmar.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-18T10:56:18.964Z",
+      "firstSeenAt": "2026-12-18T10:56:18.964Z"
     }
   ],
   "changes": [
+    {
+      "id": "af9bb484-1930-481b-9a26-69be813bd24f",
+      "eventId": "residencial-sebastiao-regis-2027-imperatriz",
+      "version": "[\"2027-08-15\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://www.metasportoficial.com.br/eventos/corrida-de-rua-residencial-sebastiao-regis-2027\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-18T10:56:18.964Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "66137cf2-c54a-4197-8e93-abeb1bdf4869",
+      "eventId": "itz-run-2027-imperatriz",
+      "version": "[\"2027-05-09\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://www.metasportoficial.com.br/eventos/itz-run-2027\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-18T10:56:18.964Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "e689325e-ed4d-4caa-9928-232d0c8cf14d",
+      "eventId": "corrida-nacional-sesi-2027-acailandia",
+      "version": "[\"2027-05-01\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://www.metasportoficial.com.br/eventos/corrida-nacional-do-sesi-acailandia\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-18T10:56:18.964Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "b915c294-140f-4bdb-8de4-ff66c77fedf5",
+      "eventId": "julin-run-2027-imperatriz",
+      "version": "[\"2027-03-14\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://www.metasportoficial.com.br/eventos/julin-run\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-18T10:56:18.964Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "e0b1c819-89b0-4492-9ecf-a6e667fddc5f",
+      "eventId": "so-elas-run-2027-imperatriz",
+      "version": "[\"2027-03-08\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://www.metasportoficial.com.br/eventos/so-elas-run\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-18T10:56:18.964Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "36876384-505c-434f-8496-f09ec192731c",
+      "eventId": "meta-run-2027-imperatriz",
+      "version": "[\"2027-02-28\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://www.metasportoficial.com.br/eventos/meta-run\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-18T10:56:18.964Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "077e9f5a-3bfb-4742-be30-d2ea32ed7614",
+      "eventId": "corrida-bora-correr-porto-franco-2027-porto-franco",
+      "version": "[\"2027-11-14\",[5],\"Local a confirmar\",null,null,\"Consultar\",\"https://topchip.com.br/calendario\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-18T10:56:18.964Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "591d5aa1-5ad7-4f0b-b8e3-249e178fbb90",
+      "eventId": "corridao-bombeiro-extremo-2027-sao-luis",
+      "version": "[\"2027-01-17\",[5],\"Praça dos Pescadores, Avenida Litorânea\",null,null,\"Abertas\",\"https://giroingressos.com.br/e/3-corridao-bombeiro-extremo\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-18T10:56:18.964Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "bf329a76-8f2f-44b6-ba2f-5c0567c67912",
+      "eventId": "portal-fitness-2026-morros",
+      "version": "[\"2026-12-20\",[5],\"Em frente à Academia Portal Fitness, Morros\",null,\"2026-10-30\",\"Encerradas\",\"https://lscrono.com.br/e/1a-corrida-portal-fitness\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-18T10:56:18.964Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "c35aedde-5411-4eae-886f-ba36f9470ae9",
+      "eventId": "iii-corrida-da-amizade-2026-duque-bacelar",
+      "version": "[\"2026-12-27\",[5],\"Igreja Matriz de São José\",null,\"2026-12-23\",\"Encerradas\",\"https://www.sacrono.com.br/evento/iii-corrida-da-amizade-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-18T10:56:18.964Z",
+      "notifiedAt": null
+    },
     {
       "id": "3d958fb8-8658-43a5-8a08-72b771e83e0d",
       "eventId": "corrida-71-anos-montes-altos-2026-montes-altos",
@@ -7636,7 +7876,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-17T17:06:33.484Z",
+  "lastChecked": "2026-12-18T10:56:18.964Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
