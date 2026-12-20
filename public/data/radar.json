@@ -1440,12 +1440,12 @@
       "sourceName": "PHB Crono",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "Trail na região dos Lençóis, largada às 5h30. Percursos e prazos ainda não publicados. Em 15/12/2026 a página da PHB Crono dá \"Página não encontrada\": confirmar com o organizador se a prova continua.",
+      "notes": "Trail na região dos Lençóis, largada às 5h30. Percursos e prazos ainda não publicados. Desde 15/12/2026 a página da PHB Crono dá \"Página não encontrada\" (ainda fora do ar na leitura de 19/12): confirmar com o organizador se a prova continua.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-12-18T10:56:18.964Z",
+      "verifiedAt": "2026-12-20T10:57:16.581Z",
       "firstSeenAt": "2026-10-14T14:56:38.965Z"
     },
     {
@@ -3953,12 +3953,12 @@
       "sourceName": "Topchip",
       "publishedAt": null,
       "confidence": "Página oficial da cronometragem (Topchip)",
-      "notes": "Quinta-feira, 27/05/2027, largada às 6h30. Página da Topchip lida em 19/12/2026: já tem o botão \"Inscreva-se agora\", que leva à Inscrição Fácil (página não lida), por isso a situação das inscrições segue a confirmar. Distância de 5 km segundo os calendários Brasil Que Corre e Corridas e Maratonas; o Brasil Que Corre cita também 3 km. Distância, local de largada, preço e prazo a confirmar com o organizador.",
+      "notes": "Quinta-feira, 27/05/2027, largada às 6h30. Em 19/12/2026 a página da Topchip já tinha o botão \"Inscreva-se agora\", e a página da Inscrição Fácil mostrava a opção \"Nova inscrição\". Distância de 5 km segundo os calendários Brasil Que Corre e Corridas e Maratonas; o Brasil Que Corre cita também 3 km. Distância, local de largada, preço, prazo e premiação a confirmar com o organizador.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-12-19T16:15:15.564Z",
+      "verifiedAt": "2026-12-20T10:57:16.581Z",
       "firstSeenAt": "2026-11-13T22:54:35.178Z"
     },
     {
@@ -4290,13 +4290,20 @@
       "sourceUrl": "https://topchip.com.br/digitalrun2026",
       "sourceName": "Topchip",
       "publishedAt": null,
-      "confidence": "Página oficial da cronometragem (Topchip)",
-      "notes": "Domingo, 24/01/2027. Página da Topchip lida em 19/12/2026: 5 km \"correndo atrás do trio\", em frente ao Estádio Frei Epifânio D'Abadia, organização Digital Produções. O horário diverge na própria página: o cabeçalho diz 6h30 e o texto diz concentração às 6h e largada às 7h. O botão de inscrição leva ao site d7run.com.br, que não foi possível abrir: situação das inscrições, preço e prazo a confirmar. Regulamento em PDF ainda não lido (premiação a conferir).",
-      "prize": null,
+      "confidence": "Página oficial (Topchip) e regulamento",
+      "notes": "Domingo, 24/01/2027: 5 km atrás do trio, sem caráter competitivo. Regulamento de 01/12/2026, lido em 20/12/2026: concentração às 6h e largada às 7h (o cabeçalho da Topchip ainda mostra 6h30), em frente ao Estádio Frei Epifânio D'Abadia. Limite de 2.000 participantes, inscrição só pelo site d7run.com.br: 1º lote de 500 vagas a R$ 100 + taxa; 2º lote de 1.500 vagas com valor a definir. Idade mínima de 18 anos, porque o kit inclui cerveja. Kit com camisa, copo, número de peito, meia, pulseira e 4 cervejas; data e local de retirada serão divulgados nas redes do evento. A página da Topchip mostra \"Inscreva-se agora\"; o site d7run.com.br não foi lido. Falta confirmar o lote atual, o prazo e o mapa do percurso. Organização: Digital Produções e Eventos, WhatsApp (99) 98829-8713.",
+      "prize": {
+        "kind": "sem",
+        "top": null,
+        "summary": "Regulamento: evento sem caráter competitivo, sem cronometragem, pódio ou premiação; medalha para quem concluir os 5 km."
+      },
       "elevation": null,
-      "price": null,
-      "start": null,
-      "verifiedAt": "2026-12-19T16:15:15.564Z",
+      "price": {
+        "min": 100,
+        "text": "R$ 100 + taxa (1º lote, 500 vagas)"
+      },
+      "start": "07:00",
+      "verifiedAt": "2026-12-20T10:57:16.581Z",
       "firstSeenAt": "2026-11-30T23:55:48.928Z"
     },
     {
@@ -4950,7 +4957,7 @@
       "version": "[\"2027-05-27\",[5],\"Local a confirmar\",null,null,\"Abertas\",\"https://topchip.com.br/torcidas2027\"]",
       "kind": "Alteração importante",
       "at": "2026-12-19T16:15:15.564Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-20T10:57:55.682Z"
     },
     {
       "id": "ce3fd6af-1b86-4e81-b64e-7d2c19c6de37",
@@ -4958,7 +4965,7 @@
       "version": "[\"2027-01-24\",[5],\"Em frente ao Estádio Frei Epifânio D'Abadia\",null,null,\"Abertas\",\"https://topchip.com.br/digitalrun2026\"]",
       "kind": "Alteração importante",
       "at": "2026-12-19T16:15:15.564Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-20T10:57:55.682Z"
     },
     {
       "id": "0a7c9f55-d8b3-431e-91d1-29fde0a3aa94",
@@ -8225,7 +8232,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-19T16:15:15.564Z",
+  "lastChecked": "2026-12-20T10:57:16.581Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
