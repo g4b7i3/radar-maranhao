@@ -3357,13 +3357,13 @@
       "location": "Praça Dos Pescadores, Avenida Litorânea",
       "registrationOpen": "2026-10-23",
       "registrationClose": "2026-12-22",
-      "status": "Abertas",
+      "status": "Encerradas",
       "officialUrl": "https://www.cronoesportes.com.br/evento/7738/corrida-solidaria-2026",
       "sourceUrl": "https://www.cronoesportes.com.br/evento/7738/corrida-solidaria-2026",
       "sourceName": "Crono Esportes",
       "publishedAt": null,
       "confidence": "Página de inscrição oficial",
-      "notes": "7ª edição, da Ação Solidária da IASD Cohab com Educação Adventista, ADRA e Crono Esportes; a renda vira alimentos para famílias carentes no Natal. Regulamento: largada às 6h na Praça dos Pescadores (Av. Litorânea), concentração às 5h; Kids às 7h30 (200, 400 e 700 m). Corrida de 5 e 10 km, caminhada de 5 km e 5 km PCD. Inscrições desde 23/10, até 22/12/2026 segundo a página (podem encerrar antes se as vagas acabarem). Kit: sacola, camisa, medalha, chip e número de peito. Valores da inscrição e local da entrega de kits não aparecem no texto coletado. Em 15/12/2026 a página da Crono Esportes mostra domingo, 27/12/2026, às 6h (antes era 20/12); o PDF do regulamento ainda traz a data e o prazo antigos (20/12 e 15/12).",
+      "notes": "7ª edição, da Ação Solidária da IASD Cohab com Educação Adventista, ADRA e Crono Esportes; a renda vira alimentos para famílias carentes no Natal. Domingo, 27/12/2026, largada às 6h na Praça dos Pescadores (Av. Litorânea), concentração às 5h; Kids às 7h30 (200, 400 e 700 m). Corrida de 5 e 10 km, caminhada de 5 km e 5 km PCD. Inscrições de 23/10 a 22/12/2026, às 23h59; em 23/12 a prova saiu da lista de inscrições da Crono Esportes e a página mostra \"Evento encerrado\". Kit (sacola, camisa, medalha, chip e número) em 22/12, das 14h às 21h, e 23/12, das 10h às 21h, no São Luís Shopping, ao lado da loja Multi Coisas. Valores da inscrição não aparecem no texto coletado.",
       "prize": {
         "kind": "trofeu",
         "top": null,
@@ -3372,7 +3372,7 @@
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-23T10:55:12.217Z",
       "firstSeenAt": "2026-10-23T15:21:48.557Z"
     },
     {
@@ -4951,6 +4951,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "f9dca3d1-adf2-4b1a-95d0-6b25589f762e",
+      "eventId": "corrida-solidaria-2026-sao-luis",
+      "version": "[\"2026-12-27\",[5,10],\"Praça Dos Pescadores, Avenida Litorânea\",\"2026-10-23\",\"2026-12-22\",\"Encerradas\",\"https://www.cronoesportes.com.br/evento/7738/corrida-solidaria-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-23T10:55:12.217Z",
+      "notifiedAt": "2026-12-23T10:55:47.008Z"
+    },
     {
       "id": "05cb29c3-aaf6-4517-8bab-4bd514debbb7",
       "eventId": "i-corrida-das-torcidas-2027-imperatriz",
@@ -8232,7 +8240,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-22T10:54:32.334Z",
+  "lastChecked": "2026-12-23T10:55:12.217Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
