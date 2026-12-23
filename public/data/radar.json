@@ -2929,7 +2929,7 @@
       "location": "Praça do Pescador, Avenida Litorânea",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Esgotadas",
       "officialUrl": "https://centraldacorrida.com.br/evento/16acorridaviradaslz",
       "sourceUrl": "https://centraldacorrida.com.br/evento/16acorridaviradaslz",
       "sourceName": "Central da Corrida",
@@ -2940,7 +2940,7 @@
       "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-12-19T11:05:04.727Z",
+      "verifiedAt": "2026-12-23T17:33:46.646Z",
       "firstSeenAt": "2026-10-17T23:41:12.413Z"
     },
     {
@@ -4008,7 +4008,7 @@
       "location": "Quadra do Povoado Santa Isabel",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Abertas",
+      "status": "Em breve",
       "officialUrl": "https://centraldacorrida.com.br/evento/corrida-juscelinense-2026",
       "sourceUrl": "https://roadrunners.run/evento/2026-corrida-juscelinense-2026/",
       "sourceName": "Road Runners (texto do organizador) e Vamu Correr",
@@ -4019,7 +4019,7 @@
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-18T10:56:18.964Z",
+      "verifiedAt": "2026-12-23T17:33:46.646Z",
       "firstSeenAt": "2026-11-17T19:48:26.523Z"
     },
     {
@@ -4951,6 +4951,22 @@
     }
   ],
   "changes": [
+    {
+      "id": "89ba8714-1b45-4e75-b936-c7156a61f369",
+      "eventId": "16-corrida-da-virada-2026-sao-luis",
+      "version": "[\"2026-12-31\",[5,10,15],\"Praça do Pescador, Avenida Litorânea\",null,null,\"Esgotadas\",\"https://centraldacorrida.com.br/evento/16acorridaviradaslz\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-23T17:33:46.646Z",
+      "notifiedAt": null
+    },
+    {
+      "id": "eb7c9d0a-6359-4bbb-8dc3-6fa9600ec3d5",
+      "eventId": "corrida-juscelinense-2026-presidente-juscelino",
+      "version": "[\"2026-12-27\",[6],\"Quadra do Povoado Santa Isabel\",null,null,\"Em breve\",\"https://centraldacorrida.com.br/evento/corrida-juscelinense-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-23T17:33:46.646Z",
+      "notifiedAt": null
+    },
     {
       "id": "f9dca3d1-adf2-4b1a-95d0-6b25589f762e",
       "eventId": "corrida-solidaria-2026-sao-luis",
@@ -8240,7 +8256,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-23T10:55:12.217Z",
+  "lastChecked": "2026-12-23T17:33:46.646Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
