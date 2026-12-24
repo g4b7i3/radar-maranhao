@@ -2935,12 +2935,12 @@
       "sourceName": "Central da Corrida",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição (Central da Corrida)",
-      "notes": "Quinta-feira, 31/12, largada às 5h30. Inscrições abertas na Central da Corrida (vistas abertas a partir de 28/10; organização EuCorro Eventos Esportivos). Percursos de 5, 10 e 15 km, mais categorias 60+ e PCD 5 km. Cupom VIRADA15 dá desconto no kit básico até 59 anos; 60+ e PCD têm desconto automático. Kit em 29/12 (terça), das 9h30 às 20h, na loja FitStore (Av. dos Holandeses, loja 03, nº 10, Calhau), segundo o regulamento. Largada na Praça do Pescador segundo o Road Runners e o Todas Corridas. O Todas Corridas cita prazo até 13/12 ou 500 vagas, mas em 16/12 a Central da Corrida ainda mostra \"Inscreva-se\". Preço e prazo a confirmar. O Todas Corridas também cita troféus aos 5 primeiros no geral em cada distância: confirmar no regulamento. Na noite de 18/12/2026 a Central da Corrida ainda mostrava \"Inscreva-se\"; o agregador Todas Corridas cita fim das inscrições em 13/12 ou com 500 vagas, e troféus aos 5 primeiros gerais de cada distância, sem falar em dinheiro: confirmar no regulamento oficial, não lido.",
+      "notes": "Quinta-feira, 31/12, largada às 5h30. Organização EuCorro Eventos Esportivos. Em 23 e 24/12/2026 a Central da Corrida mostra \"Inscrições esgotadas\". Percursos de 5, 10 e 15 km, mais categorias 60+ e PCD 5 km. Kit em 29/12 (terça), das 9h30 às 20h, na loja FitStore (Av. dos Holandeses, loja 03, nº 10, Calhau), limite de 10 kits por pessoa; atletas 60+ retiram pessoalmente. Largada na Praça do Pescador segundo o Road Runners e o Todas Corridas. O Todas Corridas cita troféus aos 5 primeiros gerais de cada distância, sem falar em dinheiro: confirmar no regulamento oficial, não lido.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "05:30",
-      "verifiedAt": "2026-12-23T17:33:46.646Z",
+      "verifiedAt": "2026-12-24T10:55:35.099Z",
       "firstSeenAt": "2026-10-17T23:41:12.413Z"
     },
     {
@@ -4014,12 +4014,12 @@
       "sourceName": "Road Runners (texto do organizador) e Vamu Correr",
       "publishedAt": null,
       "confidence": "Plataforma de inscrição (Central da Corrida)",
-      "notes": "Organização da Equipe Silvert Atletismo com a Prefeitura de Presidente Juscelino. Percurso de 6 km, masculino e feminino, tempo máximo de 1h30. Largada às 6h. Inscrições abertas na Central da Corrida. Contato: (98) 98562-3424 (Silvestre). Kit (número de peito e camisa) em 24 e 25/12, das 8h às 12h e das 15h às 17h30, na Secretaria Municipal de Cultura, Praça Água Vermelha. Largada na Quadra do Povoado Santa Isabel, segundo o Road Runners.",
+      "notes": "Organização da Equipe Silvert Atletismo com a Prefeitura de Presidente Juscelino. Percurso de 6 km, masculino e feminino, tempo máximo de 1h30. Largada às 6h. Em 24/12/2026 a Central da Corrida mostra \"Inscrições encerradas\". Contato: (98) 98562-3424 (Silvestre). Kit (número de peito e camisa) em 24 e 25/12, das 8h às 12h e das 15h às 17h30, na Secretaria Municipal de Cultura, Praça Água Vermelha. Largada na Quadra do Povoado Santa Isabel, segundo o Road Runners. Premiação não informada na página da inscrição.",
       "prize": null,
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-24T04:46:11.037Z",
+      "verifiedAt": "2026-12-24T10:55:35.099Z",
       "firstSeenAt": "2026-11-17T19:48:26.523Z"
     },
     {
@@ -4957,7 +4957,7 @@
       "version": "[\"2026-12-27\",[6],\"Quadra do Povoado Santa Isabel\",null,null,\"Encerradas\",\"https://centraldacorrida.com.br/evento/corrida-juscelinense-2026\"]",
       "kind": "Alteração importante",
       "at": "2026-12-24T04:46:11.037Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-24T10:56:16.395Z"
     },
     {
       "id": "89ba8714-1b45-4e75-b936-c7156a61f369",
@@ -4965,7 +4965,7 @@
       "version": "[\"2026-12-31\",[5,10,15],\"Praça do Pescador, Avenida Litorânea\",null,null,\"Esgotadas\",\"https://centraldacorrida.com.br/evento/16acorridaviradaslz\"]",
       "kind": "Alteração importante",
       "at": "2026-12-23T17:33:46.646Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-24T10:56:16.395Z"
     },
     {
       "id": "eb7c9d0a-6359-4bbb-8dc3-6fa9600ec3d5",
@@ -4973,7 +4973,7 @@
       "version": "[\"2026-12-27\",[6],\"Quadra do Povoado Santa Isabel\",null,null,\"Em breve\",\"https://centraldacorrida.com.br/evento/corrida-juscelinense-2026\"]",
       "kind": "Alteração importante",
       "at": "2026-12-23T17:33:46.646Z",
-      "notifiedAt": null
+      "notifiedAt": "2026-12-24T10:56:16.395Z"
     },
     {
       "id": "f9dca3d1-adf2-4b1a-95d0-6b25589f762e",
@@ -8264,7 +8264,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-24T04:46:11.037Z",
+  "lastChecked": "2026-12-24T10:55:35.099Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
