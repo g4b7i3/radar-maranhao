@@ -4008,7 +4008,7 @@
       "location": "Quadra do Povoado Santa Isabel",
       "registrationOpen": null,
       "registrationClose": null,
-      "status": "Em breve",
+      "status": "Encerradas",
       "officialUrl": "https://centraldacorrida.com.br/evento/corrida-juscelinense-2026",
       "sourceUrl": "https://roadrunners.run/evento/2026-corrida-juscelinense-2026/",
       "sourceName": "Road Runners (texto do organizador) e Vamu Correr",
@@ -4019,7 +4019,7 @@
       "elevation": null,
       "price": null,
       "start": "06:00",
-      "verifiedAt": "2026-12-23T17:33:46.646Z",
+      "verifiedAt": "2026-12-24T04:46:11.037Z",
       "firstSeenAt": "2026-11-17T19:48:26.523Z"
     },
     {
@@ -4951,6 +4951,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "ea4e7449-5875-4ebd-b121-afca4834724e",
+      "eventId": "corrida-juscelinense-2026-presidente-juscelino",
+      "version": "[\"2026-12-27\",[6],\"Quadra do Povoado Santa Isabel\",null,null,\"Encerradas\",\"https://centraldacorrida.com.br/evento/corrida-juscelinense-2026\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-24T04:46:11.037Z",
+      "notifiedAt": null
+    },
     {
       "id": "89ba8714-1b45-4e75-b936-c7156a61f369",
       "eventId": "16-corrida-da-virada-2026-sao-luis",
@@ -8256,7 +8264,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-23T17:33:46.646Z",
+  "lastChecked": "2026-12-24T04:46:11.037Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
