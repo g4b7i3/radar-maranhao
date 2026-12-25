@@ -2100,7 +2100,7 @@
       "city": "Campestre do Maranhão",
       "state": "MA",
       "modality": "Rua",
-      "date": "2027-01-24",
+      "date": "2027-01-31",
       "distances": [
         5
       ],
@@ -2112,8 +2112,8 @@
       "sourceUrl": "https://roadrunners.run/evento/2027-6-aniversario-cdm-running/",
       "sourceName": "Road Runners",
       "publishedAt": null,
-      "confidence": "Página oficial da cronometragem (Topchip)",
-      "notes": "Comemoração dos 7 anos do grupo CDM Running, domingo 24/01/2027 às 6h30, em Campestre do Maranhão. 5 km, categorias visitante e cidade. Inscrições pela Inscrição Fácil (link na Topchip). Regulamento: largada e chegada na Avenida Palmeirinha, ao lado do estádio municipal, com concentração às 5h40. Preço a confirmar.",
+      "confidence": "Página oficial da cronometragem (Topchip) · data em conflito com o regulamento",
+      "notes": "Comemoração dos 7 anos do grupo CDM Running, em Campestre do Maranhão, largada às 6h30. Desde 23/12/2026 a Topchip (cabeçalho da página, calendário e cadastro do evento) mostra domingo 31/01/2027; antes mostrava 24/01/2027. O texto da própria página (\"save the date\") e o regulamento em PDF ainda dizem 24/01/2027, com entrega de kits em 22 e 23/01: confirmar a data com o organizador. 5 km, categorias visitante e cidade. Inscrições pela Inscrição Fácil (link na Topchip). Regulamento: largada e chegada na Avenida Palmeirinha, ao lado do estádio municipal, com concentração às 5h40. Preço a confirmar.",
       "prize": {
         "kind": "dinheiro",
         "top": 500,
@@ -2122,7 +2122,7 @@
       "elevation": null,
       "price": null,
       "start": "06:30",
-      "verifiedAt": "2026-12-15T10:57:16.344Z",
+      "verifiedAt": "2026-12-25T10:55:06.770Z",
       "firstSeenAt": "2026-10-14T15:18:30.039Z"
     },
     {
@@ -4951,6 +4951,14 @@
     }
   ],
   "changes": [
+    {
+      "id": "c6982457-207a-47b8-b432-2ddc9f9715c3",
+      "eventId": "cdm-running-2027-campestre",
+      "version": "[\"2027-01-31\",[5],\"Avenida Palmeirinha, ao lado do estádio municipal\",null,null,\"Abertas\",\"https://www.topchip.com.br/6-aniversario-cdm-running\"]",
+      "kind": "Alteração importante",
+      "at": "2026-12-25T10:55:06.770Z",
+      "notifiedAt": null
+    },
     {
       "id": "06836dc2-89ea-46d1-88f9-f4d1b2b53fea",
       "eventId": "virada-2026-porto-franco",
@@ -8272,7 +8280,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-24T17:54:54.084Z",
+  "lastChecked": "2026-12-25T10:55:06.770Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
