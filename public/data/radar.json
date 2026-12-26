@@ -4948,9 +4948,43 @@
       "start": null,
       "verifiedAt": "2026-12-19T11:05:04.727Z",
       "firstSeenAt": "2026-12-19T11:05:04.727Z"
+    },
+    {
+      "id": "virada-2026-itapecuru",
+      "name": "Corrida da Virada Itapecuru Mirim 2026",
+      "edition": "2026",
+      "city": "Itapecuru Mirim",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2026-12-27",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": null,
+      "sourceUrl": "https://www.cronoesportes.com.br/resultados",
+      "sourceName": "Crono Esportes",
+      "publishedAt": null,
+      "confidence": "Fonte única (lista de resultados da Crono Esportes) · confirmar no organizador",
+      "notes": "Apareceu em 26/12/2026 na lista de eventos/resultados da Crono Esportes, com data de domingo, 27/12/2026, em Itapecuru Mirim, e espaço reservado para resultados (virada2026). Não há página de inscrição na Crono Esportes, por isso distâncias, local de largada, horário, preço e status das inscrições não foram confirmados. A edição anterior, Corrida da Virada Itapecuru, foi em 28/12/2025, também cronometrada pela Crono Esportes.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-26T10:55:05.994Z",
+      "firstSeenAt": "2026-12-26T10:55:05.994Z"
     }
   ],
   "changes": [
+    {
+      "id": "b5b55ba2-d8a4-484c-9f7f-bd0fdd3908b6",
+      "eventId": "virada-2026-itapecuru",
+      "version": "[\"2026-12-27\",[],\"Local a confirmar\",null,null,\"Consultar\",null]",
+      "kind": "Nova prova",
+      "at": "2026-12-26T10:55:05.994Z",
+      "notifiedAt": "2026-12-26T10:55:33.297Z"
+    },
     {
       "id": "c6982457-207a-47b8-b432-2ddc9f9715c3",
       "eventId": "cdm-running-2027-campestre",
@@ -8280,7 +8314,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-25T10:55:06.770Z",
+  "lastChecked": "2026-12-26T10:55:05.994Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
