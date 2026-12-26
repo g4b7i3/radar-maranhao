@@ -32,12 +32,12 @@
   {
    "url": "https://guardalugar.com/api/v1/version",
    "status": 200,
-   "body": "{\"version\":\"1.379\",\"full_version\":\"1.379\",\"build_date\":\"2026-12-26T11:29:17.383771-03:00\",\"environment\":\"production\",\"min_app_build_number\":1177}"
+   "body": "{\"version\":\"1.379\",\"full_version\":\"1.379\",\"build_date\":\"2026-12-26T11:29:17.403170-03:00\",\"environment\":\"production\",\"min_app_build_number\":1177}"
   },
   {
    "url": "https://guardalugar.com/api/v1/version",
    "status": 200,
-   "body": "{\"version\":\"1.379\",\"full_version\":\"1.379\",\"build_date\":\"2026-12-26T11:29:17.307515-03:00\",\"environment\":\"production\",\"min_app_build_number\":1177}"
+   "body": "{\"version\":\"1.379\",\"full_version\":\"1.379\",\"build_date\":\"2026-12-26T11:29:17.403170-03:00\",\"environment\":\"production\",\"min_app_build_number\":1177}"
   },
   {
    "url": "https://guardalugar.com/api/v1/events/public/list?is_test=true&ended=false",
@@ -72,7 +72,7 @@
   {
    "url": "https://guardalugar.com/api/v1/version",
    "status": 200,
-   "body": "{\"version\":\"1.379\",\"full_version\":\"1.379\",\"build_date\":\"2026-12-26T11:29:17.392998-03:00\",\"environment\":\"production\",\"min_app_build_number\":1177}"
+   "body": "{\"version\":\"1.379\",\"full_version\":\"1.379\",\"build_date\":\"2026-12-26T11:29:17.403170-03:00\",\"environment\":\"production\",\"min_app_build_number\":1177}"
   },
   {
    "url": "https://guardalugar.com/api/v1/events/public/list?is_test=true&ended=false",
@@ -91,5 +91,5 @@
   }
  ],
  "totalLinks": 1,
- "coletadoEm": "2026-12-26T15:53:50.389Z"
+ "coletadoEm": "2026-12-26T16:55:23.309Z"
 }
