@@ -32,12 +32,12 @@
   {
    "url": "https://guardalugar.com/api/v1/version",
    "status": 200,
-   "body": "{\"version\":\"1.387\",\"full_version\":\"1.387\",\"build_date\":\"2026-12-27T12:15:17.187622-03:00\",\"environment\":\"production\",\"min_app_build_number\":1300}"
+   "body": "{\"version\":\"1.390\",\"full_version\":\"1.390\",\"build_date\":\"2026-12-27T18:02:26.972050-03:00\",\"environment\":\"production\",\"min_app_build_number\":1300}"
   },
   {
    "url": "https://guardalugar.com/api/v1/version",
    "status": 200,
-   "body": "{\"version\":\"1.387\",\"full_version\":\"1.387\",\"build_date\":\"2026-12-27T12:15:06.741695-03:00\",\"environment\":\"production\",\"min_app_build_number\":1300}"
+   "body": "{\"version\":\"1.390\",\"full_version\":\"1.390\",\"build_date\":\"2026-12-27T18:02:26.808883-03:00\",\"environment\":\"production\",\"min_app_build_number\":1300}"
   },
   {
    "url": "https://guardalugar.com/api/v1/events/public/list?is_test=true&ended=false",
@@ -67,12 +67,12 @@
   {
    "url": "https://guardalugar.com/api/v1/version",
    "status": 200,
-   "body": "{\"version\":\"1.387\",\"full_version\":\"1.387\",\"build_date\":\"2026-12-27T12:15:06.741695-03:00\",\"environment\":\"production\",\"min_app_build_number\":1300}"
+   "body": "{\"version\":\"1.390\",\"full_version\":\"1.390\",\"build_date\":\"2026-12-27T18:02:27.003048-03:00\",\"environment\":\"production\",\"min_app_build_number\":1300}"
   },
   {
    "url": "https://guardalugar.com/api/v1/version",
    "status": 200,
-   "body": "{\"version\":\"1.387\",\"full_version\":\"1.387\",\"build_date\":\"2026-12-27T12:15:06.741695-03:00\",\"environment\":\"production\",\"min_app_build_number\":1300}"
+   "body": "{\"version\":\"1.390\",\"full_version\":\"1.390\",\"build_date\":\"2026-12-27T18:02:27.003048-03:00\",\"environment\":\"production\",\"min_app_build_number\":1300}"
   },
   {
    "url": "https://guardalugar.com/api/v1/events/public/list?is_test=true&ended=false",
@@ -91,5 +91,5 @@
   }
  ],
  "totalLinks": 1,
- "coletadoEm": "2026-12-27T16:34:04.706Z"
+ "coletadoEm": "2026-12-27T21:36:23.342Z"
 }
