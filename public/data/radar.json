@@ -4974,9 +4974,47 @@
       "start": null,
       "verifiedAt": "2026-12-26T10:55:05.994Z",
       "firstSeenAt": "2026-12-26T10:55:05.994Z"
+    },
+    {
+      "id": "estacoes-outono-2027-sao-luis",
+      "name": "Circuito das Estações · Outono",
+      "edition": "2027",
+      "city": "São Luís",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-03-21",
+      "distances": [
+        5,
+        10,
+        13
+      ],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://www.circuitodasestacoes.com.br/sao-luis-outono",
+      "sourceUrl": "https://running.life/en/event/circuito-das-estacoes-sao-luis-outono",
+      "sourceName": "running.life",
+      "publishedAt": null,
+      "confidence": "Página oficial do circuito (ainda com vários campos \"em breve\") e running.life",
+      "notes": "Domingo, 21/03/2027, primeira etapa de 2027 em São Luís. A página oficial lista 5, 10 e 13 km (13 km só no Outono), mas no quadro de informações cita só 5 e 10. Endereço da largada, horário, percurso, retirada de kit e datas dos lotes ainda \"em breve\". Fala em kits a partir de R$ 149,90, mas avisa que os valores base são fictícios: confirmar. Inscrições pela Running Land (botão \"Inscreva-se\"), status não lido. Realização Crono Esportes; comercialização Norte Marketing Esportivo.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2026-12-29T10:57:05.236Z",
+      "firstSeenAt": "2026-12-29T10:57:05.236Z"
     }
   ],
   "changes": [
+    {
+      "id": "1c140c13-813f-4dbb-ac2f-766308bcf298",
+      "eventId": "estacoes-outono-2027-sao-luis",
+      "version": "[\"2027-03-21\",[5,10,13],\"Local a confirmar\",null,null,\"Consultar\",\"https://www.circuitodasestacoes.com.br/sao-luis-outono\"]",
+      "kind": "Nova prova",
+      "at": "2026-12-29T10:57:05.236Z",
+      "notifiedAt": "2026-12-29T10:57:30.791Z"
+    },
     {
       "id": "b5b55ba2-d8a4-484c-9f7f-bd0fdd3908b6",
       "eventId": "virada-2026-itapecuru",
@@ -8314,7 +8352,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2026-12-28T10:49:42.631Z",
+  "lastChecked": "2026-12-29T10:57:05.236Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
