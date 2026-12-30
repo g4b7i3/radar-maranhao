@@ -47,10 +47,18 @@ footer{color:#5f6880;font-size:13.5px;text-align:center;padding:10px 16px 40px}
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function fone(d) { d = String(d || '').replace(/\D/g, ''); if (d.length === 11) return '(' + d.slice(0, 2) + ') ' + d.slice(2, 7) + '-' + d.slice(7); if (d.length === 10) return '(' + d.slice(0, 2) + ') ' + d.slice(2, 6) + '-' + d.slice(6); return d; }
   var o = null;
+  window.addEventListener('hashchange', function () { location.reload(); });
+  var h0 = location.hash.slice(1);
   try {
-    var b = location.hash.slice(1).replace(/-/g, '+').replace(/_/g, '/'); while (b.length % 4) b += '=';
-    var bin = atob(b), bytes = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-    o = JSON.parse(new TextDecoder().decode(bytes));
+    if (h0.indexOf('1~') === 0) { // formato atual: campos em ordem fixa
+      var p = h0.slice(2).split('~').map(function (x) { return decodeURIComponent(x.replace(/\+/g, ' ')); });
+      var k = ['n', 's', 'b', 'o', 'a', 'c', 'm', 'p', 'x', 'y', 'z', 'u', 'w']; o = {};
+      k.forEach(function (c, i) { if (p[i]) o[c] = p[i]; });
+    } else { // formato antigo (JSON em base64)
+      var b = h0.replace(/-/g, '+').replace(/_/g, '/'); while (b.length % 4) b += '=';
+      var bin = atob(b), bytes = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      o = JSON.parse(new TextDecoder().decode(bytes));
+    }
   } catch (e) { o = null; }
   if (!o || !o.n) { el.innerHTML = '<p class="erro">Não consegui ler esta ficha. Aponte a câmera de novo para o QR da carteirinha.</p>'; return; }
   document.getElementById('nome').textContent = o.n;

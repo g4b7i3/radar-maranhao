@@ -2,7 +2,7 @@
    A prévia e os arquivos finais saem da mesma função; a diferença é a marca d'água e o QR coberto. */
 (function () {
   const W = 1012, H = 638; // 85,6 × 54 mm (tamanho de cartão de banco)
-  const SITE = 'https://radarcorridasma.com.br/sos/ficha/';
+  const SITE = 'https://radarcorridasma.com.br/sos/f';
 
   const TEMAS = {
     radar: { nome: 'Radar', topo: '#0a1240', topoTxt: '#ffffff', topoSub: '#ffd34d', corpo: '#111c58', corpo2: '#0c1548', txt: '#ffffff', rot: '#a9b7ec', linha: 'rgba(255,211,77,.10)', base: '#ffd34d', baseTxt: '#0a1240', baseRot: '#0a1240', gota: '#d7263d', listra: '#ffd34d', foto: '#1b276a', fotoIco: '#4a5799', qrMoldura: '#ffd34d', micro: 'rgba(255,255,255,.32)', logo: '#1d3fbf' },
@@ -73,14 +73,16 @@
     quebrar(c, tem || vazio, maxW, 3).forEach((l, i) => c.fillText(l, x, y + 36 + i * 31));
   }
 
-  // dados curtos para caber no QR (só o que foi preenchido)
+  // dados para o QR: campos em ordem fixa, separados por ~, em texto de URL (bem menor que JSON em base64)
+  const ORDEM = ['nome', 'sangue', 'nasc', 'doador', 'alergias', 'cond', 'meds', 'plano', 'c1n', 'c1p', 'c1t', 'c2n', 'c2t'];
+  const cod = v => encodeURIComponent(String(v || '').trim()).replace(/%20/g, '+').replace(/~/g, '%7E');
   function pacote(d) {
-    const o = { v: 1, n: d.nome, s: d.sangue, b: d.nasc, o: d.doador, a: d.alergias, c: d.cond, m: d.meds, p: d.plano, x: d.c1n, y: d.c1p, z: String(d.c1t || '').replace(/\D/g, ''), u: d.c2n, w: String(d.c2t || '').replace(/\D/g, '') };
-    Object.keys(o).forEach(k => { if (o[k] === '' || o[k] == null) delete o[k]; });
-    const bytes = new TextEncoder().encode(JSON.stringify(o)); let bin = ''; bytes.forEach(b => bin += String.fromCharCode(b));
-    return SITE + '#' + btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    const v = ORDEM.map(k => (k === 'c1t' || k === 'c2t') ? String(d[k] || '').replace(/\D/g, '') : cod(d[k]));
+    while (v.length && !v[v.length - 1]) v.pop();
+    return SITE + '#1~' + v.join('~');
   }
-  function qrModulos(texto) { const q = qrcode(0, 'M'); q.addData(texto, 'Byte'); q.make(); return q; }
+  // correção de erro M (15%); se o QR ficar denso demais para o cartão, troca para L e ganha quadradinhos maiores
+  function qrModulos(texto) { let q = qrcode(0, 'M'); q.addData(texto, 'Byte'); q.make(); if (q.getModuleCount() > 69) { q = qrcode(0, 'L'); q.addData(texto, 'Byte'); q.make(); } return q; }
   function desenhaQR(c, texto, x, y, s, cor) {
     const q = qrModulos(texto); const n = q.getModuleCount(); const m = s / (n + 2);
     c.fillStyle = '#fff'; c.fillRect(x, y, s, s); c.fillStyle = cor || '#0a1240';

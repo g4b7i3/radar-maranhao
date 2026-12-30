@@ -22,6 +22,7 @@
 
   CAMPOS.forEach(k => {
     const el = $(k); if (!el) return;
+    if (d[k] && !MASC[k] && el.maxLength > 0) d[k] = String(d[k]).slice(0, el.maxLength); // dado salvo antes de um limite novo
     if (d[k]) el.value = MASC[k] ? MASC[k](d[k]) : d[k];
     el.addEventListener('input', () => {
       if (MASC[k]) { const v = MASC[k](el.value); if (v !== el.value) el.value = v; }
@@ -157,7 +158,7 @@
     $('msgE').textContent = ''; $('btnEntrar').disabled = true;
     const j = await api({ acao: 'entrar', email: $('eEmail').value, codigo: $('eCod').value }).catch(() => ({}));
     $('btnEntrar').disabled = false;
-    if (!j.pago) { $('msgE').textContent = 'Não achei uma compra paga com esse e-mail e código.'; return; }
+    if (!j.pago) { $('msgE').textContent = j.erro || 'Não achei uma compra paga com esse e-mail e código.'; return; }
     $('modalEntrar').classList.remove('aberto'); liberar({ email: j.email, codigo: j.codigo });
     irPara(preenchido() ? 3 : 0);
   };
@@ -216,5 +217,5 @@
   // ── começo
   const fonte = document.fonts && document.fonts.load ? document.fonts.load("800 40px 'Radar Cond'") : Promise.resolve();
   carregarFoto(); desenhar(); fonte.then(desenhar, desenhar);
-  if (compra && preenchido()) { /* quem já comprou volta direto para os arquivos */ }
+  if (compra && preenchido()) irPara(3); // quem já comprou volta direto para os arquivos
 })();

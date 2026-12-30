@@ -88,7 +88,11 @@ Deno.serve(async req => {
     const email = String(corpo?.email ?? '').trim().toLowerCase();
     const codigo = String(corpo?.codigo ?? '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
     if (!emailOk(email) || codigo.length !== 6) return resp({ pago: false });
+    // no máximo 8 tentativas erradas por e-mail a cada hora
+    const { count } = await db.from('radar_sos_tentativas').select('id', { count: 'exact', head: true }).eq('email', email).gte('em', new Date(Date.now() - 3600_000).toISOString());
+    if ((count ?? 0) >= 8) return resp({ pago: false, erro: 'Muitas tentativas. Espere uma hora e tente de novo.' }, 429);
     const { data } = await db.from('radar_sos_pedidos').select('codigo').eq('email', email).eq('codigo', codigo).not('pago_em', 'is', null).limit(1);
+    if (!data?.length) await db.from('radar_sos_tentativas').insert({ email });
     return resp({ pago: !!data?.length, codigo: data?.length ? codigo : undefined, email });
   }
 

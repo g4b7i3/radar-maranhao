@@ -80,6 +80,17 @@
   status = 301
   force = true
 
+# Endereço curto que vai dentro do QR (QR menor, mais fácil de ler impresso)
+[[redirects]]
+  from = "/sos/f"
+  to = "/sos/ficha/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/sos/f/"
+  to = "/sos/ficha/index.html"
+  status = 200
+
 [[headers]]
   for = "/sos/ficha/*"
   [headers.values]
