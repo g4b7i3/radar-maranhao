@@ -86,6 +86,33 @@ Deno.serve(async req => {
     return resp(p?.pago_em ? { pago: true, codigo: p.codigo, email: p.email } : { pago: false, status: p?.status });
   }
 
+  // Radar Pro não paga: uma carteirinha sem custo por conta Pro (corrigir os dados dela continua valendo)
+  // POST {acao:'pro', liberar?:true, nome_chave} com o login do app no cabeçalho Authorization
+  if (acao === 'pro') {
+    const jwt = (req.headers.get('Authorization') ?? '').replace(/^Bearer\s+/i, '');
+    if (!jwt) return resp({ logado: false });
+    const { data: u } = await db.auth.getUser(jwt);
+    const user = u?.user;
+    if (!user) return resp({ logado: false });
+    const { data: ass } = await db.from('radar_assinaturas').select('valida_ate').eq('user_id', user.id).maybeSingle();
+    const pro = user.email === 'vinikautor@gmail.com' || (!!ass?.valida_ate && new Date(ass.valida_ate) > new Date());
+    const email = String(user.email ?? '').toLowerCase();
+    if (!pro) return resp({ logado: true, pro: false, email });
+    const nomeChave = /^[0-9a-f]{64}$/.test(String(corpo?.nome_chave ?? '')) ? String(corpo.nome_chave) : null;
+    const { data: ja } = await db.from('radar_sos_pedidos').select('id, codigo, nome_chave').eq('user_id', user.id).eq('valor', 0).limit(1).maybeSingle();
+    if (ja && ja.nome_chave && nomeChave && ja.nome_chave !== nomeChave) return resp({ logado: true, pro: true, email, usada: true });
+    if (!corpo?.liberar) return resp({ logado: true, pro: true, email, usada: false });
+    if (!nomeChave) return resp({ erro: 'Preencha o nome da carteirinha.' }, 400);
+    if (ja) {
+      if (!ja.nome_chave) await db.from('radar_sos_pedidos').update({ nome_chave: nomeChave }).eq('id', ja.id);
+      return resp({ pago: true, codigo: ja.codigo, email });
+    }
+    const codigo = novoCodigo();
+    const { error } = await db.from('radar_sos_pedidos').insert({ email, codigo, valor: 0, status: 'pro', pago_em: new Date().toISOString(), nome_chave: nomeChave, user_id: user.id });
+    if (error) return resp({ erro: 'Não deu para liberar agora. Tente de novo.' }, 500);
+    return resp({ pago: true, codigo, email });
+  }
+
   if (acao === 'entrar') {
     const email = String(corpo?.email ?? '').trim().toLowerCase();
     const codigo = String(corpo?.codigo ?? '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');

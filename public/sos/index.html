@@ -131,7 +131,7 @@ footer a{color:var(--cobalto)}
     <small>Identificação de emergência para corredores</small>
     <h1>Suas informações de emergência sempre com você na corrida</h1>
     <p>Carteirinha com foto, tipo sanguíneo, alergias, medicamentos e contatos de emergência. O QR do verso dá a quem presta o socorro acesso imediato à sua ficha completa. A prévia é atualizada conforme você preenche.</p>
-    <ul class="checks"><li>Pronta em 2 minutos</li><li>Download imediato após o pagamento</li><li><b>R$ 14</b> no Pix, pagamento único</li></ul>
+    <ul class="checks"><li>Pronta em 2 minutos</li><li>Download imediato após o pagamento</li><li><b>R$ 14</b> no Pix, pagamento único</li><li>Sem custo para assinantes Radar Pro</li></ul>
   </section>
 
   <div class="vitrine">
@@ -214,11 +214,20 @@ footer a{color:var(--cobalto)}
       <p class="dica" id="novaNota" hidden style="background:#fff7d6;border-radius:12px;padding:10px 12px;color:var(--navy)">Esta é uma carteirinha nova. Cada pagamento vale para uma carteirinha, no nome de uma pessoa.</p>
       <div class="preco"><span>Carteirinha Radar SOS<br><small style="color:var(--cinza)">pagamento único no Pix</small></span><b>R$ 14</b></div>
       <ul class="inclui"><li>Frente e verso em imagem</li><li>PDF no tamanho de cartão de banco, pronto para imprimir e plastificar</li><li>Tela de bloqueio do celular com seus dados e o QR</li><li>QR que abre sua ficha com botões para ligar</li></ul>
+      <div id="proBox" hidden style="background:#eef2ff;border:1px solid #c9d3f5;border-radius:14px;padding:14px;margin:16px 0 0">
+        <b>Você é Radar Pro.</b> Esta carteirinha sai sem custo.
+        <div class="acoes" style="margin-top:12px"><button class="btn" id="btnPro">Liberar sem custo</button></div>
+        <p class="msg" id="msgPro"></p>
+      </div>
+      <p class="dica" id="proUsada" hidden style="background:#fff7d6;border-radius:12px;padding:10px 12px;color:var(--navy)">A carteirinha sem custo do seu Radar Pro já foi usada no nome de outra pessoa. Esta sai por R$ 14 no Pix.</p>
+      <p class="dica" id="proConvite" hidden>É assinante Radar Pro? <a href="/?pro" style="color:var(--cobalto);font-weight:700">Entre no app</a> e abra a Carteirinha SOS pelo menu Mais para liberar sem custo.</p>
+      <div id="pixForm">
       <label class="r" for="email">Seu e-mail</label>
       <input class="c" id="email" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com" maxlength="120" />
       <p class="dica">Serve para o Pix e para você liberar de novo em outro aparelho.</p>
       <p class="msg" id="msg3"></p>
       <div class="acoes"><button class="btn claro" data-ir="2">Voltar</button><button class="btn ouro" id="btnPix">Pagar R$ 14 no Pix</button></div>
+      </div>
       <div class="pix" id="pixBox" hidden>
         <img id="pixImg" alt="QR do Pix" />
         <button class="btn" id="copiarPix">Copiar código Pix</button>
@@ -246,6 +255,7 @@ footer a{color:var(--cobalto)}
   <section class="faq">
     <h2>Dúvidas frequentes</h2>
     <details><summary>Como recebo a carteirinha?</summary><p>Assim que o Pix cai, esta mesma tela libera os arquivos: frente, verso, o PDF para imprimir e a tela de bloqueio do celular. Leva poucos segundos.</p></details>
+    <details><summary>Sou assinante Radar Pro. Preciso pagar?</summary><p>Não. Quem assina o Radar Pro faz a própria carteirinha sem custo: entre no app com sua conta, abra o menu Mais e toque em Carteirinha SOS. A de outra pessoa da família sai por R$ 14.</p></details>
     <details><summary>Preciso imprimir em gráfica?</summary><p>Não. O PDF já vem no tamanho de um cartão de banco. Imprima em casa ou numa papelaria, recorte, dobre na linha tracejada e plastifique. Dá para levar na pochete, na capinha do celular ou preso no número de peito.</p></details>
     <details><summary>Para que serve o QR?</summary><p>Quem for te socorrer aponta a câmera do celular e abre uma ficha com tipo sanguíneo, alergias, medicamentos e botões para ligar para seus contatos e para o SAMU. Os dados vão dentro do próprio QR e não ficam guardados em servidor nenhum.</p></details>
     <details><summary>Posso mudar os dados depois?</summary><p>Pode. Cada pagamento vale para uma carteirinha, no nome de uma pessoa, e os dados dela podem ser corrigidos quantas vezes for preciso. Em outro aparelho, toque em “Já comprei”, entre com o e-mail e o código da compra e preencha com o mesmo nome. Para a carteirinha de outra pessoa, toque em “Fazer outra carteirinha”.</p></details>
@@ -273,6 +283,6 @@ footer a{color:var(--cobalto)}
 
 <script src="/sos/vendor/qrcode.js?v=3"></script>
 <script src="/sos/cartao.js?v=4"></script>
-<script src="/sos/sos.js?v=5"></script>
+<script src="/sos/sos.js?v=6"></script>
 </body>
 </html>

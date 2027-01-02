@@ -136,12 +136,51 @@
   $('passos').querySelectorAll('li').forEach((li, i) => { li.style.cursor = 'pointer'; li.onclick = () => irPara(i); });
 
   // ── Pix
-  async function api(corpo) {
-    const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) });
+  async function api(corpo, token) {
+    const h = { 'Content-Type': 'application/json' }; if (token) h.Authorization = 'Bearer ' + token;
+    const r = await fetch(API, { method: 'POST', headers: h, body: JSON.stringify(corpo) });
     const j = await r.json().catch(() => ({})); if (!r.ok && !j.erro) j.erro = 'Sem conexão. Tente de novo.'; return j;
   }
   let espera = null;
+  // ── Radar Pro: usa o login do app (mesmo site) para liberar sem custo
+  const SB = 'https://xsijphfxcorjsuxiewch.supabase.co', CHAVE_PUB = 'sb_publishable_oWDv6oIHYdRlbCjDveP-7Q_5iXwUjJ1', SESSAO = 'radar-pro-auth';
+  async function tokenApp() {
+    let ss; try { ss = JSON.parse(localStorage.getItem(SESSAO) || 'null'); } catch { ss = null; }
+    if (!ss || !ss.access_token) return null;
+    if ((ss.expires_at || 0) * 1000 - Date.now() > 60_000) return ss.access_token;
+    if (!ss.refresh_token) return null;
+    try { // renova do mesmo jeito que o app faria e grava de volta, para o app continuar logado
+      const r = await fetch(SB + '/auth/v1/token?grant_type=refresh_token', { method: 'POST', headers: { apikey: CHAVE_PUB, 'Content-Type': 'application/json' }, body: JSON.stringify({ refresh_token: ss.refresh_token }) });
+      if (!r.ok) return null; const n = await r.json(); if (!n.access_token) return null;
+      localStorage.setItem(SESSAO, JSON.stringify({ ...ss, ...n, expires_at: Math.floor(Date.now() / 1000) + (n.expires_in || 3600) }));
+      return n.access_token;
+    } catch { return null; }
+  }
+  let conta = null; // {logado, pro, email, usada}
+  async function verConta() {
+    const tk = await tokenApp(); if (!tk) { conta = { logado: false }; return; }
+    const chave = norm(d.nome) ? await chaveDe(d.nome) : undefined;
+    conta = await api({ acao: 'pro', nome_chave: chave }, tk).catch(() => ({ logado: false }));
+    if (conta.email && !$('email').value) { $('email').value = conta.email; d.email = conta.email; }
+  }
+  function mostrarConta() {
+    const c = conta || { logado: false }, gratis = c.pro && !c.usada;
+    $('proBox').hidden = !gratis; $('pixForm').hidden = gratis;
+    $('proUsada').hidden = !(c.pro && c.usada); $('proConvite').hidden = !!c.logado;
+  }
+  $('btnPro').onclick = async () => {
+    $('msgPro').textContent = ''; $('btnPro').disabled = true; $('btnPro').textContent = 'Liberando…';
+    try {
+      const tk = await tokenApp(); const chave = await chaveDe(d.nome);
+      const j = tk ? await api({ acao: 'pro', liberar: true, nome_chave: chave }, tk) : { erro: 'Entre no app de novo para liberar.' };
+      if (j.pago) liberar({ email: j.email, codigo: j.codigo, nome: norm(d.nome), chave });
+      else if (j.usada) { conta = { ...conta, usada: true }; mostrarConta(); }
+      else $('msgPro').textContent = j.erro || 'Não deu para liberar agora. Tente de novo.';
+    } catch { $('msgPro').textContent = 'Sem conexão. Tente de novo.'; }
+    finally { $('btnPro').disabled = false; $('btnPro').textContent = 'Liberar sem custo'; }
+  };
   function mostrarFinal() {
+    if (!compraAtual()) { mostrarConta(); verConta().then(mostrarConta); }
     const compra = compraAtual();
     $('pagar').hidden = !!compra; $('pago').hidden = !compra; $('novaNota').hidden = !compras.length;
     if (compra) { $('codigo').textContent = compra.codigo; $('testarQR').href = S.pacote(d); $('donoCompra').textContent = String(d.nome || '').trim(); }
@@ -254,6 +293,7 @@
   // ── começo
   const fonte = document.fonts && document.fonts.load ? document.fonts.load("800 40px 'Radar Cond'") : Promise.resolve();
   carregarFoto(); desenhar(); fonte.then(desenhar, desenhar);
+  verConta().then(mostrarConta);
   conferirChave().then(() => { if (compraAtual() && preenchido()) irPara(3); });
   // começar a carteirinha de outra pessoa (os dados desta saem do aparelho; a compra continua guardada)
   let confirmaNova = 0;
