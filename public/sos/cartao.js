@@ -10,7 +10,7 @@
     cobalto: { nome: 'Cobalto', topo: '#1d3fbf', topoTxt: '#ffffff', topoSub: '#ffd34d', corpo: '#f4f6fc', corpo2: '#e8ecf8', txt: '#0a1240', rot: '#5a6487', linha: 'rgba(29,63,191,.09)', base: '#ffd34d', baseTxt: '#0a1240', baseRot: '#0a1240', gota: '#c81e2c', listra: '#ffd34d', foto: '#dde3f3', fotoIco: '#9aa6cc', qrMoldura: '#1d3fbf', micro: 'rgba(10,18,64,.35)', logo: '#0a1240' },
   };
 
-  const EXEMPLO = { nome: 'Joana Ribeiro Costa', sangue: 'A+', nasc: '08/03/1991', doador: 's', alergias: 'Dipirona e camarão', cond: 'Asma leve', meds: 'Bombinha de salbutamol, se precisar', plano: 'Humana Saúde · 0045 8812 3', c1n: 'Marcos', c1p: 'marido', c1t: '98981000000', c2n: 'Dona Célia (mãe)', c2t: '98988000000' };
+  const EXEMPLO = { nome: 'Seu nome aqui', sangue: 'A+', nasc: 'DD/MM/AAAA', doador: 's', alergias: 'Suas alergias', cond: 'Suas condições de saúde', meds: 'Seus medicamentos de uso contínuo', plano: 'Seu plano · nº da carteirinha', c1n: 'Nome do contato', c1p: 'parentesco', c1t: '00000000000', c2n: 'Segundo contato (parentesco)', c2t: '00000000000' };
 
   const COND = "'Radar Cond', 'Arial Narrow', sans-serif";
   const SANS = "system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif";
