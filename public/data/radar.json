@@ -5007,9 +5007,43 @@
       "start": null,
       "verifiedAt": "2026-12-29T10:57:05.236Z",
       "firstSeenAt": "2026-12-29T10:57:05.236Z"
+    },
+    {
+      "id": "i-treinao-da-sobra-2027-porto-franco",
+      "name": "I Treinao da Sobra",
+      "edition": "2027",
+      "city": "Porto Franco",
+      "state": "MA",
+      "modality": "Rua",
+      "date": "2027-01-14",
+      "distances": [],
+      "location": "Local a confirmar",
+      "registrationOpen": null,
+      "registrationClose": null,
+      "status": "Consultar",
+      "officialUrl": "https://topchip.com.br/calendario",
+      "sourceUrl": "https://topchip.com.br/calendario",
+      "sourceName": "Topchip",
+      "publishedAt": null,
+      "confidence": "Calendário oficial da cronometragem (Topchip)",
+      "notes": "Largada às 06h30. Encontrada automaticamente na Topchip; detalhes na página da plataforma.",
+      "prize": null,
+      "elevation": null,
+      "price": null,
+      "start": null,
+      "verifiedAt": "2027-01-02T17:42:32.950Z",
+      "firstSeenAt": "2027-01-02T17:42:32.950Z"
     }
   ],
   "changes": [
+    {
+      "id": "8201db91-b9e8-46c3-852e-3a4a813e6ad1",
+      "eventId": "i-treinao-da-sobra-2027-porto-franco",
+      "version": "[\"2027-01-14\",[],\"Local a confirmar\",null,null,\"Consultar\",\"https://topchip.com.br/calendario\"]",
+      "kind": "Nova prova",
+      "at": "2027-01-02T17:42:32.950Z",
+      "notifiedAt": null
+    },
     {
       "id": "770e0a76-edcd-4234-9847-15e72cca70d6",
       "eventId": "corridao-bombeiro-extremo-2027-sao-luis",
@@ -8363,7 +8397,7 @@
       "notifiedAt": "2026-10-13T11:02:47.921Z"
     }
   ],
-  "lastChecked": "2027-01-02T10:55:18.514Z",
+  "lastChecked": "2027-01-02T17:42:32.950Z",
   "monitoring": true,
   "scheduleLabel": "Busca diária às 8h · São Luís"
 }
