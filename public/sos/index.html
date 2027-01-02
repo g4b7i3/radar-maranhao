@@ -210,6 +210,7 @@ footer a{color:var(--cobalto)}
     <div id="pagar">
       <h2>Ficou assim</h2>
       <p class="sub">Confira a frente e o verso lá em cima. Se precisar, volte e ajuste.</p>
+      <p class="dica" id="novaNota" hidden style="background:#fff7d6;border-radius:12px;padding:10px 12px;color:var(--navy)">Esta é uma carteirinha nova. Cada pagamento vale para uma carteirinha, no nome de uma pessoa.</p>
       <div class="preco"><span>Carteirinha Radar SOS<br><small style="color:var(--cinza)">pagamento único no Pix</small></span><b>R$ 14</b></div>
       <ul class="inclui"><li>Frente e verso em imagem</li><li>PDF no tamanho de cartão de banco, pronto para imprimir e plastificar</li><li>Tela de bloqueio do celular com seus dados e o QR</li><li>QR que abre sua ficha com botões para ligar</li></ul>
       <label class="r" for="email">Seu e-mail</label>
@@ -226,6 +227,7 @@ footer a{color:var(--cobalto)}
     </div>
     <div id="pago" hidden>
       <div class="ok"><b>Pagamento confirmado.</b> Sua carteirinha está liberada, sem marca d’água.</div>
+      <p style="margin:0 0 12px">Esta compra vale para a carteirinha de <b id="donoCompra"></b>. Você pode corrigir os dados dela quando quiser.</p>
       <p style="margin:0">Seu código, para liberar em outro aparelho:</p>
       <span class="codigo" id="codigo">—</span>
       <div class="baixar">
@@ -236,7 +238,7 @@ footer a{color:var(--cobalto)}
         <a class="btn claro" id="testarQR" target="_blank" rel="noopener" style="justify-content:center">Ver a ficha que o QR abre</a>
       </div>
       <p class="dica">Mudou algum dado? Volte nos passos, ajuste e baixe de novo. Quantas vezes precisar.</p>
-      <div class="acoes"><button class="btn claro" data-ir="0" style="flex:1">Editar dados</button></div>
+      <div class="acoes"><button class="btn claro" data-ir="0" style="flex:1">Editar dados</button><button class="btn claro" id="novaCarteirinha" style="flex:1">Fazer outra carteirinha</button></div>
     </div>
   </section>
 
@@ -245,8 +247,8 @@ footer a{color:var(--cobalto)}
     <details><summary>Como recebo a carteirinha?</summary><p>Assim que o Pix cai, esta mesma tela libera os arquivos: frente, verso, o PDF para imprimir e a tela de bloqueio do celular. Leva poucos segundos.</p></details>
     <details><summary>Preciso imprimir em gráfica?</summary><p>Não. O PDF já vem no tamanho de um cartão de banco. Imprima em casa ou numa papelaria, recorte, dobre na linha tracejada e plastifique. Dá para levar na pochete, na capinha do celular ou preso no número de peito.</p></details>
     <details><summary>Para que serve o QR?</summary><p>Quem for te socorrer aponta a câmera do celular e abre uma ficha com tipo sanguíneo, alergias, medicamentos e botões para ligar para seus contatos e para o SAMU. Os dados vão dentro do próprio QR e não ficam guardados em servidor nenhum.</p></details>
-    <details><summary>Posso mudar os dados depois?</summary><p>Pode. Neste aparelho, os dados ficam salvos: é só editar e baixar de novo. Em outro aparelho, toque em “Já comprei”, entre com o e-mail e o código da compra, preencha e baixe.</p></details>
-    <details><summary>Meus dados ficam guardados?</summary><p>Ficam só neste celular, no navegador. Nada do que você preenche vai para o Radar. Do pedido, guardamos o e-mail e a situação do Pix, para liberar a compra.</p></details>
+    <details><summary>Posso mudar os dados depois?</summary><p>Pode. Cada pagamento vale para uma carteirinha, no nome de uma pessoa, e os dados dela podem ser corrigidos quantas vezes for preciso. Em outro aparelho, toque em “Já comprei”, entre com o e-mail e o código da compra e preencha com o mesmo nome. Para a carteirinha de outra pessoa, toque em “Fazer outra carteirinha”.</p></details>
+    <details><summary>Meus dados ficam guardados?</summary><p>Ficam só neste celular, no navegador. Nada do que você preenche vai para o Radar. Do pedido, guardamos o e-mail, a situação do Pix e uma impressão embaralhada do nome, que serve só para conferir se a compra é daquela carteirinha.</p></details>
   </section>
 </main>
 

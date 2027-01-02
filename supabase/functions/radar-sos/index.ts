@@ -52,12 +52,14 @@ Deno.serve(async req => {
     if (!token) return resp({ erro: 'O Pix está fora do ar agora. Tente de novo mais tarde.' }, 503);
     // evita que alguém gere dezenas de Pix com o mesmo e-mail
     const desde = new Date(Date.now() - 20 * 60_000).toISOString();
-    const { data: pend } = await db.from('radar_sos_pedidos').select('id, qr, qr_img, criado_em').eq('email', email).eq('status', 'pending').gte('criado_em', desde).order('criado_em', { ascending: false }).limit(5);
-    if (pend?.[0]?.qr) return resp({ pedido: pend[0].id, qr: pend[0].qr, qr_img: pend[0].qr_img, valor: PRECO });
+    const { data: pend } = await db.from('radar_sos_pedidos').select('id, qr, qr_img, criado_em, nome_chave').eq('email', email).eq('status', 'pending').gte('criado_em', desde).order('criado_em', { ascending: false }).limit(5);
+    const mesmo = pend?.find(x => x.qr && (x.nome_chave ?? null) === (/^[0-9a-f]{64}$/.test(String(corpo?.nome_chave ?? '')) ? String(corpo.nome_chave) : null));
+    if (mesmo) return resp({ pedido: mesmo.id, qr: mesmo.qr, qr_img: mesmo.qr_img, valor: PRECO });
     if ((pend?.length ?? 0) >= 5) return resp({ erro: 'Muitos Pix seguidos. Espere alguns minutos.' }, 429);
 
     const codigo = novoCodigo();
-    const { data: ped, error } = await db.from('radar_sos_pedidos').insert({ email, codigo, valor: PRECO }).select('id').single();
+    const nomeChave = /^[0-9a-f]{64}$/.test(String(corpo?.nome_chave ?? '')) ? String(corpo.nome_chave) : null;
+    const { data: ped, error } = await db.from('radar_sos_pedidos').insert({ email, codigo, valor: PRECO, nome_chave: nomeChave }).select('id').single();
     if (error || !ped) return resp({ erro: 'Não deu para criar o pedido. Tente de novo.' }, 500);
     const r = await fetch(`${MP}/v1/payments`, {
       method: 'POST',
@@ -91,9 +93,9 @@ Deno.serve(async req => {
     // no máximo 8 tentativas erradas por e-mail a cada hora
     const { count } = await db.from('radar_sos_tentativas').select('id', { count: 'exact', head: true }).eq('email', email).gte('em', new Date(Date.now() - 3600_000).toISOString());
     if ((count ?? 0) >= 8) return resp({ pago: false, erro: 'Muitas tentativas. Espere uma hora e tente de novo.' }, 429);
-    const { data } = await db.from('radar_sos_pedidos').select('codigo').eq('email', email).eq('codigo', codigo).not('pago_em', 'is', null).limit(1);
+    const { data } = await db.from('radar_sos_pedidos').select('codigo, nome_chave').eq('email', email).eq('codigo', codigo).not('pago_em', 'is', null).limit(1);
     if (!data?.length) await db.from('radar_sos_tentativas').insert({ email });
-    return resp({ pago: !!data?.length, codigo: data?.length ? codigo : undefined, email });
+    return resp({ pago: !!data?.length, codigo: data?.length ? codigo : undefined, nome_chave: data?.[0]?.nome_chave ?? undefined, email });
   }
 
   return resp({ erro: 'ação' }, 400);

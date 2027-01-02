@@ -2,7 +2,7 @@
 (function () {
   const S = window.RadarSOS;
   const API = 'https://xsijphfxcorjsuxiewch.supabase.co/functions/v1/radar-sos';
-  const CHAVE = 'radar-sos-v1', CHAVE_COMPRA = 'radar-sos-compra', CHAVE_PEDIDO = 'radar-sos-pedido';
+  const CHAVE = 'radar-sos-v1', CHAVE_COMPRA = 'radar-sos-compra', CHAVE_COMPRAS = 'radar-sos-compras', CHAVE_PEDIDO = 'radar-sos-pedido';
   const $ = id => document.getElementById(id);
   const CAMPOS = ['nome', 'nasc', 'alergias', 'cond', 'meds', 'plano', 'c1n', 'c1p', 'c1t', 'c2n', 'c2t', 'email'];
 
@@ -10,7 +10,26 @@
   const gravar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* sem espaço: segue só na memória */ } };
 
   let d = Object.assign({ tema: 'radar', sangue: '', doador: '', foto: '' }, ler(CHAVE) || {});
-  let compra = ler(CHAVE_COMPRA); // {email, codigo}
+  // cada Pix vale para uma carteirinha (um nome). Corrigir pequenos erros no nome continua valendo.
+  const norm = v => String(v || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  const dist = (a, b) => { const m = a.length, n = b.length; let ant = Array.from({ length: n + 1 }, (_, j) => j); for (let i = 1; i <= m; i++) { const at = [i]; for (let j = 1; j <= n; j++) at[j] = Math.min(ant[j] + 1, at[j - 1] + 1, ant[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); ant = at; } return ant[n]; };
+  const chaveDe = async v => { try { const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('radar-sos:' + norm(v))); return [...new Uint8Array(h)].map(x => x.toString(16).padStart(2, '0')).join(''); } catch { return ''; } };
+  let compras = ler(CHAVE_COMPRAS) || []; // [{email, codigo, nome?, chave?}]
+  const antiga = ler(CHAVE_COMPRA);
+  if (antiga && !compras.some(c => c.codigo === antiga.codigo)) { compras.push({ ...antiga, nome: norm(d.nome) || undefined }); gravar(CHAVE_COMPRAS, compras); }
+  try { localStorage.removeItem(CHAVE_COMPRA); } catch { }
+  function compraAtual() {
+    const n = norm(d.nome); if (!n) return null;
+    const folga = Math.max(1, Math.min(3, Math.floor(n.length * 0.15))); // corrigir erro de digitação, não trocar de pessoa
+    let c = compras.find(x => x.nome && dist(x.nome, n) <= folga);
+    if (!c) { c = compras.find(x => !x.nome && !x.chave); if (c) { c.nome = n; gravar(CHAVE_COMPRAS, compras); } } // compra antiga sem nome: fica com este
+    return c || null;
+  }
+  async function conferirChave() { // compra liberada em outro aparelho: confere pelo nome embaralhado
+    if (!compras.some(x => x.chave && !x.nome) || !norm(d.nome)) return;
+    const h = await chaveDe(d.nome); const c = compras.find(x => x.chave === h && !x.nome);
+    if (c) { c.nome = norm(d.nome); gravar(CHAVE_COMPRAS, compras); desenhar(); if (passo === 3) mostrarFinal(); }
+  }
   let lado = 'f', passo = 0, fotoImg = null;
 
   if (/Instagram|FBAN|FBAV|FB_IAB/i.test(navigator.userAgent)) $('avisoIg').hidden = false;
@@ -28,6 +47,7 @@
       if (MASC[k]) { const v = MASC[k](el.value); if (v !== el.value) el.value = v; }
       d[k] = (k === 'c1t' || k === 'c2t') ? el.value.replace(/\D/g, '') : el.value;
       el.classList.remove('ruim'); salvar(); desenhar();
+      if (k === 'nome') { conferirChave(); if (passo === 3) mostrarFinal(); }
     });
   });
 
@@ -73,6 +93,7 @@
   function desenhar() {
     const usa = preenchido();
     $('etiqueta').className = usa ? 'etiqueta seu' : 'etiqueta';
+    const compra = compraAtual();
     $('etiqueta').innerHTML = usa ? (compra ? '<span>LIBERADA</span> Esta é a sua carteirinha' : '<span>SUA PRÉVIA</span> A marca d’água sai depois do Pix') : '<span>EXEMPLO</span> Preencha abaixo e ele vira o seu';
     cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, cv.width, cv.height);
     const bloq = !(compra && usa);
@@ -118,8 +139,9 @@
   }
   let espera = null;
   function mostrarFinal() {
-    $('pagar').hidden = !!compra; $('pago').hidden = !compra;
-    if (compra) { $('codigo').textContent = compra.codigo; $('testarQR').href = S.pacote(d); }
+    const compra = compraAtual();
+    $('pagar').hidden = !!compra; $('pago').hidden = !compra; $('novaNota').hidden = !compras.length;
+    if (compra) { $('codigo').textContent = compra.codigo; $('testarQR').href = S.pacote(d); $('donoCompra').textContent = String(d.nome || '').trim(); }
     else { const p = ler(CHAVE_PEDIDO); if (p && Date.now() - p.em < 30 * 60_000) mostrarPix(p); }
   }
   $('btnPix').onclick = async () => {
@@ -127,9 +149,10 @@
     if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email)) { $('email').classList.add('ruim'); $('msg3').textContent = 'Confira o e-mail.'; return; }
     $('msg3').textContent = ''; $('btnPix').disabled = true; $('btnPix').textContent = 'Gerando o Pix…';
     try {
-      const j = await api({ acao: 'pix', email });
+      const chave = await chaveDe(d.nome);
+      const j = await api({ acao: 'pix', email, nome_chave: chave || undefined });
       if (j.erro || !j.pedido) { $('msg3').textContent = j.erro || 'Não deu para gerar o Pix.'; return; }
-      const p = { pedido: j.pedido, qr: j.qr, qr_img: j.qr_img, em: Date.now() }; gravar(CHAVE_PEDIDO, p); mostrarPix(p);
+      const p = { pedido: j.pedido, qr: j.qr, qr_img: j.qr_img, em: Date.now(), nome: norm(d.nome), chave }; gravar(CHAVE_PEDIDO, p); mostrarPix(p);
     } catch { $('msg3').textContent = 'Sem conexão. Tente de novo.'; }
     finally { $('btnPix').disabled = false; $('btnPix').textContent = 'Pagar R$ 14 no Pix'; }
   };
@@ -140,27 +163,33 @@
     const ver = async () => {
       if (Date.now() - p.em > 32 * 60_000) { clearInterval(espera); return; }
       const j = await api({ acao: 'status', pedido: p.pedido }).catch(() => ({}));
-      if (j.pago) { clearInterval(espera); liberar({ email: j.email, codigo: j.codigo }); }
+      if (j.pago) { clearInterval(espera); liberar({ email: j.email, codigo: j.codigo, nome: p.nome, chave: p.chave }); }
     };
     espera = setInterval(ver, 4000); ver();
   }
   function liberar(c) {
-    compra = c; gravar(CHAVE_COMPRA, c); try { localStorage.removeItem(CHAVE_PEDIDO); } catch { }
+    if (!c.nome && !c.chave && norm(d.nome)) c.nome = norm(d.nome);
+    const i = compras.findIndex(x => x.codigo === c.codigo);
+    if (i >= 0) compras[i] = { ...compras[i], ...Object.fromEntries(Object.entries(c).filter(([, v]) => v)) }; else compras.push(c);
+    gravar(CHAVE_COMPRAS, compras); try { localStorage.removeItem(CHAVE_PEDIDO); } catch { }
+    conferirChave();
     $('pixBox').hidden = true; desenhar(); if (passo === 3) mostrarFinal();
   }
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && !compra) { const p = ler(CHAVE_PEDIDO); if (p) api({ acao: 'status', pedido: p.pedido }).then(j => j.pago && liberar({ email: j.email, codigo: j.codigo })).catch(() => { }); } });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !compraAtual()) { const p = ler(CHAVE_PEDIDO); if (p) api({ acao: 'status', pedido: p.pedido }).then(j => j.pago && liberar({ email: j.email, codigo: j.codigo, nome: p.nome, chave: p.chave })).catch(() => { }); } });
 
   // ── Já comprei
   const abrir = id => $(id).classList.add('aberto');
   document.querySelectorAll('.modal').forEach(m => { m.addEventListener('click', e => { if (e.target === m || e.target.hasAttribute('data-fechar')) m.classList.remove('aberto'); }); });
-  $('jaComprei').onclick = () => { if (compra) { irPara(preenchido() ? 3 : 0); return; } $('eEmail').value = d.email || ''; abrir('modalEntrar'); };
+  $('jaComprei').onclick = () => { if (compraAtual()) { irPara(preenchido() ? 3 : 0); return; } $('eEmail').value = d.email || ''; abrir('modalEntrar'); };
   $('btnEntrar').onclick = async () => {
     $('msgE').textContent = ''; $('btnEntrar').disabled = true;
     const j = await api({ acao: 'entrar', email: $('eEmail').value, codigo: $('eCod').value }).catch(() => ({}));
     $('btnEntrar').disabled = false;
     if (!j.pago) { $('msgE').textContent = j.erro || 'Não achei uma compra paga com esse e-mail e código.'; return; }
-    $('modalEntrar').classList.remove('aberto'); liberar({ email: j.email, codigo: j.codigo });
-    irPara(preenchido() ? 3 : 0);
+    $('modalEntrar').classList.remove('aberto'); liberar({ email: j.email, codigo: j.codigo, chave: j.nome_chave });
+    await conferirChave();
+    if (compraAtual()) irPara(3);
+    else { irPara(0); $('msg0').textContent = j.nome_chave ? 'Compra encontrada. Ela vale para a carteirinha feita com o nome usado no pagamento: preencha com esse mesmo nome.' : 'Compra encontrada. Preencha seus dados.'; }
   };
 
   // ── arquivos finais (só depois do Pix)
@@ -183,7 +212,7 @@
   }
 
   document.querySelectorAll('[data-baixar]').forEach(b => b.addEventListener('click', async () => {
-    if (!compra) return;
+    if (!compraAtual()) return;
     const tipo = b.dataset.baixar; const antes = b.innerHTML; b.disabled = true; b.textContent = 'Preparando…';
     try {
       if (tipo === 'frente' || tipo === 'verso') {
@@ -217,5 +246,12 @@
   // ── começo
   const fonte = document.fonts && document.fonts.load ? document.fonts.load("800 40px 'Radar Cond'") : Promise.resolve();
   carregarFoto(); desenhar(); fonte.then(desenhar, desenhar);
-  if (compra && preenchido()) irPara(3); // quem já comprou volta direto para os arquivos
+  conferirChave().then(() => { if (compraAtual() && preenchido()) irPara(3); });
+  // começar a carteirinha de outra pessoa (os dados desta saem do aparelho; a compra continua guardada)
+  let confirmaNova = 0;
+  $('novaCarteirinha').onclick = () => {
+    if (Date.now() - confirmaNova > 4000) { confirmaNova = Date.now(); $('novaCarteirinha').textContent = 'Toque de novo para confirmar'; setTimeout(() => $('novaCarteirinha').textContent = 'Fazer outra carteirinha', 4000); return; }
+    gravar(CHAVE, { tema: d.tema, email: d.email, sangue: '', doador: '', foto: '' }); try { localStorage.removeItem(CHAVE_PEDIDO); } catch { }
+    location.href = location.pathname + '?nova=' + Date.now();
+  }; // quem já comprou volta direto para os arquivos
 })();
