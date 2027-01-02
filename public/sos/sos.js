@@ -94,7 +94,7 @@
     const usa = preenchido();
     $('etiqueta').className = usa ? 'etiqueta seu' : 'etiqueta';
     const compra = compraAtual();
-    $('etiqueta').innerHTML = usa ? (compra ? '<span>LIBERADA</span> Esta é a sua carteirinha' : '<span>SUA PRÉVIA</span> A marca d’água sai depois do Pix') : '<span>EXEMPLO</span> Preencha abaixo e ele vira o seu';
+    $('etiqueta').innerHTML = usa ? (compra ? '<span>LIBERADA</span> Esta é a sua carteirinha · <button type="button" class="link-nova" id="novaTopo">Fazer outra</button>' : '<span>SUA PRÉVIA</span> A marca d’água sai depois do Pix') : '<span>EXEMPLO</span> Preencha abaixo e ele vira o seu';
     cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, cv.width, cv.height);
     const bloq = !(compra && usa);
     (lado === 'f' ? S.frente : S.verso)(cx, dadosCartao(), d.tema, bloq);
@@ -249,9 +249,11 @@
   conferirChave().then(() => { if (compraAtual() && preenchido()) irPara(3); });
   // começar a carteirinha de outra pessoa (os dados desta saem do aparelho; a compra continua guardada)
   let confirmaNova = 0;
-  $('novaCarteirinha').onclick = () => {
-    if (Date.now() - confirmaNova > 4000) { confirmaNova = Date.now(); $('novaCarteirinha').textContent = 'Toque de novo para confirmar'; setTimeout(() => $('novaCarteirinha').textContent = 'Fazer outra carteirinha', 4000); return; }
+  const novaCarteirinha = botao => {
+    if (Date.now() - confirmaNova > 4000) { confirmaNova = Date.now(); const antes = botao.textContent; botao.textContent = 'Toque de novo para confirmar'; setTimeout(() => { if (botao.isConnected) botao.textContent = antes; }, 4000); return; }
     gravar(CHAVE, { tema: d.tema, email: d.email, sangue: '', doador: '', foto: '' }); try { localStorage.removeItem(CHAVE_PEDIDO); } catch { }
     location.href = location.pathname + '?nova=' + Date.now();
-  }; // quem já comprou volta direto para os arquivos
+  };
+  $('novaCarteirinha').onclick = () => novaCarteirinha($('novaCarteirinha'));
+  $('etiqueta').addEventListener('click', e => { if (e.target.id === 'novaTopo') novaCarteirinha(e.target); }); // quem já comprou volta direto para os arquivos
 })();

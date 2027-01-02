@@ -38,6 +38,7 @@ header.topo .cont{display:flex;align-items:center;justify-content:space-between;
 .etiqueta{display:flex;align-items:center;gap:10px;justify-content:center;margin-bottom:8px;font-size:14px;color:var(--cinza)}
 .etiqueta span{background:#e3e7f2;border-radius:999px;padding:2px 10px;font-weight:800;letter-spacing:1.5px;font-size:12px;color:var(--navy)}
 .etiqueta.seu span{background:var(--ouro)}
+.link-nova{border:0;background:none;padding:0;color:var(--cobalto);font-weight:700;text-decoration:underline;cursor:pointer;font-size:14px}
 canvas#cartao{width:100%;aspect-ratio:1012/638;display:block;border-radius:18px;box-shadow:0 10px 26px rgba(10,18,64,.18)}
 .controles{display:flex;align-items:center;justify-content:space-between;margin-top:10px;gap:10px}
 .lados{display:flex;background:#fff;border:1.5px solid var(--linha);border-radius:999px;padding:3px}
@@ -270,8 +271,8 @@ footer a{color:var(--cobalto)}
   <div class="acoes"><button class="btn claro" data-fechar>Fechar</button><a class="btn" id="arqLink">Baixar</a><button class="btn ouro" id="arqShare" hidden>Compartilhar</button></div>
 </div></div>
 
-<script src="/sos/vendor/qrcode.js"></script>
-<script src="/sos/cartao.js"></script>
-<script src="/sos/sos.js"></script>
+<script src="/sos/vendor/qrcode.js?v=3"></script>
+<script src="/sos/cartao.js?v=3"></script>
+<script src="/sos/sos.js?v=3"></script>
 </body>
 </html>
