@@ -145,7 +145,12 @@
     const compra = compraAtual();
     $('pagar').hidden = !!compra; $('pago').hidden = !compra; $('novaNota').hidden = !compras.length;
     if (compra) { $('codigo').textContent = compra.codigo; $('testarQR').href = S.pacote(d); $('donoCompra').textContent = String(d.nome || '').trim(); }
-    else { const p = ler(CHAVE_PEDIDO); if (p && Date.now() - p.em < 30 * 60_000) mostrarPix(p); }
+    else {
+      const p = ler(CHAVE_PEDIDO);
+      // o Pix pendente só volta se for desta mesma carteirinha e ainda estiver valendo
+      if (p && Date.now() - p.em < 30 * 60_000 && (!p.nome || p.nome === norm(d.nome))) mostrarPix(p);
+      else { clearInterval(espera); $('pixBox').hidden = true; }
+    }
   }
   $('btnPix').onclick = async () => {
     const email = String($('email').value || '').trim();
@@ -164,7 +169,7 @@
     $('copiarPix').onclick = async () => { try { await navigator.clipboard.writeText(p.qr); } catch { const t = document.createElement('textarea'); t.value = p.qr; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); } $('copiarPix').textContent = 'Código copiado'; setTimeout(() => $('copiarPix').textContent = 'Copiar código Pix', 2500); };
     clearInterval(espera);
     const ver = async () => {
-      if (Date.now() - p.em > 32 * 60_000) { clearInterval(espera); return; }
+      if (Date.now() - p.em > 31 * 60_000) { clearInterval(espera); $('pixBox').hidden = true; $('msg3').textContent = 'Este Pix venceu. Toque em Pagar para gerar outro.'; try { localStorage.removeItem(CHAVE_PEDIDO); } catch { } return; }
       const j = await api({ acao: 'status', pedido: p.pedido }).catch(() => ({}));
       if (j.pago) { clearInterval(espera); liberar({ email: j.email, codigo: j.codigo, nome: p.nome, chave: p.chave }); }
     };
@@ -178,7 +183,7 @@
     conferirChave();
     $('pixBox').hidden = true; desenhar(); if (passo === 3) mostrarFinal();
   }
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && !compraAtual()) { const p = ler(CHAVE_PEDIDO); if (p) api({ acao: 'status', pedido: p.pedido }).then(j => j.pago && liberar({ email: j.email, codigo: j.codigo, nome: p.nome, chave: p.chave })).catch(() => { }); } });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !compraAtual()) { const p = ler(CHAVE_PEDIDO); if (p && (!p.nome || p.nome === norm(d.nome))) api({ acao: 'status', pedido: p.pedido }).then(j => j.pago && liberar({ email: j.email, codigo: j.codigo, nome: p.nome, chave: p.chave })).catch(() => { }); } });
 
   // ── Já comprei
   const abrir = id => $(id).classList.add('aberto');
