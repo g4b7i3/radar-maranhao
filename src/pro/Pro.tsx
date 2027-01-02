@@ -2,7 +2,7 @@
 // Abre em /?pro. Convite de duelo: /?pro=duelo&c=<código>.
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Session } from '@supabase/supabase-js';
-import { ArrowLeft, Check, Users, Mail, Accessibility, LogOut, CalendarCheck, Swords as Espadas, Award, PlusCircle, BarChart3, Swords, UserRound, UsersRound, Shield, Radar, Trophy, CalendarDays, X, Sun, Moon, CircleUserRound, Settings, LayoutGrid, Map as IcMapa, type LucideIcon } from 'lucide-react';
+import { ArrowLeft, Check, Users, Mail, Accessibility, LogOut, CalendarCheck, Swords as Espadas, Award, PlusCircle, BarChart3, Swords, UserRound, UsersRound, Shield, Radar, Trophy, CalendarDays, X, Sun, Moon, CircleUserRound, Settings, LayoutGrid, Map as IcMapa, HeartPulse, type LucideIcon } from 'lucide-react';
 import { sb, chamar, ADMIN_EMAIL, souAdmin, zapLimpo, zapMascara, type Perfil, type Temporada , GENEROS} from './sb';
 import { whatsappLink } from '../lib';
 import InstallPrompt from '../InstallPrompt';
@@ -323,6 +323,7 @@ function MenuFixo({ abas, aba, ir }: { abas: { id: Aba; nome: string; Icone: Luc
           <div className="pro-linha"><b>Mais</b><button className="btn text" onClick={() => setMais(false)} aria-label="Fechar"><X size={20} aria-hidden="true" /></button></div>
           <div className="pro-mais-grade">
             {resto.map(a => <button key={a.id} className={aba === a.id ? 'on' : ''} onClick={() => { setMais(false); ir(a.id); }}><span><a.Icone size={24} aria-hidden="true" /></span><b>{a.nome}</b></button>)}
+            <a href="/sos/?de=app" className="sos"><span><HeartPulse size={24} aria-hidden="true" /></span><b>Carteirinha SOS</b></a>
           </div>
         </div>
       </div>}

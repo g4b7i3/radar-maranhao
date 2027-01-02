@@ -33,6 +33,9 @@
   let lado = 'f', passo = 0, fotoImg = null;
 
   if (/Instagram|FBAN|FBAV|FB_IAB/i.test(navigator.userAgent)) $('avisoIg').hidden = false;
+  // aberto pelo menu Mais do aplicativo: botão para voltar
+  const doApp = new URLSearchParams(location.search).get('de') === 'app' || sessionStorage.getItem('radar-sos-de-app') === '1';
+  if (doApp) { try { sessionStorage.setItem('radar-sos-de-app', '1'); } catch { } $('voltarApp').hidden = false; $('voltarApp').onclick = () => { location.href = '/?pro'; }; }
 
   // ── máscaras
   const mData = v => { v = v.replace(/\D/g, '').slice(0, 8); return v.length > 4 ? `${v.slice(0, 2)}/${v.slice(2, 4)}/${v.slice(4)}` : v.length > 2 ? `${v.slice(0, 2)}/${v.slice(2)}` : v; };

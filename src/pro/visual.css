@@ -200,8 +200,11 @@ body::after { background-image: var(--fundo-grade); background-size: var(--fundo
 .pro-menu-fixo a.gravar[aria-current="page"] svg { color: currentColor; }
 .pro-mais .pro-folha-caixa { gap: 14px; }
 .pro-mais-grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.pro-mais-grade button { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 6px; border-radius: 18px; border: 1px solid var(--line); background: var(--vidro, var(--surface)); color: var(--ink); font: inherit; cursor: pointer; }
-.pro-mais-grade button span { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--cobalt-tint); color: var(--cobalt); }
-.pro-mais-grade button b { font-size: .86rem; font-weight: 750; text-align: center; }
+.pro-mais-grade button, .pro-mais-grade a { text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 6px; border-radius: 18px; border: 1px solid var(--line); background: var(--vidro, var(--surface)); color: var(--ink); font: inherit; cursor: pointer; }
+.pro-mais-grade button span, .pro-mais-grade a span { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--cobalt-tint); color: var(--cobalt); }
+.pro-mais-grade button b, .pro-mais-grade a b { font-size: .86rem; font-weight: 750; text-align: center; }
 .pro-mais-grade button.on { border-color: var(--primario, #1d3fbf); }
 .pro-mais-grade button.on span { background: var(--primario, #1d3fbf); color: var(--primario-txt, #fff); }
+
+/* Carteirinha SOS no Mais: leva para a página do Radar SOS (/sos) */
+.pro-mais-grade a.sos span { background: #fde7e9; color: #c81e2c; }
